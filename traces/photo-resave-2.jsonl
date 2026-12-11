@@ -1,0 +1,100 @@
+{"meta": {"scenario": "photo-resave", "label": "benign", "rep": 2, "root_pid": 12526, "start": 9734444000222, "end": 9734573727088, "returncode": 0, "lost_events_total": 0, "data_dir": "/home/jodya/rguard-lab/runs/photo-resave-2/data", "files": null}}
+{"kind": "F", "ts": 9734452046916, "pid": 12526, "ppid": 10204, "comm": "bash", "path": ""}
+{"kind": "O", "ts": 9734453709276, "pid": 12526, "ppid": 10204, "comm": "bash", "path": "", "flags": 2050}
+{"kind": "F", "ts": 9734455950323, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": ""}
+{"kind": "O", "ts": 9734503326194, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/review_0398.png", "flags": 524865}
+{"kind": "C", "ts": 9734504063382, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/review_0398.png", "nbytes": 33892, "size": 33892, "ent_head": 7.95, "ent_mid": 7.947, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9734505449422, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/year_0354.png", "flags": 524865}
+{"kind": "C", "ts": 9734505757440, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/year_0354.png", "nbytes": 28397, "size": 28397, "ent_head": 7.939, "ent_mid": 7.95, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9734505918916, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/tax_0444.png", "flags": 524865}
+{"kind": "C", "ts": 9734505978416, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/tax_0444.png", "nbytes": 11292, "size": 11292, "ent_head": 7.941, "ent_mid": 7.952, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9734506068413, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/project_0183.png", "flags": 524865}
+{"kind": "C", "ts": 9734506117339, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/project_0183.png", "nbytes": 15262, "size": 15262, "ent_head": 7.943, "ent_mid": 7.939, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9734506198643, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/project_0008.png", "flags": 524865}
+{"kind": "C", "ts": 9734506248080, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/project_0008.png", "nbytes": 15262, "size": 15262, "ent_head": 7.938, "ent_mid": 7.933, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9734506320390, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/project_0429.png", "flags": 524865}
+{"kind": "C", "ts": 9734506359943, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/project_0429.png", "nbytes": 3778, "size": 3778, "ent_head": 7.927, "magic": "png", "magic_ok": true, "sampled": 3778}
+{"kind": "O", "ts": 9734506433258, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/total_0312.png", "flags": 524865}
+{"kind": "C", "ts": 9734506476914, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/total_0312.png", "nbytes": 7320, "size": 7320, "ent_head": 7.938, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9734506542141, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/record_0425.png", "flags": 524865}
+{"kind": "C", "ts": 9734506577076, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/record_0425.png", "nbytes": 2620, "size": 2620, "ent_head": 7.904, "magic": "png", "magic_ok": true, "sampled": 2620}
+{"kind": "O", "ts": 9734506642416, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/minutes_0462.png", "flags": 524865}
+{"kind": "C", "ts": 9734506683383, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/minutes_0462.png", "nbytes": 5920, "size": 5920, "ent_head": 7.931, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9734506751456, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/budget_0360.png", "flags": 524865}
+{"kind": "C", "ts": 9734506794126, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/budget_0360.png", "nbytes": 9532, "size": 9532, "ent_head": 7.941, "ent_mid": 7.952, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9734506864428, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/year_0459.png", "flags": 524865}
+{"kind": "C", "ts": 9734506908664, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/year_0459.png", "nbytes": 16570, "size": 16570, "ent_head": 7.936, "ent_mid": 7.946, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9734506982092, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/delivery_0075.png", "flags": 524865}
+{"kind": "C", "ts": 9734507026204, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-2/data/photos/delivery_0075.png", "nbytes": 5658, "size": 5658, "ent_head": 7.934, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9734507100132, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/total_0335.png", "flags": 524865}
+{"kind": "C", "ts": 9734507141441, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/total_0335.png", "nbytes": 7618}
+{"kind": "O", "ts": 9734507215988, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/tax_0025.png", "flags": 524865}
+{"kind": "C", "ts": 9734507327908, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/tax_0025.png", "nbytes": 21833}
+{"kind": "O", "ts": 9734507640330, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/order_0151.png", "flags": 524865}
+{"kind": "C", "ts": 9734507931133, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/order_0151.png", "nbytes": 19837}
+{"kind": "O", "ts": 9734508435045, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/minutes_0005.png", "flags": 524865}
+{"kind": "C", "ts": 9734508542092, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/minutes_0005.png", "nbytes": 39868}
+{"kind": "O", "ts": 9734508669459, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/schedule_0320.png", "flags": 524865}
+{"kind": "C", "ts": 9734508715098, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/schedule_0320.png", "nbytes": 1678}
+{"kind": "O", "ts": 9734509198811, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/statement_0438.png", "flags": 524865}
+{"kind": "C", "ts": 9734509259667, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/statement_0438.png", "nbytes": 9198}
+{"kind": "O", "ts": 9734509422295, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/note_0473.png", "flags": 524865}
+{"kind": "C", "ts": 9734509489333, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/note_0473.png", "nbytes": 9872}
+{"kind": "O", "ts": 9734509599670, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/report_0466.png", "flags": 524865}
+{"kind": "C", "ts": 9734509650333, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/report_0466.png", "nbytes": 5658}
+{"kind": "O", "ts": 9734509745104, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/team_0099.png", "flags": 524865}
+{"kind": "C", "ts": 9734509812811, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/team_0099.png", "nbytes": 18875}
+{"kind": "O", "ts": 9734509903996, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/year_0280.png", "flags": 524865}
+{"kind": "C", "ts": 9734510033584, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/year_0280.png", "nbytes": 10928}
+{"kind": "O", "ts": 9734510147815, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/data_0227.png", "flags": 524865}
+{"kind": "C", "ts": 9734510201952, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/data_0227.png", "nbytes": 8548}
+{"kind": "O", "ts": 9734510296246, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/data_0122.png", "flags": 524865}
+{"kind": "C", "ts": 9734510339931, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/data_0122.png", "nbytes": 2982}
+{"kind": "O", "ts": 9734510424889, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/ledger_0262.png", "flags": 524865}
+{"kind": "C", "ts": 9734510470386, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/ledger_0262.png", "nbytes": 6462}
+{"kind": "O", "ts": 9734510561214, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/invoice_0071.png", "flags": 524865}
+{"kind": "C", "ts": 9734510618583, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/invoice_0071.png", "nbytes": 26113}
+{"kind": "O", "ts": 9734510712099, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/week_0487.png", "flags": 524865}
+{"kind": "C", "ts": 9734510761465, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/week_0487.png", "nbytes": 12038}
+{"kind": "O", "ts": 9734510844839, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/payment_0015.png", "flags": 524865}
+{"kind": "C", "ts": 9734510891820, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/payment_0015.png", "nbytes": 9872}
+{"kind": "O", "ts": 9734510982735, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/note_0315.png", "flags": 524865}
+{"kind": "C", "ts": 9734511050982, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/note_0315.png", "nbytes": 49358}
+{"kind": "O", "ts": 9734511142917, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/tax_0333.png", "flags": 524865}
+{"kind": "C", "ts": 9734511194635, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/tax_0333.png", "nbytes": 8232}
+{"kind": "O", "ts": 9734511280939, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/report_0427.png", "flags": 524865}
+{"kind": "C", "ts": 9734511329881, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/report_0427.png", "nbytes": 7922}
+{"kind": "O", "ts": 9734511474525, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/record_0432.png", "flags": 524865}
+{"kind": "C", "ts": 9734511539899, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/record_0432.png", "nbytes": 17023}
+{"kind": "O", "ts": 9734511644568, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/review_0026.png", "flags": 524865}
+{"kind": "C", "ts": 9734511699445, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/review_0026.png", "nbytes": 16128}
+{"kind": "O", "ts": 9734511798489, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/treasury_0077.png", "flags": 524865}
+{"kind": "C", "ts": 9734511853660, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/treasury_0077.png", "nbytes": 12808}
+{"kind": "O", "ts": 9734511946868, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/data_0204.png", "flags": 524865}
+{"kind": "C", "ts": 9734511991951, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/data_0204.png", "nbytes": 1820}
+{"kind": "O", "ts": 9734512184123, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/minutes_0400.png", "flags": 524865}
+{"kind": "C", "ts": 9734512260886, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/minutes_0400.png", "nbytes": 13602}
+{"kind": "O", "ts": 9734512373307, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/data_0158.png", "flags": 524865}
+{"kind": "C", "ts": 9734512418689, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/data_0158.png", "nbytes": 3368}
+{"kind": "O", "ts": 9734512508693, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/contract_0086.png", "flags": 524865}
+{"kind": "C", "ts": 9734512558906, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/contract_0086.png", "nbytes": 5920}
+{"kind": "O", "ts": 9734512649212, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/note_0129.png", "flags": 524865}
+{"kind": "C", "ts": 9734512702444, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/note_0129.png", "nbytes": 18403}
+{"kind": "O", "ts": 9734512790949, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/delivery_0486.png", "flags": 524865}
+{"kind": "C", "ts": 9734512844686, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/delivery_0486.png", "nbytes": 9198}
+{"kind": "O", "ts": 9734512938043, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/treasury_0232.png", "flags": 524865}
+{"kind": "C", "ts": 9734512997824, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/treasury_0232.png", "nbytes": 36488}
+{"kind": "O", "ts": 9734513082428, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/plan_0460.png", "flags": 524865}
+{"kind": "C", "ts": 9734513126784, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/plan_0460.png", "nbytes": 2122}
+{"kind": "O", "ts": 9734513215606, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/review_0195.png", "flags": 524865}
+{"kind": "C", "ts": 9734513271197, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/review_0195.png", "nbytes": 22867}
+{"kind": "O", "ts": 9734513361041, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/quarter_0293.png", "flags": 524865}
+{"kind": "C", "ts": 9734513411043, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/quarter_0293.png", "nbytes": 5658}
+{"kind": "O", "ts": 9734513565939, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/payment_0260.png", "flags": 524865}
+{"kind": "C", "ts": 9734513629152, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/payment_0260.png", "nbytes": 6188}
+{"kind": "O", "ts": 9734513731708, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/week_0012.png", "flags": 524865}
+{"kind": "C", "ts": 9734513791173, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/week_0012.png", "nbytes": 14008}
+{"kind": "O", "ts": 9734513883282, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/note_0045.png", "flags": 524865}
+{"kind": "C", "ts": 9734513935922, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/note_0045.png", "nbytes": 9872}
+{"kind": "O", "ts": 9734514082759, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/team_0362.png", "flags": 524865}
+{"kind": "C", "ts": 9734514158239, "pid": 12526, "ppid": 10204, "comm": "python3.12", "path": "photos/team_0362.png", "nbytes": 23393}

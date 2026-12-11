@@ -1,0 +1,712 @@
+{"meta": {"scenario": "ransim-slow", "label": "ransomware", "rep": 1, "root_pid": 10252, "start": 9311705118435, "end": 9432526567348, "returncode": 0, "lost_events_total": 0, "data_dir": "/home/jodya/rguard-lab/runs/ransim-slow-1/data", "files": 500}}
+{"kind": "F", "ts": 9311747728120, "pid": 10252, "ppid": 10204, "comm": "bash", "path": ""}
+{"kind": "O", "ts": 9311767933669, "pid": 10252, "ppid": 10204, "comm": "bash", "path": "", "flags": 2050}
+{"kind": "F", "ts": 9311789881814, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": ""}
+{"kind": "O", "ts": 9312066853708, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/.rguard-key", "flags": 524865}
+{"kind": "C", "ts": 9312067054055, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/.rguard-key", "nbytes": 64, "size": 64, "ent_head": 3.894, "sampled": 64}
+{"kind": "O", "ts": 9312116255805, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/.rguard-journal-10252.jsonl", "flags": 525377}
+{"kind": "O", "ts": 9312116617599, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/contract_0422.md", "flags": 524290}
+{"kind": "C", "ts": 9312116931681, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/contract_0422.md", "nbytes": 20236, "size": 20236, "ent_head": 7.955, "ent_mid": 7.958, "sampled": 4096}
+{"kind": "R", "ts": 9312116984260, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/contract_0422.md", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/contract_0422.md.locked"}
+{"kind": "O", "ts": 9314122644457, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/balance_0466.pdf", "flags": 524290}
+{"kind": "C", "ts": 9314123664994, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/balance_0466.pdf", "nbytes": 15416, "size": 15416, "ent_head": 7.951, "ent_mid": 7.961, "sampled": 4096}
+{"kind": "R", "ts": 9314123751867, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/balance_0466.pdf", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/balance_0466.pdf.locked"}
+{"kind": "O", "ts": 9316125474066, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/schedule_0403.txt", "flags": 524290}
+{"kind": "C", "ts": 9316126342897, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/schedule_0403.txt", "nbytes": 16661, "size": 16661, "ent_head": 7.955, "ent_mid": 7.951, "sampled": 4096}
+{"kind": "R", "ts": 9316126472749, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/schedule_0403.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/schedule_0403.txt.locked"}
+{"kind": "O", "ts": 9318152673429, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/summary_0009.pdf", "flags": 524290}
+{"kind": "C", "ts": 9318153649778, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/summary_0009.pdf", "nbytes": 19314, "size": 19314, "ent_head": 7.948, "ent_mid": 7.947, "sampled": 4096}
+{"kind": "R", "ts": 9318153770902, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/summary_0009.pdf", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/summary_0009.pdf.locked"}
+{"kind": "O", "ts": 9320155096439, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/budget_0404.csv", "flags": 524290}
+{"kind": "C", "ts": 9320155940194, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/budget_0404.csv", "nbytes": 7728, "size": 7728, "ent_head": 7.949, "sampled": 4096}
+{"kind": "R", "ts": 9320156363059, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/budget_0404.csv", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/budget_0404.csv.locked"}
+{"kind": "O", "ts": 9322175394804, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/report_0207.json", "flags": 524290}
+{"kind": "C", "ts": 9322177654045, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/report_0207.json", "nbytes": 15042, "size": 15042, "ent_head": 7.956, "ent_mid": 7.953, "sampled": 4096}
+{"kind": "R", "ts": 9322177761973, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/report_0207.json", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/report_0207.json.locked"}
+{"kind": "O", "ts": 9324186114389, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/estimate_0428.json", "flags": 524290}
+{"kind": "C", "ts": 9324187393245, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/estimate_0428.json", "nbytes": 22921, "size": 22921, "ent_head": 7.956, "ent_mid": 7.957, "sampled": 4096}
+{"kind": "R", "ts": 9324187581834, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/estimate_0428.json", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/estimate_0428.json.locked"}
+{"kind": "O", "ts": 9326190125365, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/data_0382.csv", "flags": 524290}
+{"kind": "C", "ts": 9326191316699, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/data_0382.csv", "nbytes": 2391, "size": 2391, "ent_head": 7.917, "sampled": 2391}
+{"kind": "R", "ts": 9326191459099, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/data_0382.csv", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/data_0382.csv.locked"}
+{"kind": "O", "ts": 9328193536743, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/update_0034.c", "flags": 524290}
+{"kind": "C", "ts": 9328193909327, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/update_0034.c", "nbytes": 1096, "size": 1096, "ent_head": 7.839, "sampled": 1096}
+{"kind": "R", "ts": 9328193934772, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/update_0034.c", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/update_0034.c.locked"}
+{"kind": "O", "ts": 9330195991111, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/statement_0409.docx", "flags": 524290}
+{"kind": "C", "ts": 9330197247686, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/statement_0409.docx", "nbytes": 12714, "size": 12714, "ent_head": 7.959, "ent_mid": 7.956, "sampled": 4096}
+{"kind": "R", "ts": 9330197364379, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/statement_0409.docx", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/statement_0409.docx.locked"}
+{"kind": "O", "ts": 9332198522597, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/treasury_0156.c", "flags": 524290}
+{"kind": "C", "ts": 9332199172984, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/treasury_0156.c", "nbytes": 1298, "size": 1298, "ent_head": 7.839, "sampled": 1298}
+{"kind": "R", "ts": 9332199300293, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/treasury_0156.c", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/treasury_0156.c.locked"}
+{"kind": "O", "ts": 9334217141098, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/photos/schedule_0267.png", "flags": 524290}
+{"kind": "C", "ts": 9334217691570, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/photos/schedule_0267.png", "nbytes": 7028, "size": 7028, "ent_head": 7.953, "sampled": 4096}
+{"kind": "R", "ts": 9334217802932, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/photos/schedule_0267.png", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/photos/schedule_0267.png.locked"}
+{"kind": "O", "ts": 9336219165143, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/note_0202.c", "flags": 524290}
+{"kind": "C", "ts": 9336219742190, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/note_0202.c", "nbytes": 2523, "size": 2523, "ent_head": 7.921, "sampled": 2523}
+{"kind": "R", "ts": 9336219855134, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/note_0202.c", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/note_0202.c.locked"}
+{"kind": "O", "ts": 9338236290066, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/week_0211.log", "flags": 524290}
+{"kind": "C", "ts": 9338236732176, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/week_0211.log", "nbytes": 2947, "size": 2947, "ent_head": 7.932, "sampled": 2947}
+{"kind": "R", "ts": 9338236760191, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/week_0211.log", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/week_0211.log.locked"}
+{"kind": "O", "ts": 9338349226402, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/cgroup.subtree_control", "flags": 524865}
+{"kind": "C", "ts": 9338350396459, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/cgroup.subtree_control", "nbytes": 31, "size": 0, "ent_head": 0.0, "sampled": 0}
+{"kind": "O", "ts": 9338350992222, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/memory.min", "flags": 524545}
+{"kind": "C", "ts": 9338351189328, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/memory.min", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "O", "ts": 9338351265747, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/memory.low", "flags": 524545}
+{"kind": "C", "ts": 9338351436897, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/memory.low", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "O", "ts": 9338351449801, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/memory.high", "flags": 524545}
+{"kind": "C", "ts": 9338351476895, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/memory.high", "nbytes": 4, "size": 0, "ent_head": 2.0, "sampled": 4}
+{"kind": "O", "ts": 9338351482420, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/memory.max", "flags": 524545}
+{"kind": "C", "ts": 9338351498560, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/memory.max", "nbytes": 4, "size": 0, "ent_head": 2.0, "sampled": 4}
+{"kind": "O", "ts": 9338351503180, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/memory.swap.max", "flags": 524545}
+{"kind": "C", "ts": 9338351866202, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/memory.swap.max", "nbytes": 4, "size": 0, "ent_head": 2.0, "sampled": 4}
+{"kind": "O", "ts": 9338351879338, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/memory.zswap.max", "flags": 524545}
+{"kind": "O", "ts": 9338351898692, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/memory.oom.group", "flags": 524545}
+{"kind": "C", "ts": 9338352485635, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/memory.oom.group", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "O", "ts": 9338358472608, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/pids.max", "flags": 524545}
+{"kind": "C", "ts": 9338358571121, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/pids.max", "nbytes": 5, "size": 0, "ent_head": 1.922, "sampled": 5}
+{"kind": "R", "ts": 9338360828227, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/run/systemd/units/.#invocation:wsl-pro.serviced8b7512ab221d4ae", "path2": "/run/systemd/units/invocation:wsl-pro.service"}
+{"kind": "O", "ts": 9338387663464, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/cgroup.procs", "flags": 524545}
+{"kind": "F", "ts": 9338389353525, "pid": 10253, "ppid": 1, "comm": "9", "path": ""}
+{"kind": "C", "ts": 9338393035850, "pid": 1, "ppid": 1, "comm": "systemd", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/cgroup.procs", "nbytes": 6, "size": 0, "ent_head": 2.585, "sampled": 6}
+{"kind": "O", "ts": 9338449974414, "pid": 10253, "ppid": 1, "comm": "9", "path": "", "flags": 524545}
+{"kind": "O", "ts": 9338454858422, "pid": 10253, "ppid": 1, "comm": "(-service)", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/cgroup.procs", "flags": 524545}
+{"kind": "C", "ts": 9338464378824, "pid": 10253, "ppid": 1, "comm": "(-service)", "path": "/sys/fs/cgroup/system.slice/wsl-pro.service/cgroup.procs", "nbytes": 6, "size": 0, "ent_head": 2.585, "sampled": 6}
+{"kind": "O", "ts": 9338466061448, "pid": 46, "ppid": 1, "comm": "systemd-journal", "path": "/run/systemd/journal/streams/.#9:310783237805d648560f0", "flags": 524738}
+{"kind": "R", "ts": 9338466868877, "pid": 46, "ppid": 1, "comm": "systemd-journal", "path": "/run/systemd/journal/streams/.#9:310783237805d648560f0", "path2": "/run/systemd/journal/streams/9:31078"}
+{"kind": "C", "ts": 9338466928861, "pid": 46, "ppid": 1, "comm": "systemd-journal", "path": "/run/systemd/journal/streams/.#9:310783237805d648560f0", "nbytes": 214}
+{"kind": "F", "ts": 9338545204545, "pid": 10253, "ppid": 1, "comm": "wsl-pro-service", "path": ""}
+{"kind": "F", "ts": 9338637598355, "pid": 10260, "ppid": 10253, "comm": "cmd.exe", "path": ""}
+{"kind": "O", "ts": 9338654734508, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue", "flags": 524481}
+{"kind": "C", "ts": 9338654830506, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue", "nbytes": 0}
+{"kind": "O", "ts": 9338661465719, "pid": 10262, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "flags": 524545}
+{"kind": "C", "ts": 9338661570545, "pid": 10262, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "O", "ts": 9338663747781, "pid": 10263, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "flags": 524545}
+{"kind": "C", "ts": 9338663833944, "pid": 10263, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "O", "ts": 9338665955393, "pid": 10264, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "flags": 524545}
+{"kind": "C", "ts": 9338666037055, "pid": 10264, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "O", "ts": 9338673507736, "pid": 10265, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "flags": 524545}
+{"kind": "C", "ts": 9338673622778, "pid": 10265, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "U", "ts": 9338705346129, "pid": 10263, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+vmbus:db53e113-f51b-11f1-b6ec-b882f275c572"}
+{"kind": "U", "ts": 9338705438211, "pid": 10264, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+vmbus:db53e114-f51b-11f1-b6ec-b882f275c572"}
+{"kind": "U", "ts": 9338705748790, "pid": 10262, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+vmbus:db53e112-f51b-11f1-b6ec-b882f275c572"}
+{"kind": "U", "ts": 9338705941556, "pid": 10265, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+vmbus:db53e115-f51b-11f1-b6ec-b882f275c572"}
+{"kind": "U", "ts": 9338709985712, "pid": 10264, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+vmbus:db53e113-f51b-11f1-b6ec-b882f275c572"}
+{"kind": "U", "ts": 9338709996385, "pid": 10262, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+vmbus:db53e114-f51b-11f1-b6ec-b882f275c572"}
+{"kind": "U", "ts": 9338710117021, "pid": 10263, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+vmbus:db53e115-f51b-11f1-b6ec-b882f275c572"}
+{"kind": "U", "ts": 9338710563790, "pid": 10264, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+channels:59"}
+{"kind": "U", "ts": 9338710706660, "pid": 10263, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+channels:61"}
+{"kind": "U", "ts": 9338711125974, "pid": 10265, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+vmbus:db53e112-f51b-11f1-b6ec-b882f275c572"}
+{"kind": "U", "ts": 9338711246711, "pid": 10262, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+channels:60"}
+{"kind": "U", "ts": 9338711789134, "pid": 10265, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+channels:58"}
+{"kind": "U", "ts": 9338711943870, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "O", "ts": 9338777682592, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue", "flags": 524481}
+{"kind": "C", "ts": 9338777835321, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue", "nbytes": 0}
+{"kind": "U", "ts": 9338778247601, "pid": 10262, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+channels:60"}
+{"kind": "U", "ts": 9338778299412, "pid": 10265, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+vmbus:db53e114-f51b-11f1-b6ec-b882f275c572"}
+{"kind": "U", "ts": 9338778336899, "pid": 10264, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+vmbus:db53e113-f51b-11f1-b6ec-b882f275c572"}
+{"kind": "U", "ts": 9338778395995, "pid": 10263, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+channels:59"}
+{"kind": "O", "ts": 9338780906830, "pid": 10266, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "flags": 524545}
+{"kind": "C", "ts": 9338781022892, "pid": 10266, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "U", "ts": 9338781707023, "pid": 10266, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+vmbus:db53e115-f51b-11f1-b6ec-b882f275c572"}
+{"kind": "U", "ts": 9338782538238, "pid": 10266, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+vmbus:db53e114-f51b-11f1-b6ec-b882f275c572"}
+{"kind": "U", "ts": 9338782598509, "pid": 10265, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+vmbus:db53e113-f51b-11f1-b6ec-b882f275c572"}
+{"kind": "U", "ts": 9338782616591, "pid": 10264, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+vmbus:db53e115-f51b-11f1-b6ec-b882f275c572"}
+{"kind": "U", "ts": 9338782791658, "pid": 10262, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+channels:61"}
+{"kind": "U", "ts": 9338783036902, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "F", "ts": 9338785067373, "pid": 10267, "ppid": 10253, "comm": "wslpath", "path": ""}
+{"kind": "O", "ts": 9338790826058, "pid": 10253, "ppid": 1, "comm": "wsl-pro-service", "path": "/dev/null", "flags": 524289}
+{"kind": "O", "ts": 9338790900750, "pid": 10253, "ppid": 1, "comm": "wsl-pro-service", "path": "/dev/null", "flags": 524289}
+{"kind": "C", "ts": 9338792130933, "pid": 10253, "ppid": 1, "comm": "wsl-pro-service", "path": "/dev/null", "nbytes": 0}
+{"kind": "C", "ts": 9338792144272, "pid": 10253, "ppid": 1, "comm": "wsl-pro-service", "path": "/dev/null", "nbytes": 0}
+{"kind": "F", "ts": 9338792668315, "pid": 10268, "ppid": 10253, "comm": "bash", "path": ""}
+{"kind": "O", "ts": 9338793581285, "pid": 10268, "ppid": 10253, "comm": "bash", "path": "", "flags": 2050}
+{"kind": "F", "ts": 9338811007145, "pid": 10269, "ppid": 10268, "comm": "systemctl", "path": ""}
+{"kind": "F", "ts": 9338846181488, "pid": 10268, "ppid": 10253, "comm": "cloud-init", "path": ""}
+{"kind": "O", "ts": 9339877829077, "pid": 10268, "ppid": 10253, "comm": "cloud-init", "path": "/dev/null", "flags": 524290}
+{"kind": "C", "ts": 9339879528823, "pid": 10268, "ppid": 10253, "comm": "cloud-init", "path": "/dev/null", "nbytes": 0}
+{"kind": "F", "ts": 9339880235042, "pid": 10270, "ppid": 10268, "comm": "systemd-detect-", "path": ""}
+{"kind": "F", "ts": 9339962940345, "pid": 10271, "ppid": 10253, "comm": "wslpath", "path": ""}
+{"kind": "O", "ts": 9340238781742, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/plan_0416.txt", "flags": 524290}
+{"kind": "C", "ts": 9340239944711, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/plan_0416.txt", "nbytes": 29371, "size": 29371, "ent_head": 7.959, "ent_mid": 7.941, "sampled": 4096}
+{"kind": "R", "ts": 9340240174776, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/plan_0416.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/plan_0416.txt.locked"}
+{"kind": "U", "ts": 9341794736179, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9341796465262, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9341796629779, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9341797948496, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9341798177872, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/ptp_hyperv/.lock"}
+{"kind": "U", "ts": 9341798187739, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/ptp_hyperv"}
+{"kind": "U", "ts": 9341798195854, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/rtc/.lock"}
+{"kind": "U", "ts": 9341798202160, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/rtc"}
+{"kind": "U", "ts": 9341798205988, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc2/.lock"}
+{"kind": "U", "ts": 9341798210871, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc2"}
+{"kind": "U", "ts": 9341798214665, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc1/.lock"}
+{"kind": "U", "ts": 9341798218700, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc1"}
+{"kind": "U", "ts": 9341798222389, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc0/.lock"}
+{"kind": "U", "ts": 9341798226642, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc0"}
+{"kind": "U", "ts": 9341798230819, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248087f47301923f0b78583e7709/.lock"}
+{"kind": "U", "ts": 9341798236456, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248087f47301923f0b78583e7709"}
+{"kind": "U", "ts": 9341798240233, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f27/.lock"}
+{"kind": "U", "ts": 9341798244351, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f27"}
+{"kind": "U", "ts": 9341798248075, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248087f47301923f0b78583e7709/.lock"}
+{"kind": "U", "ts": 9341798252563, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248087f47301923f0b78583e7709"}
+{"kind": "U", "ts": 9341798256654, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f95bf1fda-0718-412d-8e02-62d72323878e/.lock"}
+{"kind": "U", "ts": 9341798261171, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f95bf1fda-0718-412d-8e02-62d72323878e"}
+{"kind": "U", "ts": 9341798264712, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:2/.lock"}
+{"kind": "U", "ts": 9341798269307, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:2"}
+{"kind": "U", "ts": 9341798272975, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480868249a0407bd58c47bd59e3/.lock"}
+{"kind": "U", "ts": 9341798277422, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480868249a0407bd58c47bd59e3"}
+{"kind": "U", "ts": 9341798280946, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:0/.lock"}
+{"kind": "U", "ts": 9341798286216, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:0"}
+{"kind": "U", "ts": 9341798289813, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480868249a0407bd58c47bd59e3/.lock"}
+{"kind": "U", "ts": 9341798294200, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480868249a0407bd58c47bd59e3"}
+{"kind": "U", "ts": 9341798297741, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f25/.lock"}
+{"kind": "U", "ts": 9341798302279, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f25"}
+{"kind": "U", "ts": 9341798305951, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248079c3267ebefc2a591f5510fa/.lock"}
+{"kind": "U", "ts": 9341798310105, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248079c3267ebefc2a591f5510fa"}
+{"kind": "U", "ts": 9341798313724, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248079c3267ebefc2a591f5510fa/.lock"}
+{"kind": "U", "ts": 9341798317962, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248079c3267ebefc2a591f5510fa"}
+{"kind": "U", "ts": 9341798321492, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:1/.lock"}
+{"kind": "U", "ts": 9341798325560, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:1"}
+{"kind": "U", "ts": 9341798329200, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f26/.lock"}
+{"kind": "U", "ts": 9341798333170, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f26"}
+{"kind": "U", "ts": 9341798336668, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f28/.lock"}
+{"kind": "U", "ts": 9341798340457, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f28"}
+{"kind": "U", "ts": 9341798344652, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f615e5e78-0257-499b-9fa0-1515acbbedce/.lock"}
+{"kind": "U", "ts": 9341798348970, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f615e5e78-0257-499b-9fa0-1515acbbedce"}
+{"kind": "U", "ts": 9341798352604, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480a245da0986ea36c81feb87fc/.lock"}
+{"kind": "U", "ts": 9341798356380, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480a245da0986ea36c81feb87fc"}
+{"kind": "U", "ts": 9341798359825, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480a245da0986ea36c81feb87fc/.lock"}
+{"kind": "U", "ts": 9341798363570, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480a245da0986ea36c81feb87fc"}
+{"kind": "U", "ts": 9341798367124, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:3/.lock"}
+{"kind": "U", "ts": 9341798371008, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:3"}
+{"kind": "U", "ts": 9341798374588, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f24/.lock"}
+{"kind": "U", "ts": 9341798378649, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f24"}
+{"kind": "U", "ts": 9341798382244, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f23/.lock"}
+{"kind": "U", "ts": 9341798386373, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f23"}
+{"kind": "U", "ts": 9341798389902, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f19/.lock"}
+{"kind": "U", "ts": 9341798394222, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f19"}
+{"kind": "U", "ts": 9341798397761, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f21/.lock"}
+{"kind": "U", "ts": 9341798402060, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f21"}
+{"kind": "U", "ts": 9341798405484, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f22/.lock"}
+{"kind": "U", "ts": 9341798409418, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f22"}
+{"kind": "U", "ts": 9341798412941, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f17/.lock"}
+{"kind": "U", "ts": 9341798416966, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f17"}
+{"kind": "U", "ts": 9341798420370, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f20/.lock"}
+{"kind": "U", "ts": 9341798425426, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f20"}
+{"kind": "U", "ts": 9341798429679, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f18/.lock"}
+{"kind": "U", "ts": 9341798433926, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f18"}
+{"kind": "O", "ts": 9342246869261, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/order_0418.docx", "flags": 524290}
+{"kind": "C", "ts": 9342247379249, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/order_0418.docx", "nbytes": 2973, "size": 2973, "ent_head": 7.943, "sampled": 2973}
+{"kind": "R", "ts": 9342247434443, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/order_0418.docx", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/order_0418.docx.locked"}
+{"kind": "O", "ts": 9344248960252, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/balance_0417.txt", "flags": 524290}
+{"kind": "C", "ts": 9344249280097, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/balance_0417.txt", "nbytes": 2477, "size": 2477, "ent_head": 7.931, "sampled": 2477}
+{"kind": "R", "ts": 9344249301272, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/balance_0417.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/balance_0417.txt.locked"}
+{"kind": "U", "ts": 9345800438973, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "O", "ts": 9346251752221, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/contract_0143.txt", "flags": 524290}
+{"kind": "C", "ts": 9346252804337, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/contract_0143.txt", "nbytes": 13607, "size": 13607, "ent_head": 7.951, "ent_mid": 7.957, "sampled": 4096}
+{"kind": "R", "ts": 9346252954745, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/contract_0143.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/contract_0143.txt.locked"}
+{"kind": "O", "ts": 9346937524837, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue", "flags": 524481}
+{"kind": "C", "ts": 9346937735986, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue", "nbytes": 0}
+{"kind": "O", "ts": 9346942599188, "pid": 10272, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "flags": 524545}
+{"kind": "C", "ts": 9346942776534, "pid": 10272, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "U", "ts": 9346943868271, "pid": 10272, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+vmbus:db53e112-f51b-11f1-b6ec-b882f275c572"}
+{"kind": "O", "ts": 9346946414390, "pid": 10273, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "flags": 524545}
+{"kind": "C", "ts": 9346946595270, "pid": 10273, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "U", "ts": 9346946844877, "pid": 10273, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+channels:58"}
+{"kind": "U", "ts": 9346948847582, "pid": 10272, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+vmbus:db53e112-f51b-11f1-b6ec-b882f275c572"}
+{"kind": "U", "ts": 9346949473805, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "R", "ts": 9347430110293, "pid": 46, "ppid": 1, "comm": "systemd-journal", "path": "/var/log/journal/087ebf410dad4bccac94521c917aaf7d/system.journal", "path2": "/var/log/journal/087ebf410dad4bccac94521c917aaf7d/system@132b9fcc44ba4bac9dcaccdbb1c0d3b2-0000000000000a31-00066255fd2991de.jou.."}
+{"kind": "O", "ts": 9347449428440, "pid": 46, "ppid": 1, "comm": "systemd-journal", "path": "/var/log/journal/087ebf410dad4bccac94521c917aaf7d/system.journal", "flags": 526338}
+{"kind": "O", "ts": 9347449567821, "pid": 46, "ppid": 1, "comm": "systemd-journal", "path": "/var/log/journal/087ebf410dad4bccac94521c917aaf7d/system.journal", "flags": 526530}
+{"kind": "O", "ts": 9347451399469, "pid": 46, "ppid": 1, "comm": "systemd-journal", "path": "/var/log/journal/087ebf410dad4bccac94521c917aaf7d/fss", "flags": 524546}
+{"kind": "R", "ts": 9347474682368, "pid": 46, "ppid": 1, "comm": "systemd-journal", "path": "/var/log/journal/087ebf410dad4bccac94521c917aaf7d/user-1000.journal", "path2": "/var/log/journal/087ebf410dad4bccac94521c917aaf7d/user-1000@132b9fcc44ba4bac9dcaccdbb1c0d3b2-0000000000000a43-000662562794d00b..."}
+{"kind": "O", "ts": 9347521709952, "pid": 46, "ppid": 1, "comm": "systemd-journal", "path": "/var/log/journal/087ebf410dad4bccac94521c917aaf7d/user-1000.journal", "flags": 526338}
+{"kind": "O", "ts": 9347521831092, "pid": 46, "ppid": 1, "comm": "systemd-journal", "path": "/var/log/journal/087ebf410dad4bccac94521c917aaf7d/user-1000.journal", "flags": 526530}
+{"kind": "O", "ts": 9347523811424, "pid": 46, "ppid": 1, "comm": "systemd-journal", "path": "/var/log/journal/087ebf410dad4bccac94521c917aaf7d/fss", "flags": 524546}
+{"kind": "O", "ts": 9348255416411, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/ledger_0288.log", "flags": 524290}
+{"kind": "C", "ts": 9348255877702, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/ledger_0288.log", "nbytes": 1658, "size": 1658, "ent_head": 7.894, "sampled": 1658}
+{"kind": "R", "ts": 9348255904124, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/ledger_0288.log", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/ledger_0288.log.locked"}
+{"kind": "O", "ts": 9350257100873, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/figure_0372.json", "flags": 524290}
+{"kind": "C", "ts": 9350257566873, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/figure_0372.json", "nbytes": 7797, "size": 7797, "ent_head": 7.955, "sampled": 4096}
+{"kind": "R", "ts": 9350257673776, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/figure_0372.json", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/figure_0372.json.locked"}
+{"kind": "U", "ts": 9350800326976, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9350801594977, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9350801887918, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/ptp_hyperv/.lock"}
+{"kind": "U", "ts": 9350801901310, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/ptp_hyperv"}
+{"kind": "U", "ts": 9350801913021, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/rtc/.lock"}
+{"kind": "U", "ts": 9350801919499, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/rtc"}
+{"kind": "U", "ts": 9350801924568, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc2/.lock"}
+{"kind": "U", "ts": 9350801930811, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc2"}
+{"kind": "U", "ts": 9350801935751, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc1/.lock"}
+{"kind": "U", "ts": 9350801942767, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc1"}
+{"kind": "U", "ts": 9350801947718, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc0/.lock"}
+{"kind": "U", "ts": 9350801953130, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc0"}
+{"kind": "U", "ts": 9350801958367, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248087f47301923f0b78583e7709/.lock"}
+{"kind": "U", "ts": 9350801964281, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248087f47301923f0b78583e7709"}
+{"kind": "U", "ts": 9350801969190, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f27/.lock"}
+{"kind": "U", "ts": 9350801974386, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f27"}
+{"kind": "U", "ts": 9350801979256, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248087f47301923f0b78583e7709/.lock"}
+{"kind": "U", "ts": 9350801984475, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248087f47301923f0b78583e7709"}
+{"kind": "U", "ts": 9350801989309, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f95bf1fda-0718-412d-8e02-62d72323878e/.lock"}
+{"kind": "U", "ts": 9350801994948, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f95bf1fda-0718-412d-8e02-62d72323878e"}
+{"kind": "U", "ts": 9350801999598, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:2/.lock"}
+{"kind": "U", "ts": 9350802005808, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:2"}
+{"kind": "U", "ts": 9350802010661, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480868249a0407bd58c47bd59e3/.lock"}
+{"kind": "U", "ts": 9350802016485, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480868249a0407bd58c47bd59e3"}
+{"kind": "U", "ts": 9350802021355, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:0/.lock"}
+{"kind": "U", "ts": 9350802027571, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:0"}
+{"kind": "U", "ts": 9350802032318, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480868249a0407bd58c47bd59e3/.lock"}
+{"kind": "U", "ts": 9350802038322, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480868249a0407bd58c47bd59e3"}
+{"kind": "U", "ts": 9350802042992, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f25/.lock"}
+{"kind": "U", "ts": 9350802048012, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f25"}
+{"kind": "U", "ts": 9350802052754, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248079c3267ebefc2a591f5510fa/.lock"}
+{"kind": "U", "ts": 9350802058339, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248079c3267ebefc2a591f5510fa"}
+{"kind": "U", "ts": 9350802062934, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248079c3267ebefc2a591f5510fa/.lock"}
+{"kind": "U", "ts": 9350802068083, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248079c3267ebefc2a591f5510fa"}
+{"kind": "U", "ts": 9350802072618, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:1/.lock"}
+{"kind": "U", "ts": 9350802077634, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:1"}
+{"kind": "U", "ts": 9350802082260, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f26/.lock"}
+{"kind": "U", "ts": 9350802087262, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f26"}
+{"kind": "U", "ts": 9350802091825, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f28/.lock"}
+{"kind": "U", "ts": 9350802097452, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f28"}
+{"kind": "U", "ts": 9350802102075, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f615e5e78-0257-499b-9fa0-1515acbbedce/.lock"}
+{"kind": "U", "ts": 9350802107349, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f615e5e78-0257-499b-9fa0-1515acbbedce"}
+{"kind": "U", "ts": 9350802111958, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480a245da0986ea36c81feb87fc/.lock"}
+{"kind": "U", "ts": 9350802116878, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480a245da0986ea36c81feb87fc"}
+{"kind": "U", "ts": 9350802121468, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480a245da0986ea36c81feb87fc/.lock"}
+{"kind": "U", "ts": 9350802127213, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480a245da0986ea36c81feb87fc"}
+{"kind": "U", "ts": 9350802131891, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:3/.lock"}
+{"kind": "U", "ts": 9350802137009, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:3"}
+{"kind": "U", "ts": 9350802141675, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f24/.lock"}
+{"kind": "U", "ts": 9350802150230, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f24"}
+{"kind": "U", "ts": 9350802154975, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f23/.lock"}
+{"kind": "U", "ts": 9350802160347, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f23"}
+{"kind": "U", "ts": 9350802164972, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f19/.lock"}
+{"kind": "U", "ts": 9350802169913, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f19"}
+{"kind": "U", "ts": 9350802174530, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f21/.lock"}
+{"kind": "U", "ts": 9350802179904, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f21"}
+{"kind": "U", "ts": 9350802184496, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f22/.lock"}
+{"kind": "U", "ts": 9350802193859, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f22"}
+{"kind": "U", "ts": 9350802198534, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f17/.lock"}
+{"kind": "U", "ts": 9350802203679, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f17"}
+{"kind": "U", "ts": 9350802208295, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f20/.lock"}
+{"kind": "U", "ts": 9350802213592, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f20"}
+{"kind": "U", "ts": 9350802218024, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f18/.lock"}
+{"kind": "U", "ts": 9350802222917, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f18"}
+{"kind": "O", "ts": 9352258950901, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/update_0443.json", "flags": 524290}
+{"kind": "C", "ts": 9352259895486, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/update_0443.json", "nbytes": 15157, "size": 15157, "ent_head": 7.955, "ent_mid": 7.953, "sampled": 4096}
+{"kind": "R", "ts": 9352260174690, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/update_0443.json", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/update_0443.json.locked"}
+{"kind": "O", "ts": 9352780760236, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue", "flags": 524481}
+{"kind": "C", "ts": 9352780926061, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue", "nbytes": 0}
+{"kind": "O", "ts": 9352783601079, "pid": 10276, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "flags": 524545}
+{"kind": "C", "ts": 9352783769149, "pid": 10276, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "U", "ts": 9352785309289, "pid": 10276, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+power_supply:BAT1"}
+{"kind": "U", "ts": 9352786452617, "pid": 10276, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+power_supply:AC1"}
+{"kind": "U", "ts": 9352786788417, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "O", "ts": 9354266821139, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/delivery_0121.log", "flags": 524290}
+{"kind": "C", "ts": 9354267309436, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/delivery_0121.log", "nbytes": 2334, "size": 2334, "ent_head": 7.906, "sampled": 2334}
+{"kind": "R", "ts": 9354267341691, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/delivery_0121.log", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/delivery_0121.log.locked"}
+{"kind": "U", "ts": 9355800994363, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9355802082119, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9355802440080, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/ptp_hyperv/.lock"}
+{"kind": "U", "ts": 9355802540872, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/ptp_hyperv"}
+{"kind": "U", "ts": 9355802553998, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/rtc/.lock"}
+{"kind": "U", "ts": 9355802560503, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/rtc"}
+{"kind": "U", "ts": 9355802565369, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc2/.lock"}
+{"kind": "U", "ts": 9355802570854, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc2"}
+{"kind": "U", "ts": 9355802575359, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc1/.lock"}
+{"kind": "U", "ts": 9355802580207, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc1"}
+{"kind": "U", "ts": 9355802584414, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc0/.lock"}
+{"kind": "U", "ts": 9355802590213, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc0"}
+{"kind": "U", "ts": 9355802595038, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248087f47301923f0b78583e7709/.lock"}
+{"kind": "U", "ts": 9355802600537, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248087f47301923f0b78583e7709"}
+{"kind": "U", "ts": 9355802605010, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f27/.lock"}
+{"kind": "U", "ts": 9355802609872, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f27"}
+{"kind": "U", "ts": 9355802614242, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248087f47301923f0b78583e7709/.lock"}
+{"kind": "U", "ts": 9355802619129, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248087f47301923f0b78583e7709"}
+{"kind": "U", "ts": 9355802623567, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f95bf1fda-0718-412d-8e02-62d72323878e/.lock"}
+{"kind": "U", "ts": 9355802629008, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f95bf1fda-0718-412d-8e02-62d72323878e"}
+{"kind": "U", "ts": 9355802633291, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:2/.lock"}
+{"kind": "U", "ts": 9355802638188, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:2"}
+{"kind": "U", "ts": 9355802642434, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480868249a0407bd58c47bd59e3/.lock"}
+{"kind": "U", "ts": 9355802648122, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480868249a0407bd58c47bd59e3"}
+{"kind": "U", "ts": 9355802652360, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:0/.lock"}
+{"kind": "U", "ts": 9355802658077, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:0"}
+{"kind": "U", "ts": 9355802662249, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480868249a0407bd58c47bd59e3/.lock"}
+{"kind": "U", "ts": 9355802667262, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480868249a0407bd58c47bd59e3"}
+{"kind": "U", "ts": 9355802671491, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f25/.lock"}
+{"kind": "U", "ts": 9355802676067, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f25"}
+{"kind": "U", "ts": 9355802680454, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248079c3267ebefc2a591f5510fa/.lock"}
+{"kind": "U", "ts": 9355802685704, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248079c3267ebefc2a591f5510fa"}
+{"kind": "U", "ts": 9355802689889, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248079c3267ebefc2a591f5510fa/.lock"}
+{"kind": "U", "ts": 9355802694577, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248079c3267ebefc2a591f5510fa"}
+{"kind": "U", "ts": 9355802698889, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:1/.lock"}
+{"kind": "U", "ts": 9355802703521, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:1"}
+{"kind": "U", "ts": 9355802707824, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f26/.lock"}
+{"kind": "U", "ts": 9355802712386, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f26"}
+{"kind": "U", "ts": 9355802716691, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f28/.lock"}
+{"kind": "U", "ts": 9355802722030, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f28"}
+{"kind": "U", "ts": 9355802726199, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f615e5e78-0257-499b-9fa0-1515acbbedce/.lock"}
+{"kind": "U", "ts": 9355802731081, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f615e5e78-0257-499b-9fa0-1515acbbedce"}
+{"kind": "U", "ts": 9355802735193, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480a245da0986ea36c81feb87fc/.lock"}
+{"kind": "U", "ts": 9355802739926, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480a245da0986ea36c81feb87fc"}
+{"kind": "U", "ts": 9355802744025, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480a245da0986ea36c81feb87fc/.lock"}
+{"kind": "U", "ts": 9355802749120, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480a245da0986ea36c81feb87fc"}
+{"kind": "U", "ts": 9355802753332, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:3/.lock"}
+{"kind": "U", "ts": 9355802757985, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:3"}
+{"kind": "U", "ts": 9355802762085, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f24/.lock"}
+{"kind": "U", "ts": 9355802766918, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f24"}
+{"kind": "U", "ts": 9355802771088, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f23/.lock"}
+{"kind": "U", "ts": 9355802776122, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f23"}
+{"kind": "U", "ts": 9355802780201, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f19/.lock"}
+{"kind": "U", "ts": 9355802784797, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f19"}
+{"kind": "U", "ts": 9355802788877, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f21/.lock"}
+{"kind": "U", "ts": 9355802793652, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f21"}
+{"kind": "U", "ts": 9355802798240, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f22/.lock"}
+{"kind": "U", "ts": 9355802803812, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f22"}
+{"kind": "U", "ts": 9355802808004, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f17/.lock"}
+{"kind": "U", "ts": 9355802812538, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f17"}
+{"kind": "U", "ts": 9355802816617, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f20/.lock"}
+{"kind": "U", "ts": 9355802821551, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f20"}
+{"kind": "U", "ts": 9355802825584, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f18/.lock"}
+{"kind": "U", "ts": 9355802829961, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f18"}
+{"kind": "O", "ts": 9356269521834, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/client_0345.csv", "flags": 524290}
+{"kind": "C", "ts": 9356269918107, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/client_0345.csv", "nbytes": 3820, "size": 3820, "ent_head": 7.951, "sampled": 3820}
+{"kind": "R", "ts": 9356269957522, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/client_0345.csv", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/client_0345.csv.locked"}
+{"kind": "O", "ts": 9358273972286, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/invoice_0162.txt", "flags": 524290}
+{"kind": "C", "ts": 9358274679282, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/invoice_0162.txt", "nbytes": 9769, "size": 9769, "ent_head": 7.957, "ent_mid": 7.955, "sampled": 4096}
+{"kind": "R", "ts": 9358274799837, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/invoice_0162.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/invoice_0162.txt.locked"}
+{"kind": "U", "ts": 9359810041938, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "O", "ts": 9360276995266, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/summary_0019.docx", "flags": 524290}
+{"kind": "C", "ts": 9360277374996, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/summary_0019.docx", "nbytes": 1726, "size": 1726, "ent_head": 7.879, "sampled": 1726}
+{"kind": "R", "ts": 9360277400863, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/summary_0019.docx", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/summary_0019.docx.locked"}
+{"kind": "O", "ts": 9362279837491, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/report_0323.json", "flags": 524290}
+{"kind": "C", "ts": 9362280878823, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/report_0323.json", "nbytes": 28422, "size": 28422, "ent_head": 7.957, "ent_mid": 7.956, "sampled": 4096}
+{"kind": "R", "ts": 9362280989350, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/report_0323.json", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/report_0323.json.locked"}
+{"kind": "O", "ts": 9364282659688, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/quarter_0257.txt", "flags": 524290}
+{"kind": "C", "ts": 9364283918230, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/quarter_0257.txt", "nbytes": 32927, "size": 32927, "ent_head": 7.957, "ent_mid": 7.957, "sampled": 4096}
+{"kind": "R", "ts": 9364284173263, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/quarter_0257.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/quarter_0257.txt.locked"}
+{"kind": "O", "ts": 9366075623678, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue", "flags": 524481}
+{"kind": "C", "ts": 9366075768886, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue", "nbytes": 0}
+{"kind": "O", "ts": 9366078105690, "pid": 10277, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "flags": 524545}
+{"kind": "C", "ts": 9366078648119, "pid": 10277, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "U", "ts": 9366079269316, "pid": 10277, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+power_supply:BAT1"}
+{"kind": "O", "ts": 9366080489140, "pid": 10278, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "flags": 524545}
+{"kind": "C", "ts": 9366080628066, "pid": 10278, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "U", "ts": 9366081238228, "pid": 10278, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+power_supply:AC1"}
+{"kind": "U", "ts": 9366081492085, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "O", "ts": 9366288595667, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/tax_0485.json", "flags": 524290}
+{"kind": "C", "ts": 9366289519091, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/tax_0485.json", "nbytes": 5190, "size": 5190, "ent_head": 7.956, "sampled": 4096}
+{"kind": "R", "ts": 9366289632678, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/tax_0485.json", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/tax_0485.json.locked"}
+{"kind": "O", "ts": 9368292818353, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/salary_0136.c", "flags": 524290}
+{"kind": "C", "ts": 9368293145486, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/salary_0136.c", "nbytes": 2911, "size": 2911, "ent_head": 7.922, "sampled": 2911}
+{"kind": "R", "ts": 9368293177850, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/salary_0136.c", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/salary_0136.c.locked"}
+{"kind": "U", "ts": 9369807022030, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9369807769769, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9369808870874, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9369809072029, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/ptp_hyperv/.lock"}
+{"kind": "U", "ts": 9369809081880, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/ptp_hyperv"}
+{"kind": "U", "ts": 9369809089762, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/rtc/.lock"}
+{"kind": "U", "ts": 9369809094230, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/rtc"}
+{"kind": "U", "ts": 9369809097838, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc2/.lock"}
+{"kind": "U", "ts": 9369809101933, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc2"}
+{"kind": "U", "ts": 9369809105284, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc1/.lock"}
+{"kind": "U", "ts": 9369809109410, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc1"}
+{"kind": "U", "ts": 9369809112867, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc0/.lock"}
+{"kind": "U", "ts": 9369809117295, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc0"}
+{"kind": "U", "ts": 9369809121111, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248087f47301923f0b78583e7709/.lock"}
+{"kind": "U", "ts": 9369809125262, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248087f47301923f0b78583e7709"}
+{"kind": "U", "ts": 9369809128657, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f27/.lock"}
+{"kind": "U", "ts": 9369809132760, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f27"}
+{"kind": "U", "ts": 9369809136231, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248087f47301923f0b78583e7709/.lock"}
+{"kind": "U", "ts": 9369809140208, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248087f47301923f0b78583e7709"}
+{"kind": "U", "ts": 9369809143579, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f95bf1fda-0718-412d-8e02-62d72323878e/.lock"}
+{"kind": "U", "ts": 9369809148350, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f95bf1fda-0718-412d-8e02-62d72323878e"}
+{"kind": "U", "ts": 9369809152027, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:2/.lock"}
+{"kind": "U", "ts": 9369809155983, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:2"}
+{"kind": "U", "ts": 9369809159397, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480868249a0407bd58c47bd59e3/.lock"}
+{"kind": "U", "ts": 9369809164098, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480868249a0407bd58c47bd59e3"}
+{"kind": "U", "ts": 9369809167422, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:0/.lock"}
+{"kind": "U", "ts": 9369809172289, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:0"}
+{"kind": "U", "ts": 9369809175668, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480868249a0407bd58c47bd59e3/.lock"}
+{"kind": "U", "ts": 9369809179851, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480868249a0407bd58c47bd59e3"}
+{"kind": "U", "ts": 9369809183222, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f25/.lock"}
+{"kind": "U", "ts": 9369809186764, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f25"}
+{"kind": "U", "ts": 9369809190201, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248079c3267ebefc2a591f5510fa/.lock"}
+{"kind": "U", "ts": 9369809194018, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248079c3267ebefc2a591f5510fa"}
+{"kind": "U", "ts": 9369809197409, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248079c3267ebefc2a591f5510fa/.lock"}
+{"kind": "U", "ts": 9369809201260, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248079c3267ebefc2a591f5510fa"}
+{"kind": "U", "ts": 9369809204522, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:1/.lock"}
+{"kind": "U", "ts": 9369809208501, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:1"}
+{"kind": "U", "ts": 9369809211798, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f26/.lock"}
+{"kind": "U", "ts": 9369809215890, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f26"}
+{"kind": "U", "ts": 9369809219226, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f28/.lock"}
+{"kind": "U", "ts": 9369809222928, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f28"}
+{"kind": "U", "ts": 9369809226245, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f615e5e78-0257-499b-9fa0-1515acbbedce/.lock"}
+{"kind": "U", "ts": 9369809230161, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f615e5e78-0257-499b-9fa0-1515acbbedce"}
+{"kind": "U", "ts": 9369809233531, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480a245da0986ea36c81feb87fc/.lock"}
+{"kind": "U", "ts": 9369809237391, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480a245da0986ea36c81feb87fc"}
+{"kind": "U", "ts": 9369809240731, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480a245da0986ea36c81feb87fc/.lock"}
+{"kind": "U", "ts": 9369809244763, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480a245da0986ea36c81feb87fc"}
+{"kind": "U", "ts": 9369809248082, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:3/.lock"}
+{"kind": "U", "ts": 9369809251800, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:3"}
+{"kind": "U", "ts": 9369809255196, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f24/.lock"}
+{"kind": "U", "ts": 9369809259007, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f24"}
+{"kind": "U", "ts": 9369809262403, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f23/.lock"}
+{"kind": "U", "ts": 9369809266549, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f23"}
+{"kind": "U", "ts": 9369809269880, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f19/.lock"}
+{"kind": "U", "ts": 9369809273703, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f19"}
+{"kind": "U", "ts": 9369809277120, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f21/.lock"}
+{"kind": "U", "ts": 9369809281956, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f21"}
+{"kind": "U", "ts": 9369809285397, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f22/.lock"}
+{"kind": "U", "ts": 9369809289447, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f22"}
+{"kind": "U", "ts": 9369809292539, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f17/.lock"}
+{"kind": "U", "ts": 9369809296152, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f17"}
+{"kind": "U", "ts": 9369809299475, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f20/.lock"}
+{"kind": "U", "ts": 9369809303291, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f20"}
+{"kind": "U", "ts": 9369809306671, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f18/.lock"}
+{"kind": "U", "ts": 9369809310536, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f18"}
+{"kind": "O", "ts": 9370303042757, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/client_0089.txt", "flags": 524290}
+{"kind": "C", "ts": 9370303505899, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/client_0089.txt", "nbytes": 6580, "size": 6580, "ent_head": 7.957, "sampled": 4096}
+{"kind": "R", "ts": 9370303554779, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/client_0089.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/client_0089.txt.locked"}
+{"kind": "O", "ts": 9372306514920, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/statement_0151.txt", "flags": 524290}
+{"kind": "C", "ts": 9372307145536, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/statement_0151.txt", "nbytes": 10341, "size": 10341, "ent_head": 7.953, "ent_mid": 7.958, "sampled": 4096}
+{"kind": "R", "ts": 9372307351046, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/statement_0151.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/statement_0151.txt.locked"}
+{"kind": "U", "ts": 9373794073309, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "O", "ts": 9374310945707, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/salary_0472.md", "flags": 524290}
+{"kind": "C", "ts": 9374312370485, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/salary_0472.md", "nbytes": 6579, "size": 6579, "ent_head": 7.95, "sampled": 4096}
+{"kind": "R", "ts": 9374312559663, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/salary_0472.md", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/salary_0472.md.locked"}
+{"kind": "O", "ts": 9376315987876, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/policy_0030.c", "flags": 524290}
+{"kind": "C", "ts": 9376316489566, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/policy_0030.c", "nbytes": 2208, "size": 2208, "ent_head": 7.914, "sampled": 2208}
+{"kind": "R", "ts": 9376316576497, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/policy_0030.c", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/policy_0030.c.locked"}
+{"kind": "O", "ts": 9378321093962, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/minutes_0029.txt", "flags": 524290}
+{"kind": "C", "ts": 9378321526522, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/minutes_0029.txt", "nbytes": 12037, "size": 12037, "ent_head": 7.953, "ent_mid": 7.953, "sampled": 4096}
+{"kind": "R", "ts": 9378321611076, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/minutes_0029.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/minutes_0029.txt.locked"}
+{"kind": "O", "ts": 9380325429470, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/update_0495.c", "flags": 524290}
+{"kind": "C", "ts": 9380325921176, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/update_0495.c", "nbytes": 2169, "size": 2169, "ent_head": 7.918, "sampled": 2169}
+{"kind": "R", "ts": 9380325954015, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/update_0495.c", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/update_0495.c.locked"}
+{"kind": "O", "ts": 9382330975980, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/quarter_0469.txt", "flags": 524290}
+{"kind": "C", "ts": 9382332472844, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/quarter_0469.txt", "nbytes": 31233, "size": 31233, "ent_head": 7.946, "ent_mid": 7.961, "sampled": 4096}
+{"kind": "R", "ts": 9382332592511, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/quarter_0469.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/quarter_0469.txt.locked"}
+{"kind": "O", "ts": 9384336250999, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/meeting_0095.txt", "flags": 524290}
+{"kind": "C", "ts": 9384337582316, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/meeting_0095.txt", "nbytes": 33950, "size": 33950, "ent_head": 7.949, "ent_mid": 7.954, "sampled": 4096}
+{"kind": "R", "ts": 9384337698803, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/meeting_0095.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/meeting_0095.txt.locked"}
+{"kind": "O", "ts": 9386340375542, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/contract_0438.txt", "flags": 524290}
+{"kind": "C", "ts": 9386341517885, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/contract_0438.txt", "nbytes": 17048, "size": 17048, "ent_head": 7.954, "ent_mid": 7.953, "sampled": 4096}
+{"kind": "R", "ts": 9386341647719, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/contract_0438.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/contract_0438.txt.locked"}
+{"kind": "O", "ts": 9388344611363, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/meeting_0242.docx", "flags": 524290}
+{"kind": "C", "ts": 9388345203255, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/meeting_0242.docx", "nbytes": 6384, "size": 6384, "ent_head": 7.96, "sampled": 4096}
+{"kind": "R", "ts": 9388345385810, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/meeting_0242.docx", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/meeting_0242.docx.locked"}
+{"kind": "O", "ts": 9390352710148, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/receipt_0265.csv", "flags": 524290}
+{"kind": "C", "ts": 9390353252425, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/receipt_0265.csv", "nbytes": 10096, "size": 10096, "ent_head": 7.952, "ent_mid": 7.958, "sampled": 4096}
+{"kind": "R", "ts": 9390353404346, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/receipt_0265.csv", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/receipt_0265.csv.locked"}
+{"kind": "O", "ts": 9392357711919, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/schedule_0059.txt", "flags": 524290}
+{"kind": "C", "ts": 9392358138545, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/schedule_0059.txt", "nbytes": 5521, "size": 5521, "ent_head": 7.956, "sampled": 4096}
+{"kind": "R", "ts": 9392358190584, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/schedule_0059.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/schedule_0059.txt.locked"}
+{"kind": "O", "ts": 9394368305383, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/budget_0070.docx", "flags": 524290}
+{"kind": "C", "ts": 9394368708245, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/budget_0070.docx", "nbytes": 2733, "size": 2733, "ent_head": 7.93, "sampled": 2733}
+{"kind": "R", "ts": 9394368735894, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/budget_0070.docx", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/budget_0070.docx.locked"}
+{"kind": "O", "ts": 9396372588880, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/quarter_0249.docx", "flags": 524290}
+{"kind": "C", "ts": 9396373119660, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/quarter_0249.docx", "nbytes": 4979, "size": 4979, "ent_head": 7.954, "sampled": 4096}
+{"kind": "R", "ts": 9396373177612, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/quarter_0249.docx", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/documents/quarter_0249.docx.locked"}
+{"kind": "O", "ts": 9398375962073, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/delivery_0457.csv", "flags": 524290}
+{"kind": "C", "ts": 9398376847852, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/delivery_0457.csv", "nbytes": 43061, "size": 43061, "ent_head": 7.955, "ent_mid": 7.959, "sampled": 4096}
+{"kind": "R", "ts": 9398376927458, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/delivery_0457.csv", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/delivery_0457.csv.locked"}
+{"kind": "O", "ts": 9400379400600, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/photos/salary_0153.png", "flags": 524290}
+{"kind": "C", "ts": 9400385422991, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/photos/salary_0153.png", "nbytes": 171720, "size": 171720, "ent_head": 7.953, "ent_mid": 7.951, "sampled": 4096}
+{"kind": "R", "ts": 9400385550156, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/photos/salary_0153.png", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/photos/salary_0153.png.locked"}
+{"kind": "O", "ts": 9402387757096, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/review_0290.txt", "flags": 524290}
+{"kind": "C", "ts": 9402389222872, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/review_0290.txt", "nbytes": 11144, "size": 11144, "ent_head": 7.951, "ent_mid": 7.954, "sampled": 4096}
+{"kind": "R", "ts": 9402389363362, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/review_0290.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/review_0290.txt.locked"}
+{"kind": "O", "ts": 9402992716155, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue", "flags": 524481}
+{"kind": "C", "ts": 9402992874845, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue", "nbytes": 0}
+{"kind": "O", "ts": 9402998552461, "pid": 10280, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "flags": 524545}
+{"kind": "O", "ts": 9402999414318, "pid": 10279, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "flags": 524545}
+{"kind": "C", "ts": 9402999493362, "pid": 10280, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "C", "ts": 9402999500125, "pid": 10279, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "U", "ts": 9403000154515, "pid": 10279, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+power_supply:BAT1"}
+{"kind": "U", "ts": 9403001872069, "pid": 10280, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+power_supply:AC1"}
+{"kind": "U", "ts": 9403002189343, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "O", "ts": 9404391033420, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/total_0001.txt", "flags": 524290}
+{"kind": "C", "ts": 9404391818061, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/total_0001.txt", "nbytes": 21199, "size": 21199, "ent_head": 7.958, "ent_mid": 7.955, "sampled": 4096}
+{"kind": "R", "ts": 9404391971865, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/total_0001.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/total_0001.txt.locked"}
+{"kind": "O", "ts": 9406393439231, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/order_0436.txt", "flags": 524290}
+{"kind": "C", "ts": 9406393812327, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/order_0436.txt", "nbytes": 1800, "size": 1800, "ent_head": 7.892, "sampled": 1800}
+{"kind": "R", "ts": 9406393837254, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/order_0436.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/order_0436.txt.locked"}
+{"kind": "U", "ts": 9406794750406, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9406795732825, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9406797508441, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9406797760142, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/ptp_hyperv/.lock"}
+{"kind": "U", "ts": 9406797771052, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/ptp_hyperv"}
+{"kind": "U", "ts": 9406797779990, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/rtc/.lock"}
+{"kind": "U", "ts": 9406797785008, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/rtc"}
+{"kind": "U", "ts": 9406797788823, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc2/.lock"}
+{"kind": "U", "ts": 9406797793768, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc2"}
+{"kind": "U", "ts": 9406797797619, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc1/.lock"}
+{"kind": "U", "ts": 9406797801826, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc1"}
+{"kind": "U", "ts": 9406797805404, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc0/.lock"}
+{"kind": "U", "ts": 9406797809702, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc0"}
+{"kind": "U", "ts": 9406797813758, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248087f47301923f0b78583e7709/.lock"}
+{"kind": "U", "ts": 9406797818183, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248087f47301923f0b78583e7709"}
+{"kind": "U", "ts": 9406797821973, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f27/.lock"}
+{"kind": "U", "ts": 9406797826156, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f27"}
+{"kind": "U", "ts": 9406797829928, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248087f47301923f0b78583e7709/.lock"}
+{"kind": "U", "ts": 9406797835014, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248087f47301923f0b78583e7709"}
+{"kind": "U", "ts": 9406797838803, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f95bf1fda-0718-412d-8e02-62d72323878e/.lock"}
+{"kind": "U", "ts": 9406797844745, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f95bf1fda-0718-412d-8e02-62d72323878e"}
+{"kind": "U", "ts": 9406797848410, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:2/.lock"}
+{"kind": "U", "ts": 9406797854079, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:2"}
+{"kind": "U", "ts": 9406797857718, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480868249a0407bd58c47bd59e3/.lock"}
+{"kind": "U", "ts": 9406797861858, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480868249a0407bd58c47bd59e3"}
+{"kind": "U", "ts": 9406797865411, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:0/.lock"}
+{"kind": "U", "ts": 9406797869837, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:0"}
+{"kind": "U", "ts": 9406797873805, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480868249a0407bd58c47bd59e3/.lock"}
+{"kind": "U", "ts": 9406797878058, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480868249a0407bd58c47bd59e3"}
+{"kind": "U", "ts": 9406797881654, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f25/.lock"}
+{"kind": "U", "ts": 9406797885842, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f25"}
+{"kind": "U", "ts": 9406797889641, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248079c3267ebefc2a591f5510fa/.lock"}
+{"kind": "U", "ts": 9406797894056, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248079c3267ebefc2a591f5510fa"}
+{"kind": "U", "ts": 9406797897603, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248079c3267ebefc2a591f5510fa/.lock"}
+{"kind": "U", "ts": 9406797901527, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248079c3267ebefc2a591f5510fa"}
+{"kind": "U", "ts": 9406797905047, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:1/.lock"}
+{"kind": "U", "ts": 9406797909112, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:1"}
+{"kind": "U", "ts": 9406797912679, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f26/.lock"}
+{"kind": "U", "ts": 9406797917180, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f26"}
+{"kind": "U", "ts": 9406797920689, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f28/.lock"}
+{"kind": "U", "ts": 9406797925158, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f28"}
+{"kind": "U", "ts": 9406797928625, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f615e5e78-0257-499b-9fa0-1515acbbedce/.lock"}
+{"kind": "U", "ts": 9406797932876, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f615e5e78-0257-499b-9fa0-1515acbbedce"}
+{"kind": "U", "ts": 9406797936375, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480a245da0986ea36c81feb87fc/.lock"}
+{"kind": "U", "ts": 9406797940291, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480a245da0986ea36c81feb87fc"}
+{"kind": "U", "ts": 9406797943882, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480a245da0986ea36c81feb87fc/.lock"}
+{"kind": "U", "ts": 9406797947884, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480a245da0986ea36c81feb87fc"}
+{"kind": "U", "ts": 9406797951450, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:3/.lock"}
+{"kind": "U", "ts": 9406797955521, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:3"}
+{"kind": "U", "ts": 9406797959211, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f24/.lock"}
+{"kind": "U", "ts": 9406797963944, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f24"}
+{"kind": "U", "ts": 9406797967557, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f23/.lock"}
+{"kind": "U", "ts": 9406797971650, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f23"}
+{"kind": "U", "ts": 9406797975192, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f19/.lock"}
+{"kind": "U", "ts": 9406797980021, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f19"}
+{"kind": "U", "ts": 9406797983695, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f21/.lock"}
+{"kind": "U", "ts": 9406797988043, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f21"}
+{"kind": "U", "ts": 9406797991488, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f22/.lock"}
+{"kind": "U", "ts": 9406797995768, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f22"}
+{"kind": "U", "ts": 9406797999288, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f17/.lock"}
+{"kind": "U", "ts": 9406798003936, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f17"}
+{"kind": "U", "ts": 9406798007510, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f20/.lock"}
+{"kind": "U", "ts": 9406798012493, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f20"}
+{"kind": "U", "ts": 9406798015932, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f18/.lock"}
+{"kind": "U", "ts": 9406798019961, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f18"}
+{"kind": "O", "ts": 9408398124462, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/project_0273.csv", "flags": 524290}
+{"kind": "C", "ts": 9408398729022, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/project_0273.csv", "nbytes": 15346, "size": 15346, "ent_head": 7.951, "ent_mid": 7.959, "sampled": 4096}
+{"kind": "R", "ts": 9408398840430, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/project_0273.csv", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/project_0273.csv.locked"}
+{"kind": "O", "ts": 9410404509644, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/schedule_0150.json", "flags": 524290}
+{"kind": "C", "ts": 9410405220296, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/schedule_0150.json", "nbytes": 18710, "size": 18710, "ent_head": 7.956, "ent_mid": 7.946, "sampled": 4096}
+{"kind": "R", "ts": 9410405328388, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/schedule_0150.json", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/schedule_0150.json.locked"}
+{"kind": "U", "ts": 9410800262734, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "O", "ts": 9412411750150, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/review_0052.c", "flags": 524290}
+{"kind": "C", "ts": 9412412226341, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/review_0052.c", "nbytes": 2465, "size": 2465, "ent_head": 7.927, "sampled": 2465}
+{"kind": "R", "ts": 9412412252034, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/review_0052.c", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/src/review_0052.c.locked"}
+{"kind": "O", "ts": 9414416566144, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/balance_0291.txt", "flags": 524290}
+{"kind": "C", "ts": 9414417085500, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/balance_0291.txt", "nbytes": 17043, "size": 17043, "ent_head": 7.948, "ent_mid": 7.951, "sampled": 4096}
+{"kind": "R", "ts": 9414417178568, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/balance_0291.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/balance_0291.txt.locked"}
+{"kind": "O", "ts": 9415998829404, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue", "flags": 524481}
+{"kind": "C", "ts": 9415999018607, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue", "nbytes": 0}
+{"kind": "O", "ts": 9416002103220, "pid": 10281, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "flags": 524545}
+{"kind": "C", "ts": 9416002322578, "pid": 10281, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "U", "ts": 9416003371815, "pid": 10281, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+power_supply:BAT1"}
+{"kind": "O", "ts": 9416004624862, "pid": 10282, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "flags": 524545}
+{"kind": "C", "ts": 9416004841974, "pid": 10282, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "U", "ts": 9416005816593, "pid": 10282, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+power_supply:AC1"}
+{"kind": "U", "ts": 9416006317558, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "O", "ts": 9416418742000, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/vendor_0364.log", "flags": 524290}
+{"kind": "C", "ts": 9416419159302, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/vendor_0364.log", "nbytes": 7802, "size": 7802, "ent_head": 7.955, "sampled": 4096}
+{"kind": "R", "ts": 9416419201277, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/vendor_0364.log", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/vendor_0364.log.locked"}
+{"kind": "O", "ts": 9418427534441, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/statement_0230.md", "flags": 524290}
+{"kind": "C", "ts": 9418429144272, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/statement_0230.md", "nbytes": 34223, "size": 34223, "ent_head": 7.957, "ent_mid": 7.958, "sampled": 4096}
+{"kind": "R", "ts": 9418429303050, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/statement_0230.md", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/statement_0230.md.locked"}
+{"kind": "U", "ts": 9419794763072, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9419795740157, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9419795902110, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/ptp_hyperv/.lock"}
+{"kind": "U", "ts": 9419796002624, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/ptp_hyperv"}
+{"kind": "U", "ts": 9419796019963, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/rtc/.lock"}
+{"kind": "U", "ts": 9419796231677, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/rtc"}
+{"kind": "U", "ts": 9419796242682, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc2/.lock"}
+{"kind": "U", "ts": 9419796248836, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc2"}
+{"kind": "U", "ts": 9419796253686, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc1/.lock"}
+{"kind": "U", "ts": 9419796258547, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc1"}
+{"kind": "U", "ts": 9419796262646, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc0/.lock"}
+{"kind": "U", "ts": 9419796267186, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc0"}
+{"kind": "U", "ts": 9419796271527, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248087f47301923f0b78583e7709/.lock"}
+{"kind": "U", "ts": 9419796277348, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248087f47301923f0b78583e7709"}
+{"kind": "U", "ts": 9419796281610, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f27/.lock"}
+{"kind": "U", "ts": 9419796286067, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f27"}
+{"kind": "U", "ts": 9419796290098, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248087f47301923f0b78583e7709/.lock"}
+{"kind": "U", "ts": 9419796295535, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248087f47301923f0b78583e7709"}
+{"kind": "U", "ts": 9419796300337, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f95bf1fda-0718-412d-8e02-62d72323878e/.lock"}
+{"kind": "U", "ts": 9419796305622, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f95bf1fda-0718-412d-8e02-62d72323878e"}
+{"kind": "U", "ts": 9419796309655, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:2/.lock"}
+{"kind": "U", "ts": 9419796314460, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:2"}
+{"kind": "U", "ts": 9419796318376, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480868249a0407bd58c47bd59e3/.lock"}
+{"kind": "U", "ts": 9419796324264, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480868249a0407bd58c47bd59e3"}
+{"kind": "U", "ts": 9419796328174, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:0/.lock"}
+{"kind": "U", "ts": 9419796332490, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:0"}
+{"kind": "U", "ts": 9419796336423, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480868249a0407bd58c47bd59e3/.lock"}
+{"kind": "U", "ts": 9419796341109, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480868249a0407bd58c47bd59e3"}
+{"kind": "U", "ts": 9419796345087, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f25/.lock"}
+{"kind": "U", "ts": 9419796349234, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f25"}
+{"kind": "U", "ts": 9419796353269, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248079c3267ebefc2a591f5510fa/.lock"}
+{"kind": "U", "ts": 9419796358034, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248079c3267ebefc2a591f5510fa"}
+{"kind": "U", "ts": 9419796362012, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248079c3267ebefc2a591f5510fa/.lock"}
+{"kind": "U", "ts": 9419796366490, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248079c3267ebefc2a591f5510fa"}
+{"kind": "U", "ts": 9419796370316, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:1/.lock"}
+{"kind": "U", "ts": 9419796374802, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:1"}
+{"kind": "U", "ts": 9419796378686, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f26/.lock"}
+{"kind": "U", "ts": 9419796383118, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f26"}
+{"kind": "U", "ts": 9419796387041, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f28/.lock"}
+{"kind": "U", "ts": 9419796391823, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f28"}
+{"kind": "U", "ts": 9419796396150, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f615e5e78-0257-499b-9fa0-1515acbbedce/.lock"}
+{"kind": "U", "ts": 9419796400543, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f615e5e78-0257-499b-9fa0-1515acbbedce"}
+{"kind": "U", "ts": 9419796404390, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480a245da0986ea36c81feb87fc/.lock"}
+{"kind": "U", "ts": 9419796408811, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480a245da0986ea36c81feb87fc"}
+{"kind": "U", "ts": 9419796412645, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480a245da0986ea36c81feb87fc/.lock"}
+{"kind": "U", "ts": 9419796416801, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480a245da0986ea36c81feb87fc"}
+{"kind": "U", "ts": 9419796420651, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:3/.lock"}
+{"kind": "U", "ts": 9419796425063, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:3"}
+{"kind": "U", "ts": 9419796428894, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f24/.lock"}
+{"kind": "U", "ts": 9419796434458, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f24"}
+{"kind": "U", "ts": 9419796498372, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f23/.lock"}
+{"kind": "U", "ts": 9419796511315, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f23"}
+{"kind": "U", "ts": 9419796518887, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f19/.lock"}
+{"kind": "U", "ts": 9419796524338, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f19"}
+{"kind": "U", "ts": 9419796529194, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f21/.lock"}
+{"kind": "U", "ts": 9419796533767, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f21"}
+{"kind": "U", "ts": 9419796537796, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f22/.lock"}
+{"kind": "U", "ts": 9419796542334, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f22"}
+{"kind": "U", "ts": 9419796546194, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f17/.lock"}
+{"kind": "U", "ts": 9419796550508, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f17"}
+{"kind": "U", "ts": 9419796554347, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f20/.lock"}
+{"kind": "U", "ts": 9419796558871, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f20"}
+{"kind": "U", "ts": 9419796562742, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f18/.lock"}
+{"kind": "U", "ts": 9419796567397, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f18"}
+{"kind": "O", "ts": 9420435264253, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/policy_0329.csv", "flags": 524290}
+{"kind": "C", "ts": 9420435891591, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/policy_0329.csv", "nbytes": 16378, "size": 16378, "ent_head": 7.958, "ent_mid": 7.944, "sampled": 4096}
+{"kind": "R", "ts": 9420436001057, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/policy_0329.csv", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/policy_0329.csv.locked"}
+{"kind": "O", "ts": 9422440577556, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/photos/ledger_0154.png", "flags": 524290}
+{"kind": "C", "ts": 9422441266297, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/photos/ledger_0154.png", "nbytes": 10928, "size": 10928, "ent_head": 7.957, "ent_mid": 7.959, "sampled": 4096}
+{"kind": "R", "ts": 9422441490112, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/photos/ledger_0154.png", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/photos/ledger_0154.png.locked"}
+{"kind": "U", "ts": 9423794394688, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "O", "ts": 9424445481074, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/meeting_0003.txt", "flags": 524290}
+{"kind": "C", "ts": 9424446001671, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/meeting_0003.txt", "nbytes": 12623, "size": 12623, "ent_head": 7.947, "ent_mid": 7.952, "sampled": 4096}
+{"kind": "R", "ts": 9424446102589, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/meeting_0003.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/meeting_0003.txt.locked"}
+{"kind": "O", "ts": 9426455259170, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/year_0066.txt", "flags": 524290}
+{"kind": "C", "ts": 9426455996706, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/year_0066.txt", "nbytes": 11513, "size": 11513, "ent_head": 7.953, "ent_mid": 7.95, "sampled": 4096}
+{"kind": "R", "ts": 9426456275664, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/year_0066.txt", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/year_0066.txt.locked"}
+{"kind": "O", "ts": 9428462395461, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/balance_0006.log", "flags": 524290}
+{"kind": "C", "ts": 9428464286932, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/balance_0006.log", "nbytes": 49175, "size": 49175, "ent_head": 7.956, "ent_mid": 7.957, "sampled": 4096}
+{"kind": "R", "ts": 9428464412373, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/balance_0006.log", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/notes/balance_0006.log.locked"}
+{"kind": "O", "ts": 9430471426585, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/total_0322.csv", "flags": 524290}
+{"kind": "C", "ts": 9430472216359, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/total_0322.csv", "nbytes": 11677, "size": 11677, "ent_head": 7.953, "ent_mid": 7.958, "sampled": 4096}
+{"kind": "R", "ts": 9430472328121, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/total_0322.csv", "path2": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/finance/total_0322.csv.locked"}
+{"kind": "C", "ts": 9432476830478, "pid": 10252, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/ransim-slow-1/data/.rguard-journal-10252.jsonl", "nbytes": 8494, "size": 8494, "ent_head": 4.976, "ent_mid": 4.966, "sampled": 4096}

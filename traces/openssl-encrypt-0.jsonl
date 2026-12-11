@@ -1,0 +1,574 @@
+{"meta": {"scenario": "openssl-encrypt", "label": "benign-encryption", "rep": 0, "root_pid": 12530, "start": 9748828772413, "end": 9750710751079, "returncode": 0, "lost_events_total": 0, "data_dir": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data", "files": null}}
+{"kind": "F", "ts": 9748836254121, "pid": 12530, "ppid": 10204, "comm": "bash", "path": ""}
+{"kind": "O", "ts": 9748837631465, "pid": 12530, "ppid": 10204, "comm": "bash", "path": "", "flags": 2050}
+{"kind": "F", "ts": 9748839716217, "pid": 12530, "ppid": 10204, "comm": "find", "path": ""}
+{"kind": "F", "ts": 9748846598059, "pid": 12531, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9748869051616, "pid": 12532, "ppid": 12531, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9748880388287, "pid": 12532, "ppid": 12531, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/total_0415.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9748895289011, "pid": 12532, "ppid": 12531, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/total_0415.csv.enc", "nbytes": 2176, "size": 2176, "ent_head": 7.909, "sampled": 2176}
+{"kind": "F", "ts": 9748899772600, "pid": 12533, "ppid": 12531, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9748901355070, "pid": 12533, "ppid": 12531, "comm": "rm", "path": "./finance/total_0415.csv"}
+{"kind": "F", "ts": 9748903090007, "pid": 12534, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9748905115047, "pid": 12535, "ppid": 12534, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9748911314094, "pid": 12535, "ppid": 12534, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/policy_0087.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9748923174819, "pid": 12535, "ppid": 12534, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/policy_0087.csv.enc", "nbytes": 6992, "size": 6992, "ent_head": 7.956, "sampled": 4096}
+{"kind": "F", "ts": 9748924667728, "pid": 12536, "ppid": 12534, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9748925796040, "pid": 12536, "ppid": 12534, "comm": "rm", "path": "./finance/policy_0087.csv"}
+{"kind": "F", "ts": 9748927380300, "pid": 12537, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9748928754028, "pid": 12538, "ppid": 12537, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9748934354865, "pid": 12538, "ppid": 12537, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/plan_0486.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9748946991751, "pid": 12538, "ppid": 12537, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/plan_0486.csv.enc", "nbytes": 22768, "size": 22768, "ent_head": 7.952, "ent_mid": 7.965, "sampled": 4096}
+{"kind": "F", "ts": 9748948758028, "pid": 12539, "ppid": 12537, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9748949974771, "pid": 12539, "ppid": 12537, "comm": "rm", "path": "./finance/plan_0486.csv"}
+{"kind": "F", "ts": 9748951399385, "pid": 12540, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9748952798736, "pid": 12541, "ppid": 12540, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9748958717253, "pid": 12541, "ppid": 12540, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/receipt_0167.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9748971868421, "pid": 12541, "ppid": 12540, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/receipt_0167.csv.enc", "nbytes": 6320, "size": 6320, "ent_head": 7.95, "sampled": 4096}
+{"kind": "F", "ts": 9748973378272, "pid": 12542, "ppid": 12540, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9748974509376, "pid": 12542, "ppid": 12540, "comm": "rm", "path": "./finance/receipt_0167.csv"}
+{"kind": "F", "ts": 9748976194195, "pid": 12543, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9748977367257, "pid": 12544, "ppid": 12543, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9748982312026, "pid": 12544, "ppid": 12543, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/tax_0320.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9748993081240, "pid": 12544, "ppid": 12543, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/tax_0320.csv.enc", "nbytes": 1920, "size": 1920, "ent_head": 7.887, "sampled": 1920}
+{"kind": "F", "ts": 9748994311451, "pid": 12545, "ppid": 12543, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9748995506263, "pid": 12545, "ppid": 12543, "comm": "rm", "path": "./finance/tax_0320.csv"}
+{"kind": "F", "ts": 9748996943642, "pid": 12546, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9748998084103, "pid": 12547, "ppid": 12546, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749003472234, "pid": 12547, "ppid": 12546, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/estimate_0488.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749013728752, "pid": 12547, "ppid": 12546, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/estimate_0488.csv.enc", "nbytes": 5616, "size": 5616, "ent_head": 7.963, "sampled": 4096}
+{"kind": "F", "ts": 9749014715112, "pid": 12548, "ppid": 12546, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749015578996, "pid": 12548, "ppid": 12546, "comm": "rm", "path": "./finance/estimate_0488.csv"}
+{"kind": "F", "ts": 9749016606236, "pid": 12549, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749017437298, "pid": 12550, "ppid": 12549, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749021416979, "pid": 12550, "ppid": 12549, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/receipt_0022.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749029429023, "pid": 12550, "ppid": 12549, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/receipt_0022.csv.enc", "nbytes": 2880, "size": 2880, "ent_head": 7.935, "sampled": 2880}
+{"kind": "F", "ts": 9749030326830, "pid": 12551, "ppid": 12549, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749031141656, "pid": 12551, "ppid": 12549, "comm": "rm", "path": "./finance/receipt_0022.csv"}
+{"kind": "F", "ts": 9749032172438, "pid": 12552, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749032995377, "pid": 12553, "ppid": 12552, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749036897925, "pid": 12553, "ppid": 12552, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/week_0408.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749045648387, "pid": 12553, "ppid": 12552, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/week_0408.csv.enc", "nbytes": 2720, "size": 2720, "ent_head": 7.937, "sampled": 2720}
+{"kind": "F", "ts": 9749046626783, "pid": 12554, "ppid": 12552, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749047466446, "pid": 12554, "ppid": 12552, "comm": "rm", "path": "./finance/week_0408.csv"}
+{"kind": "F", "ts": 9749048512940, "pid": 12555, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749049361106, "pid": 12556, "ppid": 12555, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749053602639, "pid": 12556, "ppid": 12555, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/tax_0197.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749062422755, "pid": 12556, "ppid": 12555, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/tax_0197.csv.enc", "nbytes": 12016, "size": 12016, "ent_head": 7.951, "ent_mid": 7.955, "sampled": 4096}
+{"kind": "F", "ts": 9749063560885, "pid": 12557, "ppid": 12555, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749064657347, "pid": 12557, "ppid": 12555, "comm": "rm", "path": "./finance/tax_0197.csv"}
+{"kind": "F", "ts": 9749065675203, "pid": 12558, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749066581720, "pid": 12559, "ppid": 12558, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749071498521, "pid": 12559, "ppid": 12558, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/statement_0160.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749080232823, "pid": 12559, "ppid": 12558, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/statement_0160.csv.enc", "nbytes": 9312, "size": 9312, "ent_head": 7.954, "ent_mid": 7.947, "sampled": 4096}
+{"kind": "F", "ts": 9749081449788, "pid": 12560, "ppid": 12558, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749082384991, "pid": 12560, "ppid": 12558, "comm": "rm", "path": "./finance/statement_0160.csv"}
+{"kind": "F", "ts": 9749083335658, "pid": 12561, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749084191240, "pid": 12562, "ppid": 12561, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749089048232, "pid": 12562, "ppid": 12561, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/budget_0125.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749098589808, "pid": 12562, "ppid": 12561, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/budget_0125.csv.enc", "nbytes": 61152, "size": 61152, "ent_head": 7.951, "ent_mid": 7.954, "sampled": 4096}
+{"kind": "F", "ts": 9749099811319, "pid": 12563, "ppid": 12561, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749100907542, "pid": 12563, "ppid": 12561, "comm": "rm", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/budget_0125.csv"}
+{"kind": "F", "ts": 9749102353847, "pid": 12564, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749103428904, "pid": 12565, "ppid": 12564, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749108212260, "pid": 12565, "ppid": 12564, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/account_0368.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749118888410, "pid": 12565, "ppid": 12564, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/account_0368.csv.enc", "nbytes": 12800, "size": 12800, "ent_head": 7.954, "ent_mid": 7.954, "sampled": 4096}
+{"kind": "F", "ts": 9749120222880, "pid": 12566, "ppid": 12564, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749121383116, "pid": 12566, "ppid": 12564, "comm": "rm", "path": "./finance/account_0368.csv"}
+{"kind": "F", "ts": 9749122532055, "pid": 12567, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749123596264, "pid": 12568, "ppid": 12567, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749128691054, "pid": 12568, "ppid": 12567, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/note_0378.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749137895534, "pid": 12568, "ppid": 12567, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/note_0378.csv.enc", "nbytes": 14928, "size": 14928, "ent_head": 7.952, "ent_mid": 7.958, "sampled": 4096}
+{"kind": "F", "ts": 9749139155166, "pid": 12569, "ppid": 12567, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749139976024, "pid": 12569, "ppid": 12567, "comm": "rm", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/note_0378.csv"}
+{"kind": "F", "ts": 9749140967760, "pid": 12570, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749141898053, "pid": 12571, "ppid": 12570, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749145940134, "pid": 12571, "ppid": 12570, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/quarter_0426.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749156318832, "pid": 12571, "ppid": 12570, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/quarter_0426.csv.enc", "nbytes": 20528, "size": 20528, "ent_head": 7.96, "ent_mid": 7.947, "sampled": 4096}
+{"kind": "F", "ts": 9749157499420, "pid": 12572, "ppid": 12570, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749158540920, "pid": 12572, "ppid": 12570, "comm": "rm", "path": "./finance/quarter_0426.csv"}
+{"kind": "F", "ts": 9749159573049, "pid": 12573, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749160651004, "pid": 12574, "ppid": 12573, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749165860919, "pid": 12574, "ppid": 12573, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/contract_0423.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749175032226, "pid": 12574, "ppid": 12573, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/contract_0423.csv.enc", "nbytes": 7728, "size": 7728, "ent_head": 7.957, "sampled": 4096}
+{"kind": "F", "ts": 9749176247278, "pid": 12575, "ppid": 12573, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749177247926, "pid": 12575, "ppid": 12573, "comm": "rm", "path": "./finance/contract_0423.csv"}
+{"kind": "F", "ts": 9749178260749, "pid": 12576, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749179353439, "pid": 12577, "ppid": 12576, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749183492161, "pid": 12577, "ppid": 12576, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/payment_0284.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749191630151, "pid": 12577, "ppid": 12576, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/payment_0284.csv.enc", "nbytes": 2160, "size": 2160, "ent_head": 7.912, "sampled": 2160}
+{"kind": "F", "ts": 9749192921636, "pid": 12578, "ppid": 12576, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749193792442, "pid": 12578, "ppid": 12576, "comm": "rm", "path": "./finance/payment_0284.csv"}
+{"kind": "F", "ts": 9749196859523, "pid": 12579, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749197775295, "pid": 12580, "ppid": 12579, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749202119885, "pid": 12580, "ppid": 12579, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/balance_0148.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749210060221, "pid": 12580, "ppid": 12579, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/balance_0148.csv.enc", "nbytes": 6224, "size": 6224, "ent_head": 7.956, "sampled": 4096}
+{"kind": "F", "ts": 9749211131375, "pid": 12581, "ppid": 12579, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749211936279, "pid": 12581, "ppid": 12579, "comm": "rm", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/balance_0148.csv"}
+{"kind": "F", "ts": 9749212891586, "pid": 12582, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749213740807, "pid": 12583, "ppid": 12582, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749217748111, "pid": 12583, "ppid": 12582, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/note_0116.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749226023156, "pid": 12583, "ppid": 12582, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/note_0116.csv.enc", "nbytes": 5856, "size": 5856, "ent_head": 7.954, "sampled": 4096}
+{"kind": "F", "ts": 9749226953336, "pid": 12584, "ppid": 12582, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749227790005, "pid": 12584, "ppid": 12582, "comm": "rm", "path": "./finance/note_0116.csv"}
+{"kind": "F", "ts": 9749228813635, "pid": 12585, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749229679276, "pid": 12586, "ppid": 12585, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749233685623, "pid": 12586, "ppid": 12585, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/order_0098.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749241676718, "pid": 12586, "ppid": 12585, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/order_0098.csv.enc", "nbytes": 22416, "size": 22416, "ent_head": 7.952, "ent_mid": 7.955, "sampled": 4096}
+{"kind": "F", "ts": 9749242620635, "pid": 12587, "ppid": 12585, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749243472426, "pid": 12587, "ppid": 12585, "comm": "rm", "path": "./finance/order_0098.csv"}
+{"kind": "F", "ts": 9749244457350, "pid": 12588, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749245262359, "pid": 12589, "ppid": 12588, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749249512049, "pid": 12589, "ppid": 12588, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/record_0350.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749257456373, "pid": 12589, "ppid": 12588, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/record_0350.csv.enc", "nbytes": 6464, "size": 6464, "ent_head": 7.956, "sampled": 4096}
+{"kind": "F", "ts": 9749258364862, "pid": 12590, "ppid": 12588, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749259169201, "pid": 12590, "ppid": 12588, "comm": "rm", "path": "./finance/record_0350.csv"}
+{"kind": "F", "ts": 9749260040718, "pid": 12591, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749260901193, "pid": 12592, "ppid": 12591, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749265349541, "pid": 12592, "ppid": 12591, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/ledger_0261.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749273218398, "pid": 12592, "ppid": 12591, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/ledger_0261.csv.enc", "nbytes": 2496, "size": 2496, "ent_head": 7.939, "sampled": 2496}
+{"kind": "F", "ts": 9749274104132, "pid": 12593, "ppid": 12591, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749274917802, "pid": 12593, "ppid": 12591, "comm": "rm", "path": "./finance/ledger_0261.csv"}
+{"kind": "F", "ts": 9749275777851, "pid": 12594, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749276704776, "pid": 12595, "ppid": 12594, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749280834404, "pid": 12595, "ppid": 12594, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/payment_0227.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749288653636, "pid": 12595, "ppid": 12594, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/payment_0227.csv.enc", "nbytes": 13136, "size": 13136, "ent_head": 7.959, "ent_mid": 7.956, "sampled": 4096}
+{"kind": "F", "ts": 9749289582980, "pid": 12596, "ppid": 12594, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749290394683, "pid": 12596, "ppid": 12594, "comm": "rm", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/payment_0227.csv"}
+{"kind": "F", "ts": 9749291261885, "pid": 12597, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749292156885, "pid": 12598, "ppid": 12597, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749296277026, "pid": 12598, "ppid": 12597, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/project_0039.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749304404225, "pid": 12598, "ppid": 12597, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/project_0039.csv.enc", "nbytes": 16560, "size": 16560, "ent_head": 7.956, "ent_mid": 7.951, "sampled": 4096}
+{"kind": "F", "ts": 9749305597789, "pid": 12599, "ppid": 12597, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749306464668, "pid": 12599, "ppid": 12597, "comm": "rm", "path": "./finance/project_0039.csv"}
+{"kind": "F", "ts": 9749307505263, "pid": 12600, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749308481368, "pid": 12601, "ppid": 12600, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749312414752, "pid": 12601, "ppid": 12600, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/invoice_0029.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749321002842, "pid": 12601, "ppid": 12600, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/invoice_0029.csv.enc", "nbytes": 5952, "size": 5952, "ent_head": 7.95, "sampled": 4096}
+{"kind": "F", "ts": 9749322012039, "pid": 12602, "ppid": 12600, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749322850378, "pid": 12602, "ppid": 12600, "comm": "rm", "path": "./finance/invoice_0029.csv"}
+{"kind": "F", "ts": 9749323765296, "pid": 12603, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749324773403, "pid": 12604, "ppid": 12603, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749328791671, "pid": 12604, "ppid": 12603, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/note_0460.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749337336416, "pid": 12604, "ppid": 12603, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/note_0460.csv.enc", "nbytes": 19440, "size": 19440, "ent_head": 7.953, "ent_mid": 7.958, "sampled": 4096}
+{"kind": "F", "ts": 9749338653514, "pid": 12605, "ppid": 12603, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749339580044, "pid": 12605, "ppid": 12603, "comm": "rm", "path": "./finance/note_0460.csv"}
+{"kind": "F", "ts": 9749340584261, "pid": 12606, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749341500411, "pid": 12607, "ppid": 12606, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749345957763, "pid": 12607, "ppid": 12606, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/receipt_0044.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749354083269, "pid": 12607, "ppid": 12606, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/receipt_0044.csv.enc", "nbytes": 10944, "size": 10944, "ent_head": 7.956, "ent_mid": 7.952, "sampled": 4096}
+{"kind": "F", "ts": 9749355026757, "pid": 12608, "ppid": 12606, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749355852178, "pid": 12608, "ppid": 12606, "comm": "rm", "path": "./finance/receipt_0044.csv"}
+{"kind": "F", "ts": 9749356931521, "pid": 12609, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749357760591, "pid": 12610, "ppid": 12609, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749362163451, "pid": 12610, "ppid": 12609, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/salary_0349.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749370612802, "pid": 12610, "ppid": 12609, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/salary_0349.csv.enc", "nbytes": 8560, "size": 8560, "ent_head": 7.953, "ent_mid": 7.958, "sampled": 4096}
+{"kind": "F", "ts": 9749371740206, "pid": 12611, "ppid": 12609, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749372705611, "pid": 12611, "ppid": 12609, "comm": "rm", "path": "./finance/salary_0349.csv"}
+{"kind": "F", "ts": 9749373742690, "pid": 12612, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749374582631, "pid": 12613, "ppid": 12612, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749378635907, "pid": 12613, "ppid": 12612, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/record_0113.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749387243157, "pid": 12613, "ppid": 12612, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/record_0113.csv.enc", "nbytes": 34112, "size": 34112, "ent_head": 7.96, "ent_mid": 7.955, "sampled": 4096}
+{"kind": "F", "ts": 9749388748694, "pid": 12614, "ppid": 12612, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749389710523, "pid": 12614, "ppid": 12612, "comm": "rm", "path": "./finance/record_0113.csv"}
+{"kind": "F", "ts": 9749390642579, "pid": 12615, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749391544094, "pid": 12616, "ppid": 12615, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749395506622, "pid": 12616, "ppid": 12615, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/year_0151.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749412766911, "pid": 12616, "ppid": 12615, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/year_0151.csv.enc", "nbytes": 12560, "size": 12560, "ent_head": 7.96, "ent_mid": 7.954, "sampled": 4096}
+{"kind": "F", "ts": 9749414056367, "pid": 12617, "ppid": 12615, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749415369508, "pid": 12617, "ppid": 12615, "comm": "rm", "path": "./finance/year_0151.csv"}
+{"kind": "F", "ts": 9749416714509, "pid": 12618, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749417708447, "pid": 12619, "ppid": 12618, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749421910359, "pid": 12619, "ppid": 12618, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/salary_0237.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749432710765, "pid": 12619, "ppid": 12618, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/salary_0237.csv.enc", "nbytes": 7408, "size": 7408, "ent_head": 7.954, "sampled": 4096}
+{"kind": "F", "ts": 9749434639824, "pid": 12620, "ppid": 12618, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749435553657, "pid": 12620, "ppid": 12618, "comm": "rm", "path": "./finance/salary_0237.csv"}
+{"kind": "F", "ts": 9749437161717, "pid": 12621, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749439283393, "pid": 12622, "ppid": 12621, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749443355355, "pid": 12622, "ppid": 12621, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/delivery_0337.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749451832753, "pid": 12622, "ppid": 12621, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/delivery_0337.csv.enc", "nbytes": 10416, "size": 10416, "ent_head": 7.945, "ent_mid": 7.96, "sampled": 4096}
+{"kind": "F", "ts": 9749452811767, "pid": 12623, "ppid": 12621, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749453646041, "pid": 12623, "ppid": 12621, "comm": "rm", "path": "./finance/delivery_0337.csv"}
+{"kind": "F", "ts": 9749454574886, "pid": 12624, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749455403706, "pid": 12625, "ppid": 12624, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749459387869, "pid": 12625, "ppid": 12624, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/year_0218.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749468281680, "pid": 12625, "ppid": 12624, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/year_0218.csv.enc", "nbytes": 3072, "size": 3072, "ent_head": 7.941, "sampled": 3072}
+{"kind": "F", "ts": 9749469182428, "pid": 12626, "ppid": 12624, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749470003836, "pid": 12626, "ppid": 12624, "comm": "rm", "path": "./finance/year_0218.csv"}
+{"kind": "F", "ts": 9749470874693, "pid": 12627, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749471702099, "pid": 12628, "ppid": 12627, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749476163526, "pid": 12628, "ppid": 12627, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/year_0215.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749485475689, "pid": 12628, "ppid": 12627, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/year_0215.csv.enc", "nbytes": 4720, "size": 4720, "ent_head": 7.955, "sampled": 4096}
+{"kind": "F", "ts": 9749486386856, "pid": 12629, "ppid": 12627, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749487205043, "pid": 12629, "ppid": 12627, "comm": "rm", "path": "./finance/year_0215.csv"}
+{"kind": "F", "ts": 9749488180776, "pid": 12630, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749489096392, "pid": 12631, "ppid": 12630, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749493183840, "pid": 12631, "ppid": 12630, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/estimate_0352.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749503674543, "pid": 12631, "ppid": 12630, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/estimate_0352.csv.enc", "nbytes": 25888, "size": 25888, "ent_head": 7.963, "ent_mid": 7.947, "sampled": 4096}
+{"kind": "F", "ts": 9749505533353, "pid": 12632, "ppid": 12630, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749506846345, "pid": 12632, "ppid": 12630, "comm": "rm", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/estimate_0352.csv"}
+{"kind": "F", "ts": 9749508320124, "pid": 12633, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749509593764, "pid": 12634, "ppid": 12633, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749515333281, "pid": 12634, "ppid": 12633, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/receipt_0085.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749526639149, "pid": 12634, "ppid": 12633, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/receipt_0085.csv.enc", "nbytes": 6880, "size": 6880, "ent_head": 7.955, "sampled": 4096}
+{"kind": "F", "ts": 9749527793419, "pid": 12635, "ppid": 12633, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749528987621, "pid": 12635, "ppid": 12633, "comm": "rm", "path": "./finance/receipt_0085.csv"}
+{"kind": "F", "ts": 9749530089606, "pid": 12636, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749531140301, "pid": 12637, "ppid": 12636, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749536538902, "pid": 12637, "ppid": 12636, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/note_0127.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749548534513, "pid": 12637, "ppid": 12636, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/note_0127.csv.enc", "nbytes": 7872, "size": 7872, "ent_head": 7.951, "sampled": 4096}
+{"kind": "F", "ts": 9749549760181, "pid": 12638, "ppid": 12636, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749550885513, "pid": 12638, "ppid": 12636, "comm": "rm", "path": "./finance/note_0127.csv"}
+{"kind": "F", "ts": 9749552415770, "pid": 12639, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749553862880, "pid": 12640, "ppid": 12639, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749560061583, "pid": 12640, "ppid": 12639, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/update_0017.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749571948218, "pid": 12640, "ppid": 12639, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/update_0017.csv.enc", "nbytes": 54400, "size": 54400, "ent_head": 7.962, "ent_mid": 7.95, "sampled": 4096}
+{"kind": "F", "ts": 9749573309151, "pid": 12641, "ppid": 12639, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749574389000, "pid": 12641, "ppid": 12639, "comm": "rm", "path": "./finance/update_0017.csv"}
+{"kind": "F", "ts": 9749575571050, "pid": 12642, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749577117889, "pid": 12643, "ppid": 12642, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749582714105, "pid": 12643, "ppid": 12642, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/update_0059.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749594270475, "pid": 12643, "ppid": 12642, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/update_0059.csv.enc", "nbytes": 3008, "size": 3008, "ent_head": 7.945, "sampled": 3008}
+{"kind": "F", "ts": 9749595461473, "pid": 12644, "ppid": 12642, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749596691607, "pid": 12644, "ppid": 12642, "comm": "rm", "path": "./finance/update_0059.csv"}
+{"kind": "F", "ts": 9749597875217, "pid": 12645, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749599033854, "pid": 12646, "ppid": 12645, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749604851628, "pid": 12646, "ppid": 12645, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/order_0273.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749616000833, "pid": 12646, "ppid": 12645, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/order_0273.csv.enc", "nbytes": 10880, "size": 10880, "ent_head": 7.957, "ent_mid": 7.959, "sampled": 4096}
+{"kind": "F", "ts": 9749617439514, "pid": 12647, "ppid": 12645, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749618549406, "pid": 12647, "ppid": 12645, "comm": "rm", "path": "./finance/order_0273.csv"}
+{"kind": "F", "ts": 9749619709316, "pid": 12648, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749620953617, "pid": 12649, "ppid": 12648, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749626377036, "pid": 12649, "ppid": 12648, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/receipt_0443.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749636354741, "pid": 12649, "ppid": 12648, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/receipt_0443.csv.enc", "nbytes": 29136, "size": 29136, "ent_head": 7.957, "ent_mid": 7.952, "sampled": 4096}
+{"kind": "F", "ts": 9749637447127, "pid": 12650, "ppid": 12648, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749638371300, "pid": 12650, "ppid": 12648, "comm": "rm", "path": "./finance/receipt_0443.csv"}
+{"kind": "F", "ts": 9749639398853, "pid": 12651, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749640581155, "pid": 12652, "ppid": 12651, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749644952150, "pid": 12652, "ppid": 12651, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/total_0220.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749656508703, "pid": 12652, "ppid": 12651, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/total_0220.csv.enc", "nbytes": 3008, "size": 3008, "ent_head": 7.946, "sampled": 3008}
+{"kind": "F", "ts": 9749657766184, "pid": 12653, "ppid": 12651, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749658980662, "pid": 12653, "ppid": 12651, "comm": "rm", "path": "./finance/total_0220.csv"}
+{"kind": "F", "ts": 9749660336274, "pid": 12654, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749661646375, "pid": 12655, "ppid": 12654, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749667186043, "pid": 12655, "ppid": 12654, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/year_0409.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749678230233, "pid": 12655, "ppid": 12654, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/year_0409.csv.enc", "nbytes": 18848, "size": 18848, "ent_head": 7.954, "ent_mid": 7.946, "sampled": 4096}
+{"kind": "F", "ts": 9749679341643, "pid": 12656, "ppid": 12654, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749680592884, "pid": 12656, "ppid": 12654, "comm": "rm", "path": "./finance/year_0409.csv"}
+{"kind": "F", "ts": 9749681821771, "pid": 12657, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749682963072, "pid": 12658, "ppid": 12657, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749688910862, "pid": 12658, "ppid": 12657, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/quarter_0193.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749700269899, "pid": 12658, "ppid": 12657, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/quarter_0193.csv.enc", "nbytes": 16944, "size": 16944, "ent_head": 7.955, "ent_mid": 7.955, "sampled": 4096}
+{"kind": "F", "ts": 9749701446112, "pid": 12659, "ppid": 12657, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749702534470, "pid": 12659, "ppid": 12657, "comm": "rm", "path": "./finance/quarter_0193.csv"}
+{"kind": "F", "ts": 9749703771332, "pid": 12660, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749705005284, "pid": 12661, "ppid": 12660, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749710675910, "pid": 12661, "ppid": 12660, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/team_0420.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749725957313, "pid": 12661, "ppid": 12660, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/team_0420.csv.enc", "nbytes": 152016, "size": 152016, "ent_head": 7.956, "ent_mid": 7.953, "sampled": 4096}
+{"kind": "F", "ts": 9749727351445, "pid": 12662, "ppid": 12660, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749728713005, "pid": 12662, "ppid": 12660, "comm": "rm", "path": "./finance/team_0420.csv"}
+{"kind": "F", "ts": 9749732848696, "pid": 12663, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749734524480, "pid": 12664, "ppid": 12663, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749741281288, "pid": 12664, "ppid": 12663, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/meeting_0336.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749754072669, "pid": 12664, "ppid": 12663, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/meeting_0336.csv.enc", "nbytes": 11328, "size": 11328, "ent_head": 7.953, "ent_mid": 7.956, "sampled": 4096}
+{"kind": "F", "ts": 9749755355914, "pid": 12665, "ppid": 12663, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749756643116, "pid": 12665, "ppid": 12663, "comm": "rm", "path": "./finance/meeting_0336.csv"}
+{"kind": "F", "ts": 9749758089463, "pid": 12666, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749759346473, "pid": 12667, "ppid": 12666, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749765207205, "pid": 12667, "ppid": 12666, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/balance_0231.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749774429108, "pid": 12667, "ppid": 12666, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/balance_0231.csv.enc", "nbytes": 14592, "size": 14592, "ent_head": 7.951, "ent_mid": 7.958, "sampled": 4096}
+{"kind": "F", "ts": 9749775453022, "pid": 12668, "ppid": 12666, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749776434751, "pid": 12668, "ppid": 12666, "comm": "rm", "path": "./finance/balance_0231.csv"}
+{"kind": "F", "ts": 9749777399155, "pid": 12669, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749778218736, "pid": 12670, "ppid": 12669, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749782261351, "pid": 12670, "ppid": 12669, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/statement_0046.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749790422016, "pid": 12670, "ppid": 12669, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/statement_0046.csv.enc", "nbytes": 3040, "size": 3040, "ent_head": 7.938, "sampled": 3040}
+{"kind": "F", "ts": 9749791520654, "pid": 12671, "ppid": 12669, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749792595119, "pid": 12671, "ppid": 12669, "comm": "rm", "path": "./finance/statement_0046.csv"}
+{"kind": "F", "ts": 9749793692351, "pid": 12672, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749794713250, "pid": 12673, "ppid": 12672, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749800104054, "pid": 12673, "ppid": 12672, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/summary_0446.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749810816300, "pid": 12673, "ppid": 12672, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/summary_0446.csv.enc", "nbytes": 28272, "size": 28272, "ent_head": 7.948, "ent_mid": 7.959, "sampled": 4096}
+{"kind": "F", "ts": 9749812606036, "pid": 12674, "ppid": 12672, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749813945247, "pid": 12674, "ppid": 12672, "comm": "rm", "path": "./finance/summary_0446.csv"}
+{"kind": "F", "ts": 9749815278873, "pid": 12675, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749816506189, "pid": 12676, "ppid": 12675, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749821889896, "pid": 12676, "ppid": 12675, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/project_0328.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749832839575, "pid": 12676, "ppid": 12675, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/project_0328.csv.enc", "nbytes": 25120, "size": 25120, "ent_head": 7.959, "ent_mid": 7.959, "sampled": 4096}
+{"kind": "F", "ts": 9749833933660, "pid": 12677, "ppid": 12675, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749834854672, "pid": 12677, "ppid": 12675, "comm": "rm", "path": "./finance/project_0328.csv"}
+{"kind": "F", "ts": 9749835836553, "pid": 12678, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749836775538, "pid": 12679, "ppid": 12678, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749840707641, "pid": 12679, "ppid": 12678, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/ledger_0275.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749848926769, "pid": 12679, "ppid": 12678, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/ledger_0275.csv.enc", "nbytes": 9632, "size": 9632, "ent_head": 7.957, "ent_mid": 7.958, "sampled": 4096}
+{"kind": "F", "ts": 9749850153195, "pid": 12680, "ppid": 12678, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749851010053, "pid": 12680, "ppid": 12678, "comm": "rm", "path": "./finance/ledger_0275.csv"}
+{"kind": "F", "ts": 9749851991881, "pid": 12681, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749852868934, "pid": 12682, "ppid": 12681, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749857167650, "pid": 12682, "ppid": 12681, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/tax_0372.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749866191038, "pid": 12682, "ppid": 12681, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/tax_0372.csv.enc", "nbytes": 8064, "size": 8064, "ent_head": 7.95, "sampled": 4096}
+{"kind": "F", "ts": 9749867362688, "pid": 12683, "ppid": 12681, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749868624100, "pid": 12683, "ppid": 12681, "comm": "rm", "path": "./finance/tax_0372.csv"}
+{"kind": "F", "ts": 9749869887153, "pid": 12684, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749870962320, "pid": 12685, "ppid": 12684, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749876416700, "pid": 12685, "ppid": 12684, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/summary_0254.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749886415191, "pid": 12685, "ppid": 12684, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/summary_0254.csv.enc", "nbytes": 20736, "size": 20736, "ent_head": 7.952, "ent_mid": 7.955, "sampled": 4096}
+{"kind": "F", "ts": 9749887880390, "pid": 12686, "ppid": 12684, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749889108030, "pid": 12686, "ppid": 12684, "comm": "rm", "path": "./finance/summary_0254.csv"}
+{"kind": "F", "ts": 9749890313407, "pid": 12687, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749891494359, "pid": 12688, "ppid": 12687, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749897046227, "pid": 12688, "ppid": 12687, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/quarter_0475.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749907015375, "pid": 12688, "ppid": 12687, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/quarter_0475.csv.enc", "nbytes": 17616, "size": 17616, "ent_head": 7.951, "ent_mid": 7.957, "sampled": 4096}
+{"kind": "F", "ts": 9749909197650, "pid": 12689, "ppid": 12687, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749910216281, "pid": 12689, "ppid": 12687, "comm": "rm", "path": "./finance/quarter_0475.csv"}
+{"kind": "F", "ts": 9749911285937, "pid": 12690, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749912281305, "pid": 12691, "ppid": 12690, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749917004694, "pid": 12691, "ppid": 12690, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/shipment_0168.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749927824683, "pid": 12691, "ppid": 12690, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/shipment_0168.csv.enc", "nbytes": 18144, "size": 18144, "ent_head": 7.95, "ent_mid": 7.956, "sampled": 4096}
+{"kind": "F", "ts": 9749929377208, "pid": 12692, "ppid": 12690, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749930455888, "pid": 12692, "ppid": 12690, "comm": "rm", "path": "./finance/shipment_0168.csv"}
+{"kind": "F", "ts": 9749931680048, "pid": 12693, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749933005127, "pid": 12694, "ppid": 12693, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749938303563, "pid": 12694, "ppid": 12693, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/meeting_0092.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749947668079, "pid": 12694, "ppid": 12693, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/meeting_0092.csv.enc", "nbytes": 6672, "size": 6672, "ent_head": 7.95, "sampled": 4096}
+{"kind": "F", "ts": 9749949111910, "pid": 12695, "ppid": 12693, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749950134189, "pid": 12695, "ppid": 12693, "comm": "rm", "path": "./finance/meeting_0092.csv"}
+{"kind": "F", "ts": 9749951299865, "pid": 12696, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749952494049, "pid": 12697, "ppid": 12696, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749956851548, "pid": 12697, "ppid": 12696, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/plan_0492.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749967000534, "pid": 12697, "ppid": 12696, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/plan_0492.csv.enc", "nbytes": 38464, "size": 38464, "ent_head": 7.954, "ent_mid": 7.958, "sampled": 4096}
+{"kind": "F", "ts": 9749968289100, "pid": 12698, "ppid": 12696, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749969419494, "pid": 12698, "ppid": 12696, "comm": "rm", "path": "./finance/plan_0492.csv"}
+{"kind": "F", "ts": 9749970629913, "pid": 12699, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749972589449, "pid": 12700, "ppid": 12699, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749977354063, "pid": 12700, "ppid": 12699, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/summary_0006.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9749985431874, "pid": 12700, "ppid": 12699, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/summary_0006.csv.enc", "nbytes": 5344, "size": 5344, "ent_head": 7.953, "sampled": 4096}
+{"kind": "F", "ts": 9749986361839, "pid": 12701, "ppid": 12699, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9749987218259, "pid": 12701, "ppid": 12699, "comm": "rm", "path": "./finance/summary_0006.csv"}
+{"kind": "F", "ts": 9749988275168, "pid": 12702, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9749989090237, "pid": 12703, "ppid": 12702, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9749993080673, "pid": 12703, "ppid": 12702, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/salary_0341.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750003344736, "pid": 12703, "ppid": 12702, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/salary_0341.csv.enc", "nbytes": 3520, "size": 3520, "ent_head": 7.954, "sampled": 3520}
+{"kind": "F", "ts": 9750004892748, "pid": 12704, "ppid": 12702, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750005922063, "pid": 12704, "ppid": 12702, "comm": "rm", "path": "./finance/salary_0341.csv"}
+{"kind": "F", "ts": 9750007083101, "pid": 12705, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750008314999, "pid": 12706, "ppid": 12705, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750013163679, "pid": 12706, "ppid": 12705, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/summary_0245.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750021897383, "pid": 12706, "ppid": 12705, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/summary_0245.csv.enc", "nbytes": 12208, "size": 12208, "ent_head": 7.948, "ent_mid": 7.947, "sampled": 4096}
+{"kind": "F", "ts": 9750023740918, "pid": 12707, "ppid": 12705, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750024802088, "pid": 12707, "ppid": 12705, "comm": "rm", "path": "./finance/summary_0245.csv"}
+{"kind": "F", "ts": 9750025747232, "pid": 12708, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750026622826, "pid": 12709, "ppid": 12708, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750031213334, "pid": 12709, "ppid": 12708, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/salary_0467.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750039476102, "pid": 12709, "ppid": 12708, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/salary_0467.csv.enc", "nbytes": 9328, "size": 9328, "ent_head": 7.958, "ent_mid": 7.955, "sampled": 4096}
+{"kind": "F", "ts": 9750040810724, "pid": 12710, "ppid": 12708, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750041630905, "pid": 12710, "ppid": 12708, "comm": "rm", "path": "./finance/salary_0467.csv"}
+{"kind": "F", "ts": 9750042614575, "pid": 12711, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750043563409, "pid": 12712, "ppid": 12711, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750047522242, "pid": 12712, "ppid": 12711, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/statement_0434.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750055362324, "pid": 12712, "ppid": 12711, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/statement_0434.csv.enc", "nbytes": 5456, "size": 5456, "ent_head": 7.96, "sampled": 4096}
+{"kind": "F", "ts": 9750056469764, "pid": 12713, "ppid": 12711, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750057338362, "pid": 12713, "ppid": 12711, "comm": "rm", "path": "./finance/statement_0434.csv"}
+{"kind": "F", "ts": 9750058292311, "pid": 12714, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750059259776, "pid": 12715, "ppid": 12714, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750063264696, "pid": 12715, "ppid": 12714, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/budget_0178.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750071508756, "pid": 12715, "ppid": 12714, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/budget_0178.csv.enc", "nbytes": 12832, "size": 12832, "ent_head": 7.951, "ent_mid": 7.949, "sampled": 4096}
+{"kind": "F", "ts": 9750072855042, "pid": 12716, "ppid": 12714, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750073737053, "pid": 12716, "ppid": 12714, "comm": "rm", "path": "./finance/budget_0178.csv"}
+{"kind": "F", "ts": 9750074634396, "pid": 12717, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750075599253, "pid": 12718, "ppid": 12717, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750079922270, "pid": 12718, "ppid": 12717, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/report_0234.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750088034921, "pid": 12718, "ppid": 12717, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/report_0234.csv.enc", "nbytes": 63888, "size": 63888, "ent_head": 7.96, "ent_mid": 7.952, "sampled": 4096}
+{"kind": "F", "ts": 9750089331987, "pid": 12719, "ppid": 12717, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750090207262, "pid": 12719, "ppid": 12717, "comm": "rm", "path": "./finance/report_0234.csv"}
+{"kind": "F", "ts": 9750091277378, "pid": 12720, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750092183045, "pid": 12721, "ppid": 12720, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750096022977, "pid": 12721, "ppid": 12720, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/policy_0439.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750104396348, "pid": 12721, "ppid": 12720, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/policy_0439.csv.enc", "nbytes": 9120, "size": 9120, "ent_head": 7.95, "ent_mid": 7.954, "sampled": 4096}
+{"kind": "F", "ts": 9750105637186, "pid": 12722, "ppid": 12720, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750106511309, "pid": 12722, "ppid": 12720, "comm": "rm", "path": "./finance/policy_0439.csv"}
+{"kind": "F", "ts": 9750107548879, "pid": 12723, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750108481925, "pid": 12724, "ppid": 12723, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750112467290, "pid": 12724, "ppid": 12723, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/total_0156.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750120834865, "pid": 12724, "ppid": 12723, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/total_0156.csv.enc", "nbytes": 18400, "size": 18400, "ent_head": 7.956, "ent_mid": 7.958, "sampled": 4096}
+{"kind": "F", "ts": 9750121806618, "pid": 12725, "ppid": 12723, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750122634888, "pid": 12725, "ppid": 12723, "comm": "rm", "path": "./finance/total_0156.csv"}
+{"kind": "F", "ts": 9750123599307, "pid": 12726, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750124530010, "pid": 12727, "ppid": 12726, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750128605760, "pid": 12727, "ppid": 12726, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/review_0271.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750136811113, "pid": 12727, "ppid": 12726, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/review_0271.csv.enc", "nbytes": 15648, "size": 15648, "ent_head": 7.957, "ent_mid": 7.957, "sampled": 4096}
+{"kind": "F", "ts": 9750138122834, "pid": 12728, "ppid": 12726, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750138968909, "pid": 12728, "ppid": 12726, "comm": "rm", "path": "./finance/review_0271.csv"}
+{"kind": "F", "ts": 9750139894112, "pid": 12729, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750140916155, "pid": 12730, "ppid": 12729, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750144928444, "pid": 12730, "ppid": 12729, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/report_0301.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750153252826, "pid": 12730, "ppid": 12729, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/report_0301.csv.enc", "nbytes": 4928, "size": 4928, "ent_head": 7.951, "sampled": 4096}
+{"kind": "F", "ts": 9750154251336, "pid": 12731, "ppid": 12729, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750155076642, "pid": 12731, "ppid": 12729, "comm": "rm", "path": "./finance/report_0301.csv"}
+{"kind": "F", "ts": 9750155971716, "pid": 12732, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750156845874, "pid": 12733, "ppid": 12732, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750160800353, "pid": 12733, "ppid": 12732, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/tax_0118.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750168842902, "pid": 12733, "ppid": 12732, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/tax_0118.csv.enc", "nbytes": 26832, "size": 26832, "ent_head": 7.956, "ent_mid": 7.951, "sampled": 4096}
+{"kind": "F", "ts": 9750169785405, "pid": 12734, "ppid": 12732, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750170602676, "pid": 12734, "ppid": 12732, "comm": "rm", "path": "./finance/tax_0118.csv"}
+{"kind": "F", "ts": 9750171562767, "pid": 12735, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750172489430, "pid": 12736, "ppid": 12735, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750176379866, "pid": 12736, "ppid": 12735, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/account_0414.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750185445456, "pid": 12736, "ppid": 12735, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/account_0414.csv.enc", "nbytes": 6864, "size": 6864, "ent_head": 7.951, "sampled": 4096}
+{"kind": "F", "ts": 9750186548917, "pid": 12737, "ppid": 12735, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750187503853, "pid": 12737, "ppid": 12735, "comm": "rm", "path": "./finance/account_0414.csv"}
+{"kind": "F", "ts": 9750188574298, "pid": 12738, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750189461269, "pid": 12739, "ppid": 12738, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750193421372, "pid": 12739, "ppid": 12738, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/estimate_0373.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750201879431, "pid": 12739, "ppid": 12738, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/estimate_0373.csv.enc", "nbytes": 13184, "size": 13184, "ent_head": 7.953, "ent_mid": 7.955, "sampled": 4096}
+{"kind": "F", "ts": 9750203210753, "pid": 12740, "ppid": 12738, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750204194768, "pid": 12740, "ppid": 12738, "comm": "rm", "path": "./finance/estimate_0373.csv"}
+{"kind": "F", "ts": 9750205155272, "pid": 12741, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750206077347, "pid": 12742, "ppid": 12741, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750210149474, "pid": 12742, "ppid": 12741, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/estimate_0479.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750218518257, "pid": 12742, "ppid": 12741, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/estimate_0479.csv.enc", "nbytes": 76048, "size": 76048, "ent_head": 7.948, "ent_mid": 7.955, "sampled": 4096}
+{"kind": "F", "ts": 9750220900675, "pid": 12743, "ppid": 12741, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750221755062, "pid": 12743, "ppid": 12741, "comm": "rm", "path": "./finance/estimate_0479.csv"}
+{"kind": "F", "ts": 9750222760925, "pid": 12744, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750223649301, "pid": 12745, "ppid": 12744, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750227646504, "pid": 12745, "ppid": 12744, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/total_0066.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750235686360, "pid": 12745, "ppid": 12744, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/total_0066.csv.enc", "nbytes": 25936, "size": 25936, "ent_head": 7.958, "ent_mid": 7.959, "sampled": 4096}
+{"kind": "F", "ts": 9750236794673, "pid": 12746, "ppid": 12744, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750237618271, "pid": 12746, "ppid": 12744, "comm": "rm", "path": "./finance/total_0066.csv"}
+{"kind": "F", "ts": 9750238509939, "pid": 12747, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750239389100, "pid": 12748, "ppid": 12747, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750243303498, "pid": 12748, "ppid": 12747, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/ledger_0362.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750251315283, "pid": 12748, "ppid": 12747, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/ledger_0362.csv.enc", "nbytes": 13808, "size": 13808, "ent_head": 7.952, "ent_mid": 7.957, "sampled": 4096}
+{"kind": "F", "ts": 9750252596130, "pid": 12749, "ppid": 12747, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750253418975, "pid": 12749, "ppid": 12747, "comm": "rm", "path": "./finance/ledger_0362.csv"}
+{"kind": "F", "ts": 9750254345630, "pid": 12750, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750255215372, "pid": 12751, "ppid": 12750, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750259181623, "pid": 12751, "ppid": 12750, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/plan_0394.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750269340869, "pid": 12751, "ppid": 12750, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/plan_0394.csv.enc", "nbytes": 9648, "size": 9648, "ent_head": 7.959, "ent_mid": 7.95, "sampled": 4096}
+{"kind": "F", "ts": 9750270637146, "pid": 12752, "ppid": 12750, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750271792132, "pid": 12752, "ppid": 12750, "comm": "rm", "path": "./finance/plan_0394.csv"}
+{"kind": "F", "ts": 9750273028098, "pid": 12753, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750274158154, "pid": 12754, "ppid": 12753, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750279703226, "pid": 12754, "ppid": 12753, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/vendor_0375.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750289746719, "pid": 12754, "ppid": 12753, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/vendor_0375.csv.enc", "nbytes": 22080, "size": 22080, "ent_head": 7.959, "ent_mid": 7.958, "sampled": 4096}
+{"kind": "F", "ts": 9750290906761, "pid": 12755, "ppid": 12753, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750291971229, "pid": 12755, "ppid": 12753, "comm": "rm", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/vendor_0375.csv"}
+{"kind": "F", "ts": 9750293222510, "pid": 12756, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750294498655, "pid": 12757, "ppid": 12756, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750300256570, "pid": 12757, "ppid": 12756, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/balance_0274.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750310625810, "pid": 12757, "ppid": 12756, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/balance_0274.csv.enc", "nbytes": 3872, "size": 3872, "ent_head": 7.953, "sampled": 3872}
+{"kind": "F", "ts": 9750311798240, "pid": 12758, "ppid": 12756, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750313028514, "pid": 12758, "ppid": 12756, "comm": "rm", "path": "./finance/balance_0274.csv"}
+{"kind": "F", "ts": 9750314290181, "pid": 12759, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750315603783, "pid": 12760, "ppid": 12759, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750321165457, "pid": 12760, "ppid": 12759, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/minutes_0073.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750330563043, "pid": 12760, "ppid": 12759, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/minutes_0073.csv.enc", "nbytes": 11088, "size": 11088, "ent_head": 7.955, "ent_mid": 7.957, "sampled": 4096}
+{"kind": "F", "ts": 9750331614319, "pid": 12761, "ppid": 12759, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750332609237, "pid": 12761, "ppid": 12759, "comm": "rm", "path": "./finance/minutes_0073.csv"}
+{"kind": "F", "ts": 9750333567877, "pid": 12762, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750334461130, "pid": 12763, "ppid": 12762, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750338509978, "pid": 12763, "ppid": 12762, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/week_0444.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750346601931, "pid": 12763, "ppid": 12762, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/week_0444.csv.enc", "nbytes": 13312, "size": 13312, "ent_head": 7.957, "ent_mid": 7.953, "sampled": 4096}
+{"kind": "F", "ts": 9750347529873, "pid": 12764, "ppid": 12762, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750348498819, "pid": 12764, "ppid": 12762, "comm": "rm", "path": "./finance/week_0444.csv"}
+{"kind": "F", "ts": 9750349443801, "pid": 12765, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750350292765, "pid": 12766, "ppid": 12765, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750354240341, "pid": 12766, "ppid": 12765, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/policy_0038.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750362337994, "pid": 12766, "ppid": 12765, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/policy_0038.csv.enc", "nbytes": 8256, "size": 8256, "ent_head": 7.961, "ent_mid": 7.956, "sampled": 4096}
+{"kind": "F", "ts": 9750363284491, "pid": 12767, "ppid": 12765, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750364164767, "pid": 12767, "ppid": 12765, "comm": "rm", "path": "./finance/policy_0038.csv"}
+{"kind": "F", "ts": 9750365087355, "pid": 12768, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750365932083, "pid": 12769, "ppid": 12768, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750369880303, "pid": 12769, "ppid": 12768, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/total_0035.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750378454423, "pid": 12769, "ppid": 12768, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/total_0035.csv.enc", "nbytes": 61664, "size": 61664, "ent_head": 7.963, "ent_mid": 7.961, "sampled": 4096}
+{"kind": "F", "ts": 9750379402867, "pid": 12770, "ppid": 12768, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750380322933, "pid": 12770, "ppid": 12768, "comm": "rm", "path": "./finance/total_0035.csv"}
+{"kind": "F", "ts": 9750381254088, "pid": 12771, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750382097379, "pid": 12772, "ppid": 12771, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750386128518, "pid": 12772, "ppid": 12771, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/receipt_0203.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750396711634, "pid": 12772, "ppid": 12771, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/receipt_0203.csv.enc", "nbytes": 3072, "size": 3072, "ent_head": 7.939, "sampled": 3072}
+{"kind": "F", "ts": 9750397886646, "pid": 12773, "ppid": 12771, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750398956247, "pid": 12773, "ppid": 12771, "comm": "rm", "path": "./finance/receipt_0203.csv"}
+{"kind": "F", "ts": 9750400280276, "pid": 12774, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750401455639, "pid": 12775, "ppid": 12774, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750406819336, "pid": 12775, "ppid": 12774, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/update_0236.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750417834004, "pid": 12775, "ppid": 12774, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/update_0236.csv.enc", "nbytes": 18064, "size": 18064, "ent_head": 7.963, "ent_mid": 7.957, "sampled": 4096}
+{"kind": "F", "ts": 9750419077891, "pid": 12776, "ppid": 12774, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750420256909, "pid": 12776, "ppid": 12774, "comm": "rm", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/update_0236.csv"}
+{"kind": "F", "ts": 9750421541628, "pid": 12777, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750422758490, "pid": 12778, "ppid": 12777, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750428445250, "pid": 12778, "ppid": 12777, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/team_0067.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750439370886, "pid": 12778, "ppid": 12777, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/team_0067.csv.enc", "nbytes": 10384, "size": 10384, "ent_head": 7.96, "ent_mid": 7.961, "sampled": 4096}
+{"kind": "F", "ts": 9750440792244, "pid": 12779, "ppid": 12777, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750441873286, "pid": 12779, "ppid": 12777, "comm": "rm", "path": "./finance/team_0067.csv"}
+{"kind": "F", "ts": 9750443148641, "pid": 12780, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750444404435, "pid": 12781, "ppid": 12780, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750449897000, "pid": 12781, "ppid": 12780, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/budget_0174.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750460619200, "pid": 12781, "ppid": 12780, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/budget_0174.csv.enc", "nbytes": 8048, "size": 8048, "ent_head": 7.955, "sampled": 4096}
+{"kind": "F", "ts": 9750461682119, "pid": 12782, "ppid": 12780, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750462613644, "pid": 12782, "ppid": 12780, "comm": "rm", "path": "./finance/budget_0174.csv"}
+{"kind": "F", "ts": 9750463762063, "pid": 12783, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750465048861, "pid": 12784, "ppid": 12783, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750470479380, "pid": 12784, "ppid": 12783, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/minutes_0004.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750481698475, "pid": 12784, "ppid": 12783, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/minutes_0004.csv.enc", "nbytes": 25280, "size": 25280, "ent_head": 7.96, "ent_mid": 7.952, "sampled": 4096}
+{"kind": "F", "ts": 9750483003711, "pid": 12785, "ppid": 12783, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750484353397, "pid": 12785, "ppid": 12783, "comm": "rm", "path": "./finance/minutes_0004.csv"}
+{"kind": "F", "ts": 9750485653974, "pid": 12786, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750486819601, "pid": 12787, "ppid": 12786, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750492572344, "pid": 12787, "ppid": 12786, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/budget_0382.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750503340911, "pid": 12787, "ppid": 12786, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/budget_0382.csv.enc", "nbytes": 2944, "size": 2944, "ent_head": 7.936, "sampled": 2944}
+{"kind": "F", "ts": 9750504576816, "pid": 12788, "ppid": 12786, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750505673260, "pid": 12788, "ppid": 12786, "comm": "rm", "path": "./finance/budget_0382.csv"}
+{"kind": "F", "ts": 9750506976451, "pid": 12789, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750508222126, "pid": 12790, "ppid": 12789, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750513537382, "pid": 12790, "ppid": 12789, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/update_0248.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750524978386, "pid": 12790, "ppid": 12789, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/update_0248.csv.enc", "nbytes": 29344, "size": 29344, "ent_head": 7.959, "ent_mid": 7.952, "sampled": 4096}
+{"kind": "F", "ts": 9750526257490, "pid": 12791, "ppid": 12789, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750527372595, "pid": 12791, "ppid": 12789, "comm": "rm", "path": "./finance/update_0248.csv"}
+{"kind": "F", "ts": 9750528801846, "pid": 12792, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750529968778, "pid": 12793, "ppid": 12792, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750535608585, "pid": 12793, "ppid": 12792, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/client_0299.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750546876048, "pid": 12793, "ppid": 12792, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/client_0299.csv.enc", "nbytes": 9200, "size": 9200, "ent_head": 7.956, "ent_mid": 7.954, "sampled": 4096}
+{"kind": "F", "ts": 9750548213445, "pid": 12794, "ppid": 12792, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750549294619, "pid": 12794, "ppid": 12792, "comm": "rm", "path": "./finance/client_0299.csv"}
+{"kind": "F", "ts": 9750550691835, "pid": 12795, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750552266230, "pid": 12796, "ppid": 12795, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750557733906, "pid": 12796, "ppid": 12795, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/salary_0430.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750569333091, "pid": 12796, "ppid": 12795, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/salary_0430.csv.enc", "nbytes": 40192, "size": 40192, "ent_head": 7.945, "ent_mid": 7.959, "sampled": 4096}
+{"kind": "F", "ts": 9750571273535, "pid": 12797, "ppid": 12795, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750572661483, "pid": 12797, "ppid": 12795, "comm": "rm", "path": "./finance/salary_0430.csv"}
+{"kind": "F", "ts": 9750574017100, "pid": 12798, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750575164709, "pid": 12799, "ppid": 12798, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750580941773, "pid": 12799, "ppid": 12798, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/figure_0241.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750593037874, "pid": 12799, "ppid": 12798, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/figure_0241.csv.enc", "nbytes": 7872, "size": 7872, "ent_head": 7.953, "sampled": 4096}
+{"kind": "F", "ts": 9750594377705, "pid": 12800, "ppid": 12798, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750595548171, "pid": 12800, "ppid": 12798, "comm": "rm", "path": "./finance/figure_0241.csv"}
+{"kind": "F", "ts": 9750596964587, "pid": 12801, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750598202994, "pid": 12802, "ppid": 12801, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750603909687, "pid": 12802, "ppid": 12801, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/balance_0268.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750615276065, "pid": 12802, "ppid": 12801, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/balance_0268.csv.enc", "nbytes": 20160, "size": 20160, "ent_head": 7.953, "ent_mid": 7.958, "sampled": 4096}
+{"kind": "F", "ts": 9750616939860, "pid": 12803, "ppid": 12801, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750618068596, "pid": 12803, "ppid": 12801, "comm": "rm", "path": "./finance/balance_0268.csv"}
+{"kind": "F", "ts": 9750619424293, "pid": 12804, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750620765369, "pid": 12805, "ppid": 12804, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750626428342, "pid": 12805, "ppid": 12804, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/order_0389.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750637399557, "pid": 12805, "ppid": 12804, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/order_0389.csv.enc", "nbytes": 8000, "size": 8000, "ent_head": 7.947, "sampled": 4096}
+{"kind": "F", "ts": 9750638779292, "pid": 12806, "ppid": 12804, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750639929682, "pid": 12806, "ppid": 12804, "comm": "rm", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/order_0389.csv"}
+{"kind": "F", "ts": 9750641287882, "pid": 12807, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750642510629, "pid": 12808, "ppid": 12807, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750648031339, "pid": 12808, "ppid": 12807, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/week_0404.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750660501536, "pid": 12808, "ppid": 12807, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/week_0404.csv.enc", "nbytes": 5216, "size": 5216, "ent_head": 7.962, "sampled": 4096}
+{"kind": "F", "ts": 9750661982035, "pid": 12809, "ppid": 12807, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750663258317, "pid": 12809, "ppid": 12807, "comm": "rm", "path": "./finance/week_0404.csv"}
+{"kind": "F", "ts": 9750664923339, "pid": 12810, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750666262845, "pid": 12811, "ppid": 12810, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750671779386, "pid": 12811, "ppid": 12810, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/estimate_0289.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750681576242, "pid": 12811, "ppid": 12810, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/estimate_0289.csv.enc", "nbytes": 14896, "size": 14896, "ent_head": 7.95, "ent_mid": 7.953, "sampled": 4096}
+{"kind": "F", "ts": 9750682858210, "pid": 12812, "ppid": 12810, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750684000115, "pid": 12812, "ppid": 12810, "comm": "rm", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/estimate_0289.csv"}
+{"kind": "F", "ts": 9750685409310, "pid": 12813, "ppid": 12530, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9750686621583, "pid": 12814, "ppid": 12813, "comm": "openssl", "path": ""}
+{"kind": "O", "ts": 9750691932725, "pid": 12814, "ppid": 12813, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/team_0447.csv.enc", "flags": 577}
+{"kind": "C", "ts": 9750701877816, "pid": 12814, "ppid": 12813, "comm": "openssl", "path": "/home/jodya/rguard-lab/runs/openssl-encrypt-0/data/finance/team_0447.csv.enc", "nbytes": 7376, "size": 7376, "ent_head": 7.953, "sampled": 4096}
+{"kind": "F", "ts": 9750703105933, "pid": 12815, "ppid": 12813, "comm": "rm", "path": ""}
+{"kind": "U", "ts": 9750704349430, "pid": 12815, "ppid": 12813, "comm": "rm", "path": "./finance/team_0447.csv"}

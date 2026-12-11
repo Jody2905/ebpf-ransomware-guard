@@ -1,0 +1,9 @@
+{"meta": {"scenario": "zip", "label": "benign", "rep": 1, "root_pid": 11836, "start": 9610953965307, "end": 9611334172092, "returncode": 0, "lost_events_total": 0, "data_dir": "/home/jodya/rguard-lab/runs/zip-1/data", "files": null}}
+{"kind": "F", "ts": 9610961527040, "pid": 11836, "ppid": 10204, "comm": "bash", "path": ""}
+{"kind": "O", "ts": 9610962994931, "pid": 11836, "ppid": 10204, "comm": "bash", "path": "", "flags": 2050}
+{"kind": "F", "ts": 9610965212008, "pid": 11836, "ppid": 10204, "comm": "zip", "path": ""}
+{"kind": "O", "ts": 9610973771589, "pid": 11836, "ppid": 10204, "comm": "zip", "path": "/home/jodya/rguard-lab/runs/zip-1/archive.zip", "flags": 577}
+{"kind": "C", "ts": 9610973972132, "pid": 11836, "ppid": 10204, "comm": "zip", "path": "/home/jodya/rguard-lab/runs/zip-1/archive.zip", "nbytes": 0}
+{"kind": "U", "ts": 9610973988086, "pid": 11836, "ppid": 10204, "comm": "zip", "path": "/home/jodya/rguard-lab/runs/zip-1/archive.zip"}
+{"kind": "O", "ts": 9610974174658, "pid": 11836, "ppid": 10204, "comm": "zip", "path": "/home/jodya/rguard-lab/runs/zip-1/ziogjGNh", "flags": 194}
+{"kind": "R", "ts": 9611285056852, "pid": 11836, "ppid": 10204, "comm": "zip", "path": "../ziogjGNh", "path2": "../archive.zip"}

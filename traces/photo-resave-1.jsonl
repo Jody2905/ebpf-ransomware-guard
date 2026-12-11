@@ -1,0 +1,98 @@
+{"meta": {"scenario": "photo-resave", "label": "benign", "rep": 1, "root_pid": 12524, "start": 9731452111545, "end": 9731527464160, "returncode": 0, "lost_events_total": 0, "data_dir": "/home/jodya/rguard-lab/runs/photo-resave-1/data", "files": null}}
+{"kind": "F", "ts": 9731458986486, "pid": 12524, "ppid": 10204, "comm": "bash", "path": ""}
+{"kind": "O", "ts": 9731460613048, "pid": 12524, "ppid": 10204, "comm": "bash", "path": "", "flags": 2050}
+{"kind": "F", "ts": 9731462699892, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": ""}
+{"kind": "O", "ts": 9731509484736, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/delivery_0419.png", "flags": 524865}
+{"kind": "C", "ts": 9731509634359, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/delivery_0419.png", "nbytes": 7618, "size": 7618, "ent_head": 7.943, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731509769811, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/policy_0186.png", "flags": 524865}
+{"kind": "C", "ts": 9731509882401, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/policy_0186.png", "nbytes": 30173, "size": 30173, "ent_head": 7.941, "ent_mid": 7.944, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731509970549, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/ledger_0154.png", "flags": 524865}
+{"kind": "C", "ts": 9731510013760, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/ledger_0154.png", "nbytes": 10928, "size": 10928, "ent_head": 7.944, "ent_mid": 7.952, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731510108050, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/balance_0160.png", "flags": 524865}
+{"kind": "C", "ts": 9731510171646, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/balance_0160.png", "nbytes": 41262, "size": 41262, "ent_head": 7.952, "ent_mid": 7.96, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731510242530, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/plan_0349.png", "flags": 524865}
+{"kind": "C", "ts": 9731510283303, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/plan_0349.png", "nbytes": 22347, "size": 22347, "ent_head": 7.944, "ent_mid": 7.956, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731510342326, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/plan_0294.png", "flags": 524865}
+{"kind": "C", "ts": 9731510379284, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/plan_0294.png", "nbytes": 14838, "size": 14838, "ent_head": 7.932, "ent_mid": 7.938, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731510435088, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/receipt_0048.png", "flags": 524865}
+{"kind": "C", "ts": 9731510470845, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/receipt_0048.png", "nbytes": 17023, "size": 17023, "ent_head": 7.939, "ent_mid": 7.934, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731510523511, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/treasury_0042.png", "flags": 524865}
+{"kind": "C", "ts": 9731510552722, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/treasury_0042.png", "nbytes": 3368, "size": 3368, "ent_head": 7.916, "magic": "png", "magic_ok": true, "sampled": 3368}
+{"kind": "O", "ts": 9731510607667, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/summary_0392.png", "flags": 524865}
+{"kind": "C", "ts": 9731510643830, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/summary_0392.png", "nbytes": 14838, "size": 14838, "ent_head": 7.934, "ent_mid": 7.948, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731510714156, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/review_0027.png", "flags": 524865}
+{"kind": "C", "ts": 9731510752560, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/review_0027.png", "nbytes": 16128, "size": 16128, "ent_head": 7.937, "ent_mid": 7.946, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731510808001, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/quarter_0238.png", "flags": 524865}
+{"kind": "C", "ts": 9731510849602, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/quarter_0238.png", "nbytes": 10570, "size": 10570, "ent_head": 7.944, "ent_mid": 7.959, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731510961538, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/approve_0397.png", "flags": 524865}
+{"kind": "C", "ts": 9731510996832, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/approve_0397.png", "nbytes": 3992, "size": 3992, "ent_head": 7.941, "magic": "png", "magic_ok": true, "sampled": 3992}
+{"kind": "O", "ts": 9731511052623, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/treasury_0445.png", "flags": 524865}
+{"kind": "C", "ts": 9731511087130, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/treasury_0445.png", "nbytes": 11662, "size": 11662, "ent_head": 7.943, "ent_mid": 7.951, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731511175395, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/meeting_0037.png", "flags": 524865}
+{"kind": "C", "ts": 9731511217230, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/meeting_0037.png", "nbytes": 4908, "size": 4908, "ent_head": 7.936, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731511275466, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/ledger_0125.png", "flags": 524865}
+{"kind": "C", "ts": 9731511306291, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/ledger_0125.png", "nbytes": 6188, "size": 6188, "ent_head": 7.927, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731511358910, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/statement_0421.png", "flags": 524865}
+{"kind": "C", "ts": 9731511393208, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/statement_0421.png", "nbytes": 17023, "size": 17023, "ent_head": 7.943, "ent_mid": 7.943, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731511445275, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/plan_0463.png", "flags": 524865}
+{"kind": "C", "ts": 9731511478363, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/plan_0463.png", "nbytes": 14838, "size": 14838, "ent_head": 7.932, "ent_mid": 7.948, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731511528571, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/payment_0159.png", "flags": 524865}
+{"kind": "C", "ts": 9731511558509, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/payment_0159.png", "nbytes": 7618, "size": 7618, "ent_head": 7.939, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731511611921, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/estimate_0491.png", "flags": 524865}
+{"kind": "C", "ts": 9731511647744, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/estimate_0491.png", "nbytes": 27817, "size": 27817, "ent_head": 7.943, "ent_mid": 7.941, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731511698452, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/budget_0115.png", "flags": 524865}
+{"kind": "C", "ts": 9731511728063, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/budget_0115.png", "nbytes": 8548, "size": 8548, "ent_head": 7.938, "ent_mid": 7.947, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731511829800, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/team_0377.png", "flags": 524865}
+{"kind": "C", "ts": 9731511883230, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/team_0377.png", "nbytes": 76090, "size": 76090, "ent_head": 7.945, "ent_mid": 7.952, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731515464919, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/total_0177.png", "flags": 524865}
+{"kind": "C", "ts": 9731515576093, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/total_0177.png", "nbytes": 6188, "size": 6188, "ent_head": 7.934, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731515671601, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/update_0221.png", "flags": 524865}
+{"kind": "C", "ts": 9731515717766, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/update_0221.png", "nbytes": 21325, "size": 21325, "ent_head": 7.948, "ent_mid": 7.958, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731515816641, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/note_0236.png", "flags": 524865}
+{"kind": "C", "ts": 9731515886252, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/note_0236.png", "nbytes": 99652, "size": 99652, "ent_head": 7.95, "ent_mid": 7.957, "magic": "png", "magic_ok": true, "sampled": 4096}
+{"kind": "O", "ts": 9731516232099, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/schedule_0163.png", "flags": 524865}
+{"kind": "C", "ts": 9731516273751, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/schedule_0163.png", "nbytes": 3778, "size": 3778, "ent_head": 7.915, "magic": "png", "magic_ok": true, "sampled": 3778}
+{"kind": "O", "ts": 9731516331619, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/year_0010.png", "flags": 524865}
+{"kind": "C", "ts": 9731516359438, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/photo-resave-1/data/photos/year_0010.png", "nbytes": 1678, "size": 1678, "ent_head": 7.812, "magic": "png", "magic_ok": true, "sampled": 1678}
+{"kind": "O", "ts": 9731516413710, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/vendor_0026.png", "flags": 524865}
+{"kind": "C", "ts": 9731516454795, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/vendor_0026.png", "nbytes": 29575}
+{"kind": "O", "ts": 9731516506812, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/total_0330.png", "flags": 524865}
+{"kind": "C", "ts": 9731516534168, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/total_0330.png", "nbytes": 2798}
+{"kind": "O", "ts": 9731516582411, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/team_0263.png", "flags": 524865}
+{"kind": "C", "ts": 9731516612166, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/team_0263.png", "nbytes": 7618}
+{"kind": "O", "ts": 9731516659177, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/approve_0371.png", "flags": 524865}
+{"kind": "C", "ts": 9731516684482, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/approve_0371.png", "nbytes": 3368}
+{"kind": "O", "ts": 9731516730921, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/team_0079.png", "flags": 524865}
+{"kind": "C", "ts": 9731516760327, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/team_0079.png", "nbytes": 8870}
+{"kind": "O", "ts": 9731516808693, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/schedule_0441.png", "flags": 524865}
+{"kind": "C", "ts": 9731516839067, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/schedule_0441.png", "nbytes": 8232}
+{"kind": "O", "ts": 9731516886010, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/review_0098.png", "flags": 524865}
+{"kind": "C", "ts": 9731516915557, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/review_0098.png", "nbytes": 5402}
+{"kind": "O", "ts": 9731516962219, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/contract_0024.png", "flags": 524865}
+{"kind": "C", "ts": 9731516991758, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/contract_0024.png", "nbytes": 9532}
+{"kind": "O", "ts": 9731517038434, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/receipt_0080.png", "flags": 524865}
+{"kind": "C", "ts": 9731517066749, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/receipt_0080.png", "nbytes": 7028}
+{"kind": "O", "ts": 9731517116054, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/receipt_0316.png", "flags": 524865}
+{"kind": "C", "ts": 9731517149977, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/receipt_0316.png", "nbytes": 23393}
+{"kind": "O", "ts": 9731517198727, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/note_0425.png", "flags": 524865}
+{"kind": "C", "ts": 9731517230270, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/note_0425.png", "nbytes": 16570}
+{"kind": "O", "ts": 9731517475745, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/salary_0153.png", "flags": 524865}
+{"kind": "C", "ts": 9731517570910, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/salary_0153.png", "nbytes": 171720}
+{"kind": "O", "ts": 9731517885937, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/schedule_0267.png", "flags": 524865}
+{"kind": "C", "ts": 9731517939338, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/schedule_0267.png", "nbytes": 7028}
+{"kind": "O", "ts": 9731518003591, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/client_0406.png", "flags": 524865}
+{"kind": "C", "ts": 9731518033434, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/client_0406.png", "nbytes": 5658}
+{"kind": "O", "ts": 9731518082653, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/delivery_0375.png", "flags": 524865}
+{"kind": "C", "ts": 9731518111593, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/delivery_0375.png", "nbytes": 5920}
+{"kind": "O", "ts": 9731518158151, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/record_0213.png", "flags": 524865}
+{"kind": "C", "ts": 9731518184472, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/record_0213.png", "nbytes": 3172}
+{"kind": "O", "ts": 9731518231066, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/record_0016.png", "flags": 524865}
+{"kind": "C", "ts": 9731518260832, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/record_0016.png", "nbytes": 10570}
+{"kind": "O", "ts": 9731518316308, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/quarter_0437.png", "flags": 524865}
+{"kind": "C", "ts": 9731518359692, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/quarter_0437.png", "nbytes": 60717}
+{"kind": "O", "ts": 9731518413113, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/statement_0298.png", "flags": 524865}
+{"kind": "C", "ts": 9731518446849, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/statement_0298.png", "nbytes": 21325}
+{"kind": "O", "ts": 9731518494870, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/record_0197.png", "flags": 524865}
+{"kind": "C", "ts": 9731518523975, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/record_0197.png", "nbytes": 9198}
+{"kind": "O", "ts": 9731518572187, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/quarter_0002.png", "flags": 524865}
+{"kind": "C", "ts": 9731518603909, "pid": 12524, "ppid": 10204, "comm": "python3.12", "path": "photos/quarter_0002.png", "nbytes": 14420}

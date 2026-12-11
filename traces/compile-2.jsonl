@@ -1,0 +1,532 @@
+{"meta": {"scenario": "compile", "label": "benign", "rep": 2, "root_pid": 12321, "start": 9697401069376, "end": 9701741959648, "returncode": 0, "lost_events_total": 0, "data_dir": "/home/jodya/rguard-lab/runs/compile-2/data", "files": null}}
+{"kind": "F", "ts": 9697411323350, "pid": 12321, "ppid": 10204, "comm": "bash", "path": ""}
+{"kind": "O", "ts": 9697413073258, "pid": 12321, "ppid": 10204, "comm": "bash", "path": "", "flags": 2050}
+{"kind": "F", "ts": 9697418633358, "pid": 12322, "ppid": 12321, "comm": "mkdir", "path": ""}
+{"kind": "F", "ts": 9697424391118, "pid": 12323, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9697427386027, "pid": 12324, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9697429764239, "pid": 12324, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccnyU3H4.s", "flags": 194}
+{"kind": "C", "ts": 9697429925760, "pid": 12324, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccnyU3H4.s", "nbytes": 0}
+{"kind": "F", "ts": 9697430796992, "pid": 12325, "ppid": 12324, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9697443672298, "pid": 12325, "ppid": 12324, "comm": "cc1", "path": "/tmp/ccnyU3H4.s", "flags": 577}
+{"kind": "C", "ts": 9697538543076, "pid": 12325, "ppid": 12324, "comm": "cc1", "path": "/tmp/ccnyU3H4.s", "nbytes": 11446, "size": 11446, "ent_head": 5.148, "ent_mid": 5.139, "sampled": 4096}
+{"kind": "F", "ts": 9697541034550, "pid": 12326, "ppid": 12324, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9697543085171, "pid": 12326, "ppid": 12324, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/balance_0389.o", "flags": 578}
+{"kind": "C", "ts": 9697545979060, "pid": 12326, "ppid": 12324, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/balance_0389.o", "nbytes": 6663, "size": 6672, "ent_head": 3.399, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9697547115953, "pid": 12324, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccnyU3H4.s"}
+{"kind": "F", "ts": 9697569913905, "pid": 12327, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9697572623904, "pid": 12328, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9697574514432, "pid": 12328, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccuMI9t9.s", "flags": 194}
+{"kind": "C", "ts": 9697574767681, "pid": 12328, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccuMI9t9.s", "nbytes": 0}
+{"kind": "F", "ts": 9697575377054, "pid": 12329, "ppid": 12328, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9697587006812, "pid": 12329, "ppid": 12328, "comm": "cc1", "path": "/tmp/ccuMI9t9.s", "flags": 577}
+{"kind": "C", "ts": 9697689786695, "pid": 12329, "ppid": 12328, "comm": "cc1", "path": "/tmp/ccuMI9t9.s", "nbytes": 14422, "size": 14422, "ent_head": 5.134, "ent_mid": 5.131, "sampled": 4096}
+{"kind": "F", "ts": 9697692377611, "pid": 12330, "ppid": 12328, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9697694285600, "pid": 12330, "ppid": 12328, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/client_0376.o", "flags": 578}
+{"kind": "C", "ts": 9697696873958, "pid": 12330, "ppid": 12328, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/client_0376.o", "nbytes": 8171, "size": 8176, "ent_head": 3.221, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9697697473313, "pid": 12328, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccuMI9t9.s"}
+{"kind": "F", "ts": 9697736964037, "pid": 12331, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9697740016133, "pid": 12332, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9697742160891, "pid": 12332, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccyOYa4Z.s", "flags": 194}
+{"kind": "C", "ts": 9697742305501, "pid": 12332, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccyOYa4Z.s", "nbytes": 0}
+{"kind": "F", "ts": 9697742937223, "pid": 12333, "ppid": 12332, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9697754007941, "pid": 12333, "ppid": 12332, "comm": "cc1", "path": "/tmp/ccyOYa4Z.s", "flags": 577}
+{"kind": "C", "ts": 9697809146562, "pid": 12333, "ppid": 12332, "comm": "cc1", "path": "/tmp/ccyOYa4Z.s", "nbytes": 6059, "size": 6059, "ent_head": 5.139, "sampled": 4096}
+{"kind": "F", "ts": 9697811834733, "pid": 12334, "ppid": 12332, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9697813625323, "pid": 12334, "ppid": 12332, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/contract_0278.o", "flags": 578}
+{"kind": "C", "ts": 9697815112291, "pid": 12334, "ppid": 12332, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/contract_0278.o", "nbytes": 3983, "size": 3992, "ent_head": 2.891, "magic": "elf", "sampled": 3992}
+{"kind": "U", "ts": 9697815587845, "pid": 12332, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccyOYa4Z.s"}
+{"kind": "F", "ts": 9697817020143, "pid": 12335, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9697818636301, "pid": 12336, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9697819729115, "pid": 12336, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccFV84kF.s", "flags": 194}
+{"kind": "C", "ts": 9697819818082, "pid": 12336, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccFV84kF.s", "nbytes": 0}
+{"kind": "F", "ts": 9697820205883, "pid": 12337, "ppid": 12336, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9697827354184, "pid": 12337, "ppid": 12336, "comm": "cc1", "path": "/tmp/ccFV84kF.s", "flags": 577}
+{"kind": "C", "ts": 9697891854765, "pid": 12337, "ppid": 12336, "comm": "cc1", "path": "/tmp/ccFV84kF.s", "nbytes": 7523, "size": 7523, "ent_head": 5.145, "sampled": 4096}
+{"kind": "F", "ts": 9697895270011, "pid": 12338, "ppid": 12336, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9697897495730, "pid": 12338, "ppid": 12336, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/contract_0359.o", "flags": 578}
+{"kind": "C", "ts": 9697899472099, "pid": 12338, "ppid": 12336, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/contract_0359.o", "nbytes": 4701, "size": 4704, "ent_head": 3.203, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9697900080785, "pid": 12336, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccFV84kF.s"}
+{"kind": "F", "ts": 9697901724661, "pid": 12339, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9697903470253, "pid": 12340, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9697904774327, "pid": 12340, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccxQKAd2.s", "flags": 194}
+{"kind": "C", "ts": 9697904862470, "pid": 12340, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccxQKAd2.s", "nbytes": 0}
+{"kind": "F", "ts": 9697905272545, "pid": 12341, "ppid": 12340, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9697913125586, "pid": 12341, "ppid": 12340, "comm": "cc1", "path": "/tmp/ccxQKAd2.s", "flags": 577}
+{"kind": "C", "ts": 9697959957419, "pid": 12341, "ppid": 12340, "comm": "cc1", "path": "/tmp/ccxQKAd2.s", "nbytes": 5774, "size": 5774, "ent_head": 5.108, "sampled": 4096}
+{"kind": "F", "ts": 9697963226987, "pid": 12342, "ppid": 12340, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9697964935000, "pid": 12342, "ppid": 12340, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/delivery_0477.o", "flags": 578}
+{"kind": "C", "ts": 9697966473732, "pid": 12342, "ppid": 12340, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/delivery_0477.o", "nbytes": 3885, "size": 3888, "ent_head": 2.895, "magic": "elf", "sampled": 3888}
+{"kind": "U", "ts": 9697966992425, "pid": 12340, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccxQKAd2.s"}
+{"kind": "F", "ts": 9697968337945, "pid": 12343, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9697969936356, "pid": 12344, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9697971079746, "pid": 12344, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccrkQyOD.s", "flags": 194}
+{"kind": "C", "ts": 9697971162961, "pid": 12344, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccrkQyOD.s", "nbytes": 0}
+{"kind": "F", "ts": 9697971488142, "pid": 12345, "ppid": 12344, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9697980364594, "pid": 12345, "ppid": 12344, "comm": "cc1", "path": "/tmp/ccrkQyOD.s", "flags": 577}
+{"kind": "C", "ts": 9698054632906, "pid": 12345, "ppid": 12344, "comm": "cc1", "path": "/tmp/ccrkQyOD.s", "nbytes": 10059, "size": 10059, "ent_head": 5.077, "ent_mid": 5.097, "sampled": 4096}
+{"kind": "F", "ts": 9698056832533, "pid": 12346, "ppid": 12344, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9698059024740, "pid": 12346, "ppid": 12344, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/estimate_0022.o", "flags": 578}
+{"kind": "C", "ts": 9698061639447, "pid": 12346, "ppid": 12344, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/estimate_0022.o", "nbytes": 6066, "size": 6072, "ent_head": 3.334, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9698062296807, "pid": 12344, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccrkQyOD.s"}
+{"kind": "F", "ts": 9698063901355, "pid": 12347, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9698066329256, "pid": 12348, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9698068057776, "pid": 12348, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccYIGVDx.s", "flags": 194}
+{"kind": "C", "ts": 9698068749568, "pid": 12348, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccYIGVDx.s", "nbytes": 0}
+{"kind": "F", "ts": 9698069457424, "pid": 12349, "ppid": 12348, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9698080559323, "pid": 12349, "ppid": 12348, "comm": "cc1", "path": "/tmp/ccYIGVDx.s", "flags": 577}
+{"kind": "C", "ts": 9698129896434, "pid": 12349, "ppid": 12348, "comm": "cc1", "path": "/tmp/ccYIGVDx.s", "nbytes": 5172, "size": 5172, "ent_head": 5.073, "sampled": 4096}
+{"kind": "F", "ts": 9698132214479, "pid": 12350, "ppid": 12348, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9698133608584, "pid": 12350, "ppid": 12348, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/figure_0011.o", "flags": 578}
+{"kind": "C", "ts": 9698135037923, "pid": 12350, "ppid": 12348, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/figure_0011.o", "nbytes": 3595, "size": 3608, "ent_head": 2.806, "magic": "elf", "sampled": 3608}
+{"kind": "U", "ts": 9698135513222, "pid": 12348, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccYIGVDx.s"}
+{"kind": "F", "ts": 9698136763864, "pid": 12351, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9698138389394, "pid": 12352, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9698139525468, "pid": 12352, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccYwihXv.s", "flags": 194}
+{"kind": "C", "ts": 9698139611927, "pid": 12352, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccYwihXv.s", "nbytes": 0}
+{"kind": "F", "ts": 9698139935942, "pid": 12353, "ppid": 12352, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9698147461301, "pid": 12353, "ppid": 12352, "comm": "cc1", "path": "/tmp/ccYwihXv.s", "flags": 577}
+{"kind": "C", "ts": 9698198191919, "pid": 12353, "ppid": 12352, "comm": "cc1", "path": "/tmp/ccYwihXv.s", "nbytes": 4776, "size": 4776, "ent_head": 5.089, "sampled": 4096}
+{"kind": "F", "ts": 9698199912242, "pid": 12354, "ppid": 12352, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9698201548706, "pid": 12354, "ppid": 12352, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/figure_0117.o", "flags": 578}
+{"kind": "C", "ts": 9698202984960, "pid": 12354, "ppid": 12352, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/figure_0117.o", "nbytes": 3348, "size": 3352, "ent_head": 2.817, "magic": "elf", "sampled": 3352}
+{"kind": "U", "ts": 9698203529817, "pid": 12352, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccYwihXv.s"}
+{"kind": "F", "ts": 9698204808997, "pid": 12355, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9698206393341, "pid": 12356, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9698207551910, "pid": 12356, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccooJL7C.s", "flags": 194}
+{"kind": "C", "ts": 9698207653782, "pid": 12356, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccooJL7C.s", "nbytes": 0}
+{"kind": "F", "ts": 9698207993245, "pid": 12357, "ppid": 12356, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9698215205393, "pid": 12357, "ppid": 12356, "comm": "cc1", "path": "/tmp/ccooJL7C.s", "flags": 577}
+{"kind": "C", "ts": 9698305221812, "pid": 12357, "ppid": 12356, "comm": "cc1", "path": "/tmp/ccooJL7C.s", "nbytes": 12803, "size": 12803, "ent_head": 5.109, "ent_mid": 5.123, "sampled": 4096}
+{"kind": "F", "ts": 9698308824770, "pid": 12358, "ppid": 12356, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9698310465974, "pid": 12358, "ppid": 12356, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/figure_0431.o", "flags": 578}
+{"kind": "C", "ts": 9698312622631, "pid": 12358, "ppid": 12356, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/figure_0431.o", "nbytes": 7371, "size": 7376, "ent_head": 3.129, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9698313153557, "pid": 12356, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccooJL7C.s"}
+{"kind": "F", "ts": 9698314413167, "pid": 12359, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9698316324885, "pid": 12360, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9698317364596, "pid": 12360, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccuz50Xg.s", "flags": 194}
+{"kind": "C", "ts": 9698317460037, "pid": 12360, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccuz50Xg.s", "nbytes": 0}
+{"kind": "F", "ts": 9698317826466, "pid": 12361, "ppid": 12360, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9698327152166, "pid": 12361, "ppid": 12360, "comm": "cc1", "path": "/tmp/ccuz50Xg.s", "flags": 577}
+{"kind": "C", "ts": 9698404583185, "pid": 12361, "ppid": 12360, "comm": "cc1", "path": "/tmp/ccuz50Xg.s", "nbytes": 12175, "size": 12175, "ent_head": 5.067, "ent_mid": 5.081, "sampled": 4096}
+{"kind": "F", "ts": 9698406319449, "pid": 12362, "ppid": 12360, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9698407773190, "pid": 12362, "ppid": 12360, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/figure_0441.o", "flags": 578}
+{"kind": "C", "ts": 9698409802251, "pid": 12362, "ppid": 12360, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/figure_0441.o", "nbytes": 7010, "size": 7016, "ent_head": 3.228, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9698410259927, "pid": 12360, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccuz50Xg.s"}
+{"kind": "F", "ts": 9698411396384, "pid": 12363, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9698413151808, "pid": 12364, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9698414278388, "pid": 12364, "ppid": 12321, "comm": "gcc", "path": "/tmp/cczPoNi9.s", "flags": 194}
+{"kind": "C", "ts": 9698414365745, "pid": 12364, "ppid": 12321, "comm": "gcc", "path": "/tmp/cczPoNi9.s", "nbytes": 0}
+{"kind": "F", "ts": 9698414766815, "pid": 12365, "ppid": 12364, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9698422028037, "pid": 12365, "ppid": 12364, "comm": "cc1", "path": "/tmp/cczPoNi9.s", "flags": 577}
+{"kind": "C", "ts": 9698459688237, "pid": 12365, "ppid": 12364, "comm": "cc1", "path": "/tmp/cczPoNi9.s", "nbytes": 4758, "size": 4758, "ent_head": 5.138, "sampled": 4096}
+{"kind": "F", "ts": 9698462346144, "pid": 12366, "ppid": 12364, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9698463771879, "pid": 12366, "ppid": 12364, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/invoice_0352.o", "flags": 578}
+{"kind": "C", "ts": 9698465238275, "pid": 12366, "ppid": 12364, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/invoice_0352.o", "nbytes": 3360, "size": 3368, "ent_head": 2.857, "magic": "elf", "sampled": 3368}
+{"kind": "U", "ts": 9698465704575, "pid": 12364, "ppid": 12321, "comm": "gcc", "path": "/tmp/cczPoNi9.s"}
+{"kind": "F", "ts": 9698466849659, "pid": 12367, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9698468441143, "pid": 12368, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9698469497112, "pid": 12368, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc7ZV80r.s", "flags": 194}
+{"kind": "C", "ts": 9698469590911, "pid": 12368, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc7ZV80r.s", "nbytes": 0}
+{"kind": "F", "ts": 9698469982033, "pid": 12369, "ppid": 12368, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9698477097179, "pid": 12369, "ppid": 12368, "comm": "cc1", "path": "/tmp/cc7ZV80r.s", "flags": 577}
+{"kind": "C", "ts": 9698515541460, "pid": 12369, "ppid": 12368, "comm": "cc1", "path": "/tmp/cc7ZV80r.s", "nbytes": 5083, "size": 5083, "ent_head": 5.08, "sampled": 4096}
+{"kind": "F", "ts": 9698517442659, "pid": 12370, "ppid": 12368, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9698518900076, "pid": 12370, "ppid": 12368, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/ledger_0166.o", "flags": 578}
+{"kind": "C", "ts": 9698520335478, "pid": 12370, "ppid": 12368, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/ledger_0166.o", "nbytes": 3528, "size": 3536, "ent_head": 2.817, "magic": "elf", "sampled": 3536}
+{"kind": "U", "ts": 9698520793896, "pid": 12368, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc7ZV80r.s"}
+{"kind": "F", "ts": 9698521878796, "pid": 12371, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9698523382460, "pid": 12372, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9698524550671, "pid": 12372, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc2WE0GQ.s", "flags": 194}
+{"kind": "C", "ts": 9698524629954, "pid": 12372, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc2WE0GQ.s", "nbytes": 0}
+{"kind": "F", "ts": 9698524979780, "pid": 12373, "ppid": 12372, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9698532834307, "pid": 12373, "ppid": 12372, "comm": "cc1", "path": "/tmp/cc2WE0GQ.s", "flags": 577}
+{"kind": "C", "ts": 9698623196161, "pid": 12373, "ppid": 12372, "comm": "cc1", "path": "/tmp/cc2WE0GQ.s", "nbytes": 11546, "size": 11546, "ent_head": 5.123, "ent_mid": 5.152, "sampled": 4096}
+{"kind": "F", "ts": 9698625474451, "pid": 12374, "ppid": 12372, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9698627082988, "pid": 12374, "ppid": 12372, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/ledger_0271.o", "flags": 578}
+{"kind": "C", "ts": 9698629074074, "pid": 12374, "ppid": 12372, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/ledger_0271.o", "nbytes": 6730, "size": 6736, "ent_head": 3.367, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9698629550939, "pid": 12372, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc2WE0GQ.s"}
+{"kind": "F", "ts": 9698671845780, "pid": 12375, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9698674895645, "pid": 12376, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9698676789786, "pid": 12376, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccZ6IOpC.s", "flags": 194}
+{"kind": "C", "ts": 9698676922558, "pid": 12376, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccZ6IOpC.s", "nbytes": 0}
+{"kind": "F", "ts": 9698677516979, "pid": 12377, "ppid": 12376, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9698688961297, "pid": 12377, "ppid": 12376, "comm": "cc1", "path": "/tmp/ccZ6IOpC.s", "flags": 577}
+{"kind": "C", "ts": 9698770042131, "pid": 12377, "ppid": 12376, "comm": "cc1", "path": "/tmp/ccZ6IOpC.s", "nbytes": 10471, "size": 10471, "ent_head": 5.106, "ent_mid": 5.127, "sampled": 4096}
+{"kind": "F", "ts": 9698771833682, "pid": 12378, "ppid": 12376, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9698773462325, "pid": 12378, "ppid": 12376, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/note_0002.o", "flags": 578}
+{"kind": "C", "ts": 9698775255073, "pid": 12378, "ppid": 12376, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/note_0002.o", "nbytes": 6365, "size": 6376, "ent_head": 3.389, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9698775771103, "pid": 12376, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccZ6IOpC.s"}
+{"kind": "F", "ts": 9698777073081, "pid": 12379, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9698778596372, "pid": 12380, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9698779700704, "pid": 12380, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccavX3wC.s", "flags": 194}
+{"kind": "C", "ts": 9698779796084, "pid": 12380, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccavX3wC.s", "nbytes": 0}
+{"kind": "F", "ts": 9698780283244, "pid": 12381, "ppid": 12380, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9698787502257, "pid": 12381, "ppid": 12380, "comm": "cc1", "path": "/tmp/ccavX3wC.s", "flags": 577}
+{"kind": "C", "ts": 9698871701083, "pid": 12381, "ppid": 12380, "comm": "cc1", "path": "/tmp/ccavX3wC.s", "nbytes": 11922, "size": 11922, "ent_head": 5.116, "ent_mid": 5.146, "sampled": 4096}
+{"kind": "F", "ts": 9698873817540, "pid": 12382, "ppid": 12380, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9698875677440, "pid": 12382, "ppid": 12380, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/note_0152.o", "flags": 578}
+{"kind": "C", "ts": 9698878446916, "pid": 12382, "ppid": 12380, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/note_0152.o", "nbytes": 6913, "size": 6920, "ent_head": 3.258, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9698879246951, "pid": 12380, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccavX3wC.s"}
+{"kind": "F", "ts": 9698881030243, "pid": 12383, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9698883140515, "pid": 12384, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9698885124312, "pid": 12384, "ppid": 12321, "comm": "gcc", "path": "/tmp/cccWfW5l.s", "flags": 194}
+{"kind": "C", "ts": 9698885238337, "pid": 12384, "ppid": 12321, "comm": "gcc", "path": "/tmp/cccWfW5l.s", "nbytes": 0}
+{"kind": "F", "ts": 9698885807051, "pid": 12385, "ppid": 12384, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9698895703353, "pid": 12385, "ppid": 12384, "comm": "cc1", "path": "/tmp/cccWfW5l.s", "flags": 577}
+{"kind": "C", "ts": 9698954296403, "pid": 12385, "ppid": 12384, "comm": "cc1", "path": "/tmp/cccWfW5l.s", "nbytes": 7441, "size": 7441, "ent_head": 5.122, "sampled": 4096}
+{"kind": "F", "ts": 9698956226273, "pid": 12386, "ppid": 12384, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9698957588344, "pid": 12386, "ppid": 12384, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/note_0304.o", "flags": 578}
+{"kind": "C", "ts": 9698959176923, "pid": 12386, "ppid": 12384, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/note_0304.o", "nbytes": 4682, "size": 4688, "ent_head": 3.158, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9698959643212, "pid": 12384, "ppid": 12321, "comm": "gcc", "path": "/tmp/cccWfW5l.s"}
+{"kind": "F", "ts": 9698960836410, "pid": 12387, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9698962537530, "pid": 12388, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9698963674837, "pid": 12388, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc0FSIwT.s", "flags": 194}
+{"kind": "C", "ts": 9698963774643, "pid": 12388, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc0FSIwT.s", "nbytes": 0}
+{"kind": "F", "ts": 9698964187437, "pid": 12389, "ppid": 12388, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9698971293947, "pid": 12389, "ppid": 12388, "comm": "cc1", "path": "/tmp/cc0FSIwT.s", "flags": 577}
+{"kind": "C", "ts": 9699049794704, "pid": 12389, "ppid": 12388, "comm": "cc1", "path": "/tmp/cc0FSIwT.s", "nbytes": 10275, "size": 10275, "ent_head": 5.101, "ent_mid": 5.09, "sampled": 4096}
+{"kind": "F", "ts": 9699052796944, "pid": 12390, "ppid": 12388, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9699054299016, "pid": 12390, "ppid": 12388, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/note_0383.o", "flags": 578}
+{"kind": "C", "ts": 9699056418311, "pid": 12390, "ppid": 12388, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/note_0383.o", "nbytes": 6113, "size": 6120, "ent_head": 3.387, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9699057026216, "pid": 12388, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc0FSIwT.s"}
+{"kind": "F", "ts": 9699058269883, "pid": 12391, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9699060017118, "pid": 12392, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9699061322309, "pid": 12392, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccjSf2KZ.s", "flags": 194}
+{"kind": "C", "ts": 9699061415766, "pid": 12392, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccjSf2KZ.s", "nbytes": 0}
+{"kind": "F", "ts": 9699061761091, "pid": 12393, "ppid": 12392, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9699071094374, "pid": 12393, "ppid": 12392, "comm": "cc1", "path": "/tmp/ccjSf2KZ.s", "flags": 577}
+{"kind": "C", "ts": 9699128310108, "pid": 12393, "ppid": 12392, "comm": "cc1", "path": "/tmp/ccjSf2KZ.s", "nbytes": 7130, "size": 7130, "ent_head": 5.099, "sampled": 4096}
+{"kind": "F", "ts": 9699130074558, "pid": 12394, "ppid": 12392, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9699131508653, "pid": 12394, "ppid": 12392, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/note_0388.o", "flags": 578}
+{"kind": "C", "ts": 9699133171186, "pid": 12394, "ppid": 12392, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/note_0388.o", "nbytes": 4513, "size": 4520, "ent_head": 3.08, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9699133623303, "pid": 12392, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccjSf2KZ.s"}
+{"kind": "F", "ts": 9699134758647, "pid": 12395, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9699136408633, "pid": 12396, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9699137514035, "pid": 12396, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc56ucWK.s", "flags": 194}
+{"kind": "C", "ts": 9699137608659, "pid": 12396, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc56ucWK.s", "nbytes": 0}
+{"kind": "F", "ts": 9699137952265, "pid": 12397, "ppid": 12396, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9699145470472, "pid": 12397, "ppid": 12396, "comm": "cc1", "path": "/tmp/cc56ucWK.s", "flags": 577}
+{"kind": "C", "ts": 9699203293782, "pid": 12397, "ppid": 12396, "comm": "cc1", "path": "/tmp/cc56ucWK.s", "nbytes": 7280, "size": 7280, "ent_head": 5.095, "sampled": 4096}
+{"kind": "F", "ts": 9699206338572, "pid": 12398, "ppid": 12396, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9699207961951, "pid": 12398, "ppid": 12396, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/payment_0494.o", "flags": 578}
+{"kind": "C", "ts": 9699209665248, "pid": 12398, "ppid": 12396, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/payment_0494.o", "nbytes": 4601, "size": 4608, "ent_head": 3.121, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9699210516086, "pid": 12396, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc56ucWK.s"}
+{"kind": "F", "ts": 9699212344963, "pid": 12399, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9699214402285, "pid": 12400, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9699215714094, "pid": 12400, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccpbpbzb.s", "flags": 194}
+{"kind": "C", "ts": 9699215812308, "pid": 12400, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccpbpbzb.s", "nbytes": 0}
+{"kind": "F", "ts": 9699216298344, "pid": 12401, "ppid": 12400, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9699223443161, "pid": 12401, "ppid": 12400, "comm": "cc1", "path": "/tmp/ccpbpbzb.s", "flags": 577}
+{"kind": "C", "ts": 9699286110051, "pid": 12401, "ppid": 12400, "comm": "cc1", "path": "/tmp/ccpbpbzb.s", "nbytes": 9159, "size": 9159, "ent_head": 5.136, "ent_mid": 5.133, "sampled": 4096}
+{"kind": "F", "ts": 9699289113008, "pid": 12402, "ppid": 12400, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9699290646040, "pid": 12402, "ppid": 12400, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/payment_0498.o", "flags": 578}
+{"kind": "C", "ts": 9699292531342, "pid": 12402, "ppid": 12400, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/payment_0498.o", "nbytes": 5505, "size": 5512, "ent_head": 3.301, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9699293812920, "pid": 12400, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccpbpbzb.s"}
+{"kind": "F", "ts": 9699294985371, "pid": 12403, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9699296650249, "pid": 12404, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9699297847336, "pid": 12404, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccqdWcsq.s", "flags": 194}
+{"kind": "C", "ts": 9699297935590, "pid": 12404, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccqdWcsq.s", "nbytes": 0}
+{"kind": "F", "ts": 9699298304244, "pid": 12405, "ppid": 12404, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9699305696904, "pid": 12405, "ppid": 12404, "comm": "cc1", "path": "/tmp/ccqdWcsq.s", "flags": 577}
+{"kind": "C", "ts": 9699385098209, "pid": 12405, "ppid": 12404, "comm": "cc1", "path": "/tmp/ccqdWcsq.s", "nbytes": 10961, "size": 10961, "ent_head": 5.073, "ent_mid": 5.098, "sampled": 4096}
+{"kind": "F", "ts": 9699387190775, "pid": 12406, "ppid": 12404, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9699389554522, "pid": 12406, "ppid": 12404, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/plan_0141.o", "flags": 578}
+{"kind": "C", "ts": 9699392281501, "pid": 12406, "ppid": 12404, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/plan_0141.o", "nbytes": 6402, "size": 6408, "ent_head": 3.475, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9699392932023, "pid": 12404, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccqdWcsq.s"}
+{"kind": "F", "ts": 9699394497712, "pid": 12407, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9699396972372, "pid": 12408, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9699398519918, "pid": 12408, "ppid": 12321, "comm": "gcc", "path": "/tmp/cctDm30H.s", "flags": 194}
+{"kind": "C", "ts": 9699398630078, "pid": 12408, "ppid": 12321, "comm": "gcc", "path": "/tmp/cctDm30H.s", "nbytes": 0}
+{"kind": "F", "ts": 9699399117715, "pid": 12409, "ppid": 12408, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9699409611859, "pid": 12409, "ppid": 12408, "comm": "cc1", "path": "/tmp/cctDm30H.s", "flags": 577}
+{"kind": "C", "ts": 9699487010431, "pid": 12409, "ppid": 12408, "comm": "cc1", "path": "/tmp/cctDm30H.s", "nbytes": 11563, "size": 11563, "ent_head": 5.098, "ent_mid": 5.103, "sampled": 4096}
+{"kind": "F", "ts": 9699490019098, "pid": 12410, "ppid": 12408, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9699491465233, "pid": 12410, "ppid": 12408, "comm": "as", "path": "../build/plan_0223.o", "flags": 578}
+{"kind": "C", "ts": 9699493452001, "pid": 12410, "ppid": 12408, "comm": "as", "path": "../build/plan_0223.o", "nbytes": 6745}
+{"kind": "U", "ts": 9699493907455, "pid": 12408, "ppid": 12321, "comm": "gcc", "path": "/tmp/cctDm30H.s"}
+{"kind": "F", "ts": 9699498397176, "pid": 12411, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9699500061562, "pid": 12412, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9699501273374, "pid": 12412, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccRvkd2e.s", "flags": 194}
+{"kind": "C", "ts": 9699501367107, "pid": 12412, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccRvkd2e.s", "nbytes": 0}
+{"kind": "F", "ts": 9699501761821, "pid": 12413, "ppid": 12412, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9699509063831, "pid": 12413, "ppid": 12412, "comm": "cc1", "path": "/tmp/ccRvkd2e.s", "flags": 577}
+{"kind": "C", "ts": 9699550878066, "pid": 12413, "ppid": 12412, "comm": "cc1", "path": "/tmp/ccRvkd2e.s", "nbytes": 4449, "size": 4449, "ent_head": 5.109, "sampled": 4096}
+{"kind": "F", "ts": 9699552862797, "pid": 12414, "ppid": 12412, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9699554555692, "pid": 12414, "ppid": 12412, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/plan_0338.o", "flags": 578}
+{"kind": "C", "ts": 9699556483558, "pid": 12414, "ppid": 12412, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/plan_0338.o", "nbytes": 3181, "size": 3192, "ent_head": 2.815, "magic": "elf", "sampled": 3192}
+{"kind": "U", "ts": 9699557085873, "pid": 12412, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccRvkd2e.s"}
+{"kind": "F", "ts": 9699558579474, "pid": 12415, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9699560779033, "pid": 12416, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9699562453510, "pid": 12416, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccztN3FP.s", "flags": 194}
+{"kind": "C", "ts": 9699562566092, "pid": 12416, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccztN3FP.s", "nbytes": 0}
+{"kind": "F", "ts": 9699563037872, "pid": 12417, "ppid": 12416, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9699573524347, "pid": 12417, "ppid": 12416, "comm": "cc1", "path": "/tmp/ccztN3FP.s", "flags": 577}
+{"kind": "C", "ts": 9699675407643, "pid": 12417, "ppid": 12416, "comm": "cc1", "path": "/tmp/ccztN3FP.s", "nbytes": 13244, "size": 13244, "ent_head": 5.124, "ent_mid": 5.139, "sampled": 4096}
+{"kind": "F", "ts": 9699677580681, "pid": 12418, "ppid": 12416, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9699678956876, "pid": 12418, "ppid": 12416, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/policy_0082.o", "flags": 578}
+{"kind": "C", "ts": 9699681061789, "pid": 12418, "ppid": 12416, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/policy_0082.o", "nbytes": 7603, "size": 7608, "ent_head": 3.196, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9699681524216, "pid": 12416, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccztN3FP.s"}
+{"kind": "F", "ts": 9699707544117, "pid": 12419, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9699710451200, "pid": 12420, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9699712404676, "pid": 12420, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccRgVHKc.s", "flags": 194}
+{"kind": "C", "ts": 9699712525981, "pid": 12420, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccRgVHKc.s", "nbytes": 0}
+{"kind": "F", "ts": 9699713326668, "pid": 12421, "ppid": 12420, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9699724567842, "pid": 12421, "ppid": 12420, "comm": "cc1", "path": "/tmp/ccRgVHKc.s", "flags": 577}
+{"kind": "C", "ts": 9699784915377, "pid": 12421, "ppid": 12420, "comm": "cc1", "path": "/tmp/ccRgVHKc.s", "nbytes": 7664, "size": 7664, "ent_head": 5.133, "sampled": 4096}
+{"kind": "F", "ts": 9699788244829, "pid": 12422, "ppid": 12420, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9699790323281, "pid": 12422, "ppid": 12420, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/policy_0239.o", "flags": 578}
+{"kind": "C", "ts": 9699792654048, "pid": 12422, "ppid": 12420, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/policy_0239.o", "nbytes": 4783, "size": 4792, "ent_head": 3.233, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9699793319200, "pid": 12420, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccRgVHKc.s"}
+{"kind": "F", "ts": 9699794907254, "pid": 12423, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9699797251220, "pid": 12424, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9699798872633, "pid": 12424, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccUEGOr9.s", "flags": 194}
+{"kind": "C", "ts": 9699798994726, "pid": 12424, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccUEGOr9.s", "nbytes": 0}
+{"kind": "F", "ts": 9699799535678, "pid": 12425, "ppid": 12424, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9699809477204, "pid": 12425, "ppid": 12424, "comm": "cc1", "path": "/tmp/ccUEGOr9.s", "flags": 577}
+{"kind": "C", "ts": 9699850719704, "pid": 12425, "ppid": 12424, "comm": "cc1", "path": "/tmp/ccUEGOr9.s", "nbytes": 4800, "size": 4800, "ent_head": 5.145, "sampled": 4096}
+{"kind": "F", "ts": 9699853639501, "pid": 12426, "ppid": 12424, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9699855488180, "pid": 12426, "ppid": 12424, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/project_0078.o", "flags": 578}
+{"kind": "C", "ts": 9699857488875, "pid": 12426, "ppid": 12424, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/project_0078.o", "nbytes": 3412, "size": 3424, "ent_head": 2.804, "magic": "elf", "sampled": 3424}
+{"kind": "U", "ts": 9699858127521, "pid": 12424, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccUEGOr9.s"}
+{"kind": "F", "ts": 9699859479447, "pid": 12427, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9699861776613, "pid": 12428, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9699863404107, "pid": 12428, "ppid": 12321, "comm": "gcc", "path": "/tmp/cccAI4ZE.s", "flags": 194}
+{"kind": "C", "ts": 9699863519706, "pid": 12428, "ppid": 12321, "comm": "gcc", "path": "/tmp/cccAI4ZE.s", "nbytes": 0}
+{"kind": "F", "ts": 9699863948389, "pid": 12429, "ppid": 12428, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9699872010442, "pid": 12429, "ppid": 12428, "comm": "cc1", "path": "/tmp/cccAI4ZE.s", "flags": 577}
+{"kind": "C", "ts": 9699959919692, "pid": 12429, "ppid": 12428, "comm": "cc1", "path": "/tmp/cccAI4ZE.s", "nbytes": 12010, "size": 12010, "ent_head": 5.122, "ent_mid": 5.133, "sampled": 4096}
+{"kind": "F", "ts": 9699961642015, "pid": 12430, "ppid": 12428, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9699962971535, "pid": 12430, "ppid": 12428, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/record_0072.o", "flags": 578}
+{"kind": "C", "ts": 9699964989897, "pid": 12430, "ppid": 12428, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/record_0072.o", "nbytes": 7043, "size": 7056, "ent_head": 3.107, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9699965465379, "pid": 12428, "ppid": 12321, "comm": "gcc", "path": "/tmp/cccAI4ZE.s"}
+{"kind": "F", "ts": 9699966635520, "pid": 12431, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9699968486538, "pid": 12432, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9699969576706, "pid": 12432, "ppid": 12321, "comm": "gcc", "path": "/tmp/cctKFQ8d.s", "flags": 194}
+{"kind": "C", "ts": 9699969672600, "pid": 12432, "ppid": 12321, "comm": "gcc", "path": "/tmp/cctKFQ8d.s", "nbytes": 0}
+{"kind": "F", "ts": 9699970074926, "pid": 12433, "ppid": 12432, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9699977366900, "pid": 12433, "ppid": 12432, "comm": "cc1", "path": "/tmp/cctKFQ8d.s", "flags": 577}
+{"kind": "C", "ts": 9700019727922, "pid": 12433, "ppid": 12432, "comm": "cc1", "path": "/tmp/cctKFQ8d.s", "nbytes": 5343, "size": 5343, "ent_head": 5.13, "sampled": 4096}
+{"kind": "F", "ts": 9700021728817, "pid": 12434, "ppid": 12432, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9700023501747, "pid": 12434, "ppid": 12432, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/record_0139.o", "flags": 578}
+{"kind": "C", "ts": 9700025132422, "pid": 12434, "ppid": 12432, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/record_0139.o", "nbytes": 3611, "size": 3616, "ent_head": 2.882, "magic": "elf", "sampled": 3616}
+{"kind": "U", "ts": 9700025666905, "pid": 12432, "ppid": 12321, "comm": "gcc", "path": "/tmp/cctKFQ8d.s"}
+{"kind": "F", "ts": 9700026898371, "pid": 12435, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9700029014257, "pid": 12436, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9700030422948, "pid": 12436, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccy4lHox.s", "flags": 194}
+{"kind": "C", "ts": 9700030521581, "pid": 12436, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccy4lHox.s", "nbytes": 0}
+{"kind": "F", "ts": 9700030921181, "pid": 12437, "ppid": 12436, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9700040526002, "pid": 12437, "ppid": 12436, "comm": "cc1", "path": "/tmp/ccy4lHox.s", "flags": 577}
+{"kind": "C", "ts": 9700120577576, "pid": 12437, "ppid": 12436, "comm": "cc1", "path": "/tmp/ccy4lHox.s", "nbytes": 10476, "size": 10476, "ent_head": 5.127, "ent_mid": 5.132, "sampled": 4096}
+{"kind": "F", "ts": 9700123090410, "pid": 12438, "ppid": 12436, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9700124941680, "pid": 12438, "ppid": 12436, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/record_0371.o", "flags": 578}
+{"kind": "C", "ts": 9700127205926, "pid": 12438, "ppid": 12436, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/record_0371.o", "nbytes": 6207, "size": 6216, "ent_head": 3.467, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9700127857498, "pid": 12436, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccy4lHox.s"}
+{"kind": "F", "ts": 9700129426377, "pid": 12439, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9700131580643, "pid": 12440, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9700133387168, "pid": 12440, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccCd2a6O.s", "flags": 194}
+{"kind": "C", "ts": 9700133505089, "pid": 12440, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccCd2a6O.s", "nbytes": 0}
+{"kind": "F", "ts": 9700133931456, "pid": 12441, "ppid": 12440, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9700143522142, "pid": 12441, "ppid": 12440, "comm": "cc1", "path": "/tmp/ccCd2a6O.s", "flags": 577}
+{"kind": "C", "ts": 9700204039854, "pid": 12441, "ppid": 12440, "comm": "cc1", "path": "/tmp/ccCd2a6O.s", "nbytes": 7740, "size": 7740, "ent_head": 5.118, "sampled": 4096}
+{"kind": "F", "ts": 9700206746302, "pid": 12442, "ppid": 12440, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9700208621174, "pid": 12442, "ppid": 12440, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/review_0213.o", "flags": 578}
+{"kind": "C", "ts": 9700210251384, "pid": 12442, "ppid": 12440, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/review_0213.o", "nbytes": 4800, "size": 4808, "ent_head": 3.25, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9700210800832, "pid": 12440, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccCd2a6O.s"}
+{"kind": "F", "ts": 9700211979004, "pid": 12443, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9700213588278, "pid": 12444, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9700214976913, "pid": 12444, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccDdCGoZ.s", "flags": 194}
+{"kind": "C", "ts": 9700215070173, "pid": 12444, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccDdCGoZ.s", "nbytes": 0}
+{"kind": "F", "ts": 9700215456253, "pid": 12445, "ppid": 12444, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9700223571591, "pid": 12445, "ppid": 12444, "comm": "cc1", "path": "/tmp/ccDdCGoZ.s", "flags": 577}
+{"kind": "C", "ts": 9700278000295, "pid": 12445, "ppid": 12444, "comm": "cc1", "path": "/tmp/ccDdCGoZ.s", "nbytes": 6142, "size": 6142, "ent_head": 5.102, "sampled": 4096}
+{"kind": "F", "ts": 9700283953511, "pid": 12446, "ppid": 12444, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9700285981675, "pid": 12446, "ppid": 12444, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/review_0299.o", "flags": 578}
+{"kind": "C", "ts": 9700287705588, "pid": 12446, "ppid": 12444, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/review_0299.o", "nbytes": 4063, "size": 4072, "ent_head": 2.91, "magic": "elf", "sampled": 4072}
+{"kind": "U", "ts": 9700288443594, "pid": 12444, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccDdCGoZ.s"}
+{"kind": "F", "ts": 9700289799580, "pid": 12447, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9700291770963, "pid": 12448, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9700293166972, "pid": 12448, "ppid": 12321, "comm": "gcc", "path": "/tmp/cckgg5xn.s", "flags": 194}
+{"kind": "C", "ts": 9700293289641, "pid": 12448, "ppid": 12321, "comm": "gcc", "path": "/tmp/cckgg5xn.s", "nbytes": 0}
+{"kind": "F", "ts": 9700293723843, "pid": 12449, "ppid": 12448, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9700302757426, "pid": 12449, "ppid": 12448, "comm": "cc1", "path": "/tmp/cckgg5xn.s", "flags": 577}
+{"kind": "C", "ts": 9700344375715, "pid": 12449, "ppid": 12448, "comm": "cc1", "path": "/tmp/cckgg5xn.s", "nbytes": 4229, "size": 4229, "ent_head": 5.152, "sampled": 4096}
+{"kind": "F", "ts": 9700348315811, "pid": 12450, "ppid": 12448, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9700349976769, "pid": 12450, "ppid": 12448, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/review_0348.o", "flags": 578}
+{"kind": "C", "ts": 9700351386315, "pid": 12450, "ppid": 12448, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/review_0348.o", "nbytes": 3088, "size": 3096, "ent_head": 2.794, "magic": "elf", "sampled": 3096}
+{"kind": "U", "ts": 9700351958681, "pid": 12448, "ppid": 12321, "comm": "gcc", "path": "/tmp/cckgg5xn.s"}
+{"kind": "F", "ts": 9700353254951, "pid": 12451, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9700354774590, "pid": 12452, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9700355865403, "pid": 12452, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc5ZL0fn.s", "flags": 194}
+{"kind": "C", "ts": 9700355956517, "pid": 12452, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc5ZL0fn.s", "nbytes": 0}
+{"kind": "F", "ts": 9700356339684, "pid": 12453, "ppid": 12452, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9700364040108, "pid": 12453, "ppid": 12452, "comm": "cc1", "path": "/tmp/cc5ZL0fn.s", "flags": 577}
+{"kind": "C", "ts": 9700445765579, "pid": 12453, "ppid": 12452, "comm": "cc1", "path": "/tmp/cc5ZL0fn.s", "nbytes": 11957, "size": 11957, "ent_head": 5.136, "ent_mid": 5.154, "sampled": 4096}
+{"kind": "F", "ts": 9700448941412, "pid": 12454, "ppid": 12452, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9700450771203, "pid": 12454, "ppid": 12452, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/salary_0187.o", "flags": 578}
+{"kind": "C", "ts": 9700453642402, "pid": 12454, "ppid": 12452, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/salary_0187.o", "nbytes": 6926, "size": 6936, "ent_head": 3.244, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9700454274760, "pid": 12452, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc5ZL0fn.s"}
+{"kind": "F", "ts": 9700455731628, "pid": 12455, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9700457992726, "pid": 12456, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9700459512832, "pid": 12456, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc7lKZbn.s", "flags": 194}
+{"kind": "C", "ts": 9700459617768, "pid": 12456, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc7lKZbn.s", "nbytes": 0}
+{"kind": "F", "ts": 9700460068118, "pid": 12457, "ppid": 12456, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9700467891191, "pid": 12457, "ppid": 12456, "comm": "cc1", "path": "/tmp/cc7lKZbn.s", "flags": 577}
+{"kind": "C", "ts": 9700540400172, "pid": 12457, "ppid": 12456, "comm": "cc1", "path": "/tmp/cc7lKZbn.s", "nbytes": 9771, "size": 9771, "ent_head": 5.133, "ent_mid": 5.153, "sampled": 4096}
+{"kind": "F", "ts": 9700543315853, "pid": 12458, "ppid": 12456, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9700544859211, "pid": 12458, "ppid": 12456, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/salary_0189.o", "flags": 578}
+{"kind": "C", "ts": 9700546585860, "pid": 12458, "ppid": 12456, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/salary_0189.o", "nbytes": 5845, "size": 5856, "ent_head": 3.342, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9700547162935, "pid": 12456, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc7lKZbn.s"}
+{"kind": "F", "ts": 9700548393554, "pid": 12459, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9700550059085, "pid": 12460, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9700551190861, "pid": 12460, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccHQ5WRT.s", "flags": 194}
+{"kind": "C", "ts": 9700551278275, "pid": 12460, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccHQ5WRT.s", "nbytes": 0}
+{"kind": "F", "ts": 9700551623828, "pid": 12461, "ppid": 12460, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9700558738729, "pid": 12461, "ppid": 12460, "comm": "cc1", "path": "/tmp/ccHQ5WRT.s", "flags": 577}
+{"kind": "C", "ts": 9700606148853, "pid": 12461, "ppid": 12460, "comm": "cc1", "path": "/tmp/ccHQ5WRT.s", "nbytes": 6358, "size": 6358, "ent_head": 5.1, "sampled": 4096}
+{"kind": "F", "ts": 9700607952997, "pid": 12462, "ppid": 12460, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9700609465468, "pid": 12462, "ppid": 12460, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/salary_0421.o", "flags": 578}
+{"kind": "C", "ts": 9700610922637, "pid": 12462, "ppid": 12460, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/salary_0421.o", "nbytes": 4145, "size": 4152, "ent_head": 2.924, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9700611381235, "pid": 12460, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccHQ5WRT.s"}
+{"kind": "F", "ts": 9700612546185, "pid": 12463, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9700614110702, "pid": 12464, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9700615208453, "pid": 12464, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccpKNimU.s", "flags": 194}
+{"kind": "C", "ts": 9700615295498, "pid": 12464, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccpKNimU.s", "nbytes": 0}
+{"kind": "F", "ts": 9700615590128, "pid": 12465, "ppid": 12464, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9700622815565, "pid": 12465, "ppid": 12464, "comm": "cc1", "path": "/tmp/ccpKNimU.s", "flags": 577}
+{"kind": "C", "ts": 9700699416116, "pid": 12465, "ppid": 12464, "comm": "cc1", "path": "/tmp/ccpKNimU.s", "nbytes": 10848, "size": 10848, "ent_head": 5.072, "ent_mid": 5.119, "sampled": 4096}
+{"kind": "F", "ts": 9700702325199, "pid": 12466, "ppid": 12464, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9700704011814, "pid": 12466, "ppid": 12464, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/schedule_0112.o", "flags": 578}
+{"kind": "C", "ts": 9700706002526, "pid": 12466, "ppid": 12464, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/schedule_0112.o", "nbytes": 6390, "size": 6392, "ent_head": 3.459, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9700706497183, "pid": 12464, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccpKNimU.s"}
+{"kind": "F", "ts": 9700707657975, "pid": 12467, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9700709297464, "pid": 12468, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9700710357185, "pid": 12468, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccjnEqdq.s", "flags": 194}
+{"kind": "C", "ts": 9700710447811, "pid": 12468, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccjnEqdq.s", "nbytes": 0}
+{"kind": "F", "ts": 9700710798754, "pid": 12469, "ppid": 12468, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9700717860610, "pid": 12469, "ppid": 12468, "comm": "cc1", "path": "/tmp/ccjnEqdq.s", "flags": 577}
+{"kind": "C", "ts": 9700754085963, "pid": 12469, "ppid": 12468, "comm": "cc1", "path": "/tmp/ccjnEqdq.s", "nbytes": 3891, "size": 3891, "ent_head": 5.175, "sampled": 3891}
+{"kind": "F", "ts": 9700755777045, "pid": 12470, "ppid": 12468, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9700757419524, "pid": 12470, "ppid": 12468, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/statement_0328.o", "flags": 578}
+{"kind": "C", "ts": 9700758759027, "pid": 12470, "ppid": 12468, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/statement_0328.o", "nbytes": 2908, "size": 2912, "ent_head": 2.782, "magic": "elf", "sampled": 2912}
+{"kind": "U", "ts": 9700759296095, "pid": 12468, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccjnEqdq.s"}
+{"kind": "F", "ts": 9700760650848, "pid": 12471, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9700762477645, "pid": 12472, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9700763713552, "pid": 12472, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccDWHZG1.s", "flags": 194}
+{"kind": "C", "ts": 9700763818685, "pid": 12472, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccDWHZG1.s", "nbytes": 0}
+{"kind": "F", "ts": 9700764357850, "pid": 12473, "ppid": 12472, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9700771993074, "pid": 12473, "ppid": 12472, "comm": "cc1", "path": "/tmp/ccDWHZG1.s", "flags": 577}
+{"kind": "C", "ts": 9700809394480, "pid": 12473, "ppid": 12472, "comm": "cc1", "path": "/tmp/ccDWHZG1.s", "nbytes": 4785, "size": 4785, "ent_head": 5.101, "sampled": 4096}
+{"kind": "F", "ts": 9700811491418, "pid": 12474, "ppid": 12472, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9700812949065, "pid": 12474, "ppid": 12472, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/supplier_0013.o", "flags": 578}
+{"kind": "C", "ts": 9700814396466, "pid": 12474, "ppid": 12472, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/supplier_0013.o", "nbytes": 3406, "size": 3416, "ent_head": 2.812, "magic": "elf", "sampled": 3416}
+{"kind": "U", "ts": 9700814849456, "pid": 12472, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccDWHZG1.s"}
+{"kind": "F", "ts": 9700815999133, "pid": 12475, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9700817761726, "pid": 12476, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9700818840436, "pid": 12476, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccjBEBpg.s", "flags": 194}
+{"kind": "C", "ts": 9700819001084, "pid": 12476, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccjBEBpg.s", "nbytes": 0}
+{"kind": "F", "ts": 9700819325424, "pid": 12477, "ppid": 12476, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9700826446049, "pid": 12477, "ppid": 12476, "comm": "cc1", "path": "/tmp/ccjBEBpg.s", "flags": 577}
+{"kind": "C", "ts": 9700859980173, "pid": 12477, "ppid": 12476, "comm": "cc1", "path": "/tmp/ccjBEBpg.s", "nbytes": 3702, "size": 3702, "ent_head": 5.152, "sampled": 3702}
+{"kind": "F", "ts": 9700861995033, "pid": 12478, "ppid": 12476, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9700863371045, "pid": 12478, "ppid": 12476, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/tax_0051.o", "flags": 578}
+{"kind": "C", "ts": 9700864763573, "pid": 12478, "ppid": 12476, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/tax_0051.o", "nbytes": 2877, "size": 2880, "ent_head": 2.71, "magic": "elf", "sampled": 2880}
+{"kind": "U", "ts": 9700865221610, "pid": 12476, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccjBEBpg.s"}
+{"kind": "F", "ts": 9700866358745, "pid": 12479, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9700867871290, "pid": 12480, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9700869150053, "pid": 12480, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccwpHt15.s", "flags": 194}
+{"kind": "C", "ts": 9700869230921, "pid": 12480, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccwpHt15.s", "nbytes": 0}
+{"kind": "F", "ts": 9700869590697, "pid": 12481, "ppid": 12480, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9700876702551, "pid": 12481, "ppid": 12480, "comm": "cc1", "path": "/tmp/ccwpHt15.s", "flags": 577}
+{"kind": "C", "ts": 9700955563900, "pid": 12481, "ppid": 12480, "comm": "cc1", "path": "/tmp/ccwpHt15.s", "nbytes": 11117, "size": 11117, "ent_head": 5.147, "ent_mid": 5.142, "sampled": 4096}
+{"kind": "F", "ts": 9700958471338, "pid": 12482, "ppid": 12480, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9700960206925, "pid": 12482, "ppid": 12480, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/tax_0380.o", "flags": 578}
+{"kind": "C", "ts": 9700962092353, "pid": 12482, "ppid": 12480, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/tax_0380.o", "nbytes": 6480, "size": 6488, "ent_head": 3.488, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9700962570293, "pid": 12480, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccwpHt15.s"}
+{"kind": "F", "ts": 9700963680593, "pid": 12483, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9700965325937, "pid": 12484, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9700966376320, "pid": 12484, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc18rMCm.s", "flags": 194}
+{"kind": "C", "ts": 9700966461695, "pid": 12484, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc18rMCm.s", "nbytes": 0}
+{"kind": "F", "ts": 9700966817047, "pid": 12485, "ppid": 12484, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9700973851058, "pid": 12485, "ppid": 12484, "comm": "cc1", "path": "/tmp/cc18rMCm.s", "flags": 577}
+{"kind": "C", "ts": 9701009474276, "pid": 12485, "ppid": 12484, "comm": "cc1", "path": "/tmp/cc18rMCm.s", "nbytes": 4175, "size": 4175, "ent_head": 5.12, "sampled": 4096}
+{"kind": "F", "ts": 9701011160993, "pid": 12486, "ppid": 12484, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9701012722312, "pid": 12486, "ppid": 12484, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/total_0191.o", "flags": 578}
+{"kind": "C", "ts": 9701014050271, "pid": 12486, "ppid": 12484, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/total_0191.o", "nbytes": 3074, "size": 3080, "ent_head": 2.787, "magic": "elf", "sampled": 3080}
+{"kind": "U", "ts": 9701014512363, "pid": 12484, "ppid": 12321, "comm": "gcc", "path": "/tmp/cc18rMCm.s"}
+{"kind": "F", "ts": 9701015592923, "pid": 12487, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9701017155321, "pid": 12488, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9701018174411, "pid": 12488, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccftDzQS.s", "flags": 194}
+{"kind": "C", "ts": 9701018262575, "pid": 12488, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccftDzQS.s", "nbytes": 0}
+{"kind": "F", "ts": 9701018672479, "pid": 12489, "ppid": 12488, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9701027072622, "pid": 12489, "ppid": 12488, "comm": "cc1", "path": "/tmp/ccftDzQS.s", "flags": 577}
+{"kind": "C", "ts": 9701082212429, "pid": 12489, "ppid": 12488, "comm": "cc1", "path": "/tmp/ccftDzQS.s", "nbytes": 6561, "size": 6561, "ent_head": 5.137, "sampled": 4096}
+{"kind": "F", "ts": 9701085058326, "pid": 12490, "ppid": 12488, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9701086882070, "pid": 12490, "ppid": 12488, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/total_0198.o", "flags": 578}
+{"kind": "C", "ts": 9701088854535, "pid": 12490, "ppid": 12488, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/total_0198.o", "nbytes": 4252, "size": 4264, "ent_head": 2.965, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9701089559562, "pid": 12488, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccftDzQS.s"}
+{"kind": "F", "ts": 9701091053943, "pid": 12491, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9701092918334, "pid": 12492, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9701094161842, "pid": 12492, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccN7APxs.s", "flags": 194}
+{"kind": "C", "ts": 9701094266082, "pid": 12492, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccN7APxs.s", "nbytes": 0}
+{"kind": "F", "ts": 9701094672691, "pid": 12493, "ppid": 12492, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9701102385994, "pid": 12493, "ppid": 12492, "comm": "cc1", "path": "/tmp/ccN7APxs.s", "flags": 577}
+{"kind": "C", "ts": 9701180615337, "pid": 12493, "ppid": 12492, "comm": "cc1", "path": "/tmp/ccN7APxs.s", "nbytes": 12930, "size": 12930, "ent_head": 5.123, "ent_mid": 5.145, "sampled": 4096}
+{"kind": "F", "ts": 9701183249049, "pid": 12494, "ppid": 12492, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9701184950119, "pid": 12494, "ppid": 12492, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/total_0296.o", "flags": 578}
+{"kind": "C", "ts": 9701187088382, "pid": 12494, "ppid": 12492, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/total_0296.o", "nbytes": 7376, "size": 7384, "ent_head": 3.138, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9701187552012, "pid": 12492, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccN7APxs.s"}
+{"kind": "F", "ts": 9701188685691, "pid": 12495, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9701190286987, "pid": 12496, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9701191363535, "pid": 12496, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccFHGmp6.s", "flags": 194}
+{"kind": "C", "ts": 9701191447812, "pid": 12496, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccFHGmp6.s", "nbytes": 0}
+{"kind": "F", "ts": 9701191830185, "pid": 12497, "ppid": 12496, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9701199068847, "pid": 12497, "ppid": 12496, "comm": "cc1", "path": "/tmp/ccFHGmp6.s", "flags": 577}
+{"kind": "C", "ts": 9701300588638, "pid": 12497, "ppid": 12496, "comm": "cc1", "path": "/tmp/ccFHGmp6.s", "nbytes": 14365, "size": 14365, "ent_head": 5.12, "ent_mid": 5.106, "sampled": 4096}
+{"kind": "F", "ts": 9701302747975, "pid": 12498, "ppid": 12496, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9701304310079, "pid": 12498, "ppid": 12496, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/treasury_0145.o", "flags": 578}
+{"kind": "C", "ts": 9701306376769, "pid": 12498, "ppid": 12496, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/treasury_0145.o", "nbytes": 8080, "size": 8088, "ent_head": 3.213, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9701306798541, "pid": 12496, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccFHGmp6.s"}
+{"kind": "F", "ts": 9701352470920, "pid": 12499, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9701355160041, "pid": 12500, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9701357095053, "pid": 12500, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccvbppDj.s", "flags": 194}
+{"kind": "C", "ts": 9701357224154, "pid": 12500, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccvbppDj.s", "nbytes": 0}
+{"kind": "F", "ts": 9701357790416, "pid": 12501, "ppid": 12500, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9701368930164, "pid": 12501, "ppid": 12500, "comm": "cc1", "path": "/tmp/ccvbppDj.s", "flags": 577}
+{"kind": "C", "ts": 9701436512540, "pid": 12501, "ppid": 12500, "comm": "cc1", "path": "/tmp/ccvbppDj.s", "nbytes": 6736, "size": 6736, "ent_head": 5.142, "sampled": 4096}
+{"kind": "F", "ts": 9701438450921, "pid": 12502, "ppid": 12500, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9701440285417, "pid": 12502, "ppid": 12500, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/treasury_0479.o", "flags": 578}
+{"kind": "C", "ts": 9701442331288, "pid": 12502, "ppid": 12500, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/treasury_0479.o", "nbytes": 4336, "size": 4344, "ent_head": 3.0, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9701442971319, "pid": 12500, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccvbppDj.s"}
+{"kind": "F", "ts": 9701444597236, "pid": 12503, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9701446788507, "pid": 12504, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9701448498904, "pid": 12504, "ppid": 12321, "comm": "gcc", "path": "/tmp/cciPDpoJ.s", "flags": 194}
+{"kind": "C", "ts": 9701448616227, "pid": 12504, "ppid": 12321, "comm": "gcc", "path": "/tmp/cciPDpoJ.s", "nbytes": 0}
+{"kind": "F", "ts": 9701449141097, "pid": 12505, "ppid": 12504, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9701458181324, "pid": 12505, "ppid": 12504, "comm": "cc1", "path": "/tmp/cciPDpoJ.s", "flags": 577}
+{"kind": "C", "ts": 9701532281703, "pid": 12505, "ppid": 12504, "comm": "cc1", "path": "/tmp/cciPDpoJ.s", "nbytes": 10747, "size": 10747, "ent_head": 5.135, "ent_mid": 5.163, "sampled": 4096}
+{"kind": "F", "ts": 9701534430028, "pid": 12506, "ppid": 12504, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9701536515973, "pid": 12506, "ppid": 12504, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/week_0109.o", "flags": 578}
+{"kind": "C", "ts": 9701539035532, "pid": 12506, "ppid": 12504, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/week_0109.o", "nbytes": 6301, "size": 6312, "ent_head": 3.481, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9701539699501, "pid": 12504, "ppid": 12321, "comm": "gcc", "path": "/tmp/cciPDpoJ.s"}
+{"kind": "F", "ts": 9701541177286, "pid": 12507, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9701543698795, "pid": 12508, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9701545433128, "pid": 12508, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccrKtS1H.s", "flags": 194}
+{"kind": "C", "ts": 9701545497664, "pid": 12508, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccrKtS1H.s", "nbytes": 0}
+{"kind": "F", "ts": 9701546252035, "pid": 12509, "ppid": 12508, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9701555514149, "pid": 12509, "ppid": 12508, "comm": "cc1", "path": "/tmp/ccrKtS1H.s", "flags": 577}
+{"kind": "C", "ts": 9701607309833, "pid": 12509, "ppid": 12508, "comm": "cc1", "path": "/tmp/ccrKtS1H.s", "nbytes": 7086, "size": 7086, "ent_head": 5.114, "sampled": 4096}
+{"kind": "F", "ts": 9701610140373, "pid": 12510, "ppid": 12508, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9701611636731, "pid": 12510, "ppid": 12508, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/week_0134.o", "flags": 578}
+{"kind": "C", "ts": 9701613273766, "pid": 12510, "ppid": 12508, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/week_0134.o", "nbytes": 4508, "size": 4520, "ent_head": 3.058, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9701613721660, "pid": 12508, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccrKtS1H.s"}
+{"kind": "F", "ts": 9701614845875, "pid": 12511, "ppid": 12321, "comm": "basename", "path": ""}
+{"kind": "F", "ts": 9701616431235, "pid": 12512, "ppid": 12321, "comm": "gcc", "path": ""}
+{"kind": "O", "ts": 9701617505720, "pid": 12512, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccWWYWfL.s", "flags": 194}
+{"kind": "C", "ts": 9701617599476, "pid": 12512, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccWWYWfL.s", "nbytes": 0}
+{"kind": "F", "ts": 9701617901023, "pid": 12513, "ppid": 12512, "comm": "cc1", "path": ""}
+{"kind": "O", "ts": 9701625076241, "pid": 12513, "ppid": 12512, "comm": "cc1", "path": "/tmp/ccWWYWfL.s", "flags": 577}
+{"kind": "C", "ts": 9701694533173, "pid": 12513, "ppid": 12512, "comm": "cc1", "path": "/tmp/ccWWYWfL.s", "nbytes": 10760, "size": 10760, "ent_head": 5.115, "ent_mid": 5.104, "sampled": 4096}
+{"kind": "F", "ts": 9701698139235, "pid": 12514, "ppid": 12512, "comm": "as", "path": ""}
+{"kind": "O", "ts": 9701700215309, "pid": 12514, "ppid": 12512, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/week_0413.o", "flags": 578}
+{"kind": "C", "ts": 9701702671335, "pid": 12514, "ppid": 12512, "comm": "as", "path": "/home/jodya/rguard-lab/runs/compile-2/build/week_0413.o", "nbytes": 6306, "size": 6312, "ent_head": 3.492, "magic": "elf", "sampled": 4096}
+{"kind": "U", "ts": 9701703355521, "pid": 12512, "ppid": 12321, "comm": "gcc", "path": "/tmp/ccWWYWfL.s"}

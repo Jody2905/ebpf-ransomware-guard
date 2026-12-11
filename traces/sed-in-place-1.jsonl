@@ -1,0 +1,337 @@
+{"meta": {"scenario": "sed-in-place", "label": "benign", "rep": 1, "root_pid": 11865, "start": 9663529323302, "end": 9663659850414, "returncode": 0, "lost_events_total": 0, "data_dir": "/home/jodya/rguard-lab/runs/sed-in-place-1/data", "files": null}}
+{"kind": "F", "ts": 9663536924845, "pid": 11865, "ppid": 10204, "comm": "bash", "path": ""}
+{"kind": "O", "ts": 9663538393132, "pid": 11865, "ppid": 10204, "comm": "bash", "path": "", "flags": 2050}
+{"kind": "F", "ts": 9663540622223, "pid": 11865, "ppid": 10204, "comm": "find", "path": ""}
+{"kind": "F", "ts": 9663545754364, "pid": 11866, "ppid": 11865, "comm": "sed", "path": ""}
+{"kind": "O", "ts": 9663548796860, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedP8Zk8x", "flags": 194}
+{"kind": "C", "ts": 9663549425239, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedP8Zk8x", "nbytes": 11584, "size": 11584, "ent_head": 4.356, "ent_mid": 4.362, "sampled": 4096}
+{"kind": "R", "ts": 9663549503052, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedP8Zk8x", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/minutes_0486.txt"}
+{"kind": "O", "ts": 9663549718037, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedb6hndN", "flags": 194}
+{"kind": "C", "ts": 9663550035278, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedb6hndN", "nbytes": 13607, "size": 13607, "ent_head": 4.381, "ent_mid": 4.382, "sampled": 4096}
+{"kind": "R", "ts": 9663550115130, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedb6hndN", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/contract_0143.txt"}
+{"kind": "O", "ts": 9663550270703, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedQtuyjK", "flags": 194}
+{"kind": "C", "ts": 9663550743055, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedQtuyjK", "nbytes": 27144, "size": 27144, "ent_head": 4.373, "ent_mid": 4.377, "sampled": 4096}
+{"kind": "R", "ts": 9663550748885, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedQtuyjK", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/statement_0055.txt"}
+{"kind": "O", "ts": 9663550880264, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sednIGIUn", "flags": 194}
+{"kind": "C", "ts": 9663551244959, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sednIGIUn", "nbytes": 7176, "size": 7176, "ent_head": 4.355, "sampled": 4096}
+{"kind": "R", "ts": 9663551253916, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sednIGIUn", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/update_0096.txt"}
+{"kind": "O", "ts": 9663551383469, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedzaO93P", "flags": 194}
+{"kind": "C", "ts": 9663551526421, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedzaO93P", "nbytes": 3863, "size": 3863, "ent_head": 4.393, "sampled": 3863}
+{"kind": "R", "ts": 9663551532301, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedzaO93P", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/delivery_0077.txt"}
+{"kind": "O", "ts": 9663551613684, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed9jNzaT", "flags": 194}
+{"kind": "C", "ts": 9663551778556, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed9jNzaT", "nbytes": 5521, "size": 5521, "ent_head": 4.374, "sampled": 4096}
+{"kind": "R", "ts": 9663551784051, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed9jNzaT", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/schedule_0059.txt"}
+{"kind": "O", "ts": 9663551865806, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed4vhegm", "flags": 194}
+{"kind": "C", "ts": 9663552044162, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed4vhegm", "nbytes": 6580, "size": 6580, "ent_head": 4.386, "sampled": 4096}
+{"kind": "R", "ts": 9663552049453, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed4vhegm", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/client_0089.txt"}
+{"kind": "O", "ts": 9663552242745, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedso08ws", "flags": 194}
+{"kind": "C", "ts": 9663552621728, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedso08ws", "nbytes": 16661, "size": 16661, "ent_head": 4.383, "ent_mid": 4.357, "sampled": 4096}
+{"kind": "R", "ts": 9663552628274, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedso08ws", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/schedule_0403.txt"}
+{"kind": "O", "ts": 9663552767957, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed5xNvG8", "flags": 194}
+{"kind": "C", "ts": 9663553200242, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed5xNvG8", "nbytes": 17199, "size": 17199, "ent_head": 4.341, "ent_mid": 4.346, "sampled": 4096}
+{"kind": "R", "ts": 9663553207362, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed5xNvG8", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/invoice_0193.txt"}
+{"kind": "O", "ts": 9663554904423, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedhVK3Zv", "flags": 194}
+{"kind": "C", "ts": 9663558077339, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedhVK3Zv", "nbytes": 19588, "size": 19588, "ent_head": 4.356, "ent_mid": 4.386, "sampled": 4096}
+{"kind": "R", "ts": 9663558086033, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedhVK3Zv", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/estimate_0484.txt"}
+{"kind": "O", "ts": 9663558713969, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed4RtVTg", "flags": 194}
+{"kind": "C", "ts": 9663559646315, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed4RtVTg", "nbytes": 28462, "size": 28462, "ent_head": 4.415, "ent_mid": 4.353, "sampled": 4096}
+{"kind": "R", "ts": 9663559654528, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed4RtVTg", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/supplier_0240.txt"}
+{"kind": "O", "ts": 9663560339185, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed6kWvE4", "flags": 194}
+{"kind": "C", "ts": 9663560953944, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed6kWvE4", "nbytes": 29371, "size": 29371, "ent_head": 4.344, "ent_mid": 4.345, "sampled": 4096}
+{"kind": "R", "ts": 9663560960908, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed6kWvE4", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/plan_0416.txt"}
+{"kind": "O", "ts": 9663561833686, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedTbDnCs", "flags": 194}
+{"kind": "C", "ts": 9663562359039, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedTbDnCs", "nbytes": 2983, "size": 2983, "ent_head": 4.366, "sampled": 2983}
+{"kind": "R", "ts": 9663562366937, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedTbDnCs", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/data_0108.txt"}
+{"kind": "O", "ts": 9663562948430, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed9eeIXe", "flags": 194}
+{"kind": "C", "ts": 9663563265209, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed9eeIXe", "nbytes": 7832, "size": 7832, "ent_head": 4.34, "sampled": 4096}
+{"kind": "R", "ts": 9663563271753, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed9eeIXe", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/balance_0138.txt"}
+{"kind": "O", "ts": 9663565495108, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedkYsxEK", "flags": 194}
+{"kind": "C", "ts": 9663565771779, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedkYsxEK", "nbytes": 4033, "size": 4033, "ent_head": 4.397, "sampled": 4033}
+{"kind": "R", "ts": 9663565779155, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedkYsxEK", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/week_0129.txt"}
+{"kind": "O", "ts": 9663566085054, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedYAt3R1", "flags": 194}
+{"kind": "C", "ts": 9663566473092, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedYAt3R1", "nbytes": 5173, "size": 5173, "ent_head": 4.351, "sampled": 4096}
+{"kind": "R", "ts": 9663566554777, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedYAt3R1", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/invoice_0381.txt"}
+{"kind": "O", "ts": 9663566873652, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedUxeDuH", "flags": 194}
+{"kind": "C", "ts": 9663567515087, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedUxeDuH", "nbytes": 19103, "size": 19103, "ent_head": 4.351, "ent_mid": 4.358, "sampled": 4096}
+{"kind": "R", "ts": 9663567596324, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedUxeDuH", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/record_0183.txt"}
+{"kind": "O", "ts": 9663567993666, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedzy2GmC", "flags": 194}
+{"kind": "C", "ts": 9663570880603, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedzy2GmC", "nbytes": 11284, "size": 11284, "ent_head": 4.371, "ent_mid": 4.379, "sampled": 4096}
+{"kind": "R", "ts": 9663570888784, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedzy2GmC", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/supplier_0289.txt"}
+{"kind": "O", "ts": 9663574550126, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedlg63dK", "flags": 194}
+{"kind": "C", "ts": 9663574965679, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedlg63dK", "nbytes": 12037, "size": 12037, "ent_head": 4.379, "ent_mid": 4.362, "sampled": 4096}
+{"kind": "R", "ts": 9663574973199, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedlg63dK", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/minutes_0029.txt"}
+{"kind": "O", "ts": 9663575907606, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed5ANYn6", "flags": 194}
+{"kind": "C", "ts": 9663576577189, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed5ANYn6", "nbytes": 5252, "size": 5252, "ent_head": 4.376, "sampled": 4096}
+{"kind": "R", "ts": 9663576589484, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed5ANYn6", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/policy_0394.txt"}
+{"kind": "O", "ts": 9663577388951, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed2cemSs", "flags": 194}
+{"kind": "C", "ts": 9663578063331, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed2cemSs", "nbytes": 7571, "size": 7571, "ent_head": 4.337, "sampled": 4096}
+{"kind": "R", "ts": 9663578137096, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed2cemSs", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/balance_0424.txt"}
+{"kind": "O", "ts": 9663578489570, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedYrJOAt", "flags": 194}
+{"kind": "C", "ts": 9663579198926, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedYrJOAt", "nbytes": 29563, "size": 29563, "ent_head": 4.355, "ent_mid": 4.397, "sampled": 4096}
+{"kind": "R", "ts": 9663579270511, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedYrJOAt", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/salary_0234.txt"}
+{"kind": "O", "ts": 9663579735653, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed5NihoL", "flags": 194}
+{"kind": "C", "ts": 9663580266908, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed5NihoL", "nbytes": 10341, "size": 10341, "ent_head": 4.388, "ent_mid": 4.396, "sampled": 4096}
+{"kind": "R", "ts": 9663580331360, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed5NihoL", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/statement_0151.txt"}
+{"kind": "O", "ts": 9663580878356, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedDZR6PC", "flags": 194}
+{"kind": "C", "ts": 9663581117319, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedDZR6PC", "nbytes": 2801, "size": 2801, "ent_head": 4.395, "sampled": 2801}
+{"kind": "R", "ts": 9663581185433, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedDZR6PC", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/balance_0192.txt"}
+{"kind": "O", "ts": 9663581555884, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedR2HT2d", "flags": 194}
+{"kind": "C", "ts": 9663581956014, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedR2HT2d", "nbytes": 19362, "size": 19362, "ent_head": 4.412, "ent_mid": 4.424, "sampled": 4096}
+{"kind": "R", "ts": 9663582027404, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedR2HT2d", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/update_0458.txt"}
+{"kind": "O", "ts": 9663582162655, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedSFcozS", "flags": 194}
+{"kind": "C", "ts": 9663582713428, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedSFcozS", "nbytes": 35673, "size": 35673, "ent_head": 4.403, "ent_mid": 4.384, "sampled": 4096}
+{"kind": "R", "ts": 9663582783483, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedSFcozS", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/ledger_0480.txt"}
+{"kind": "O", "ts": 9663582912232, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedMhSQwf", "flags": 194}
+{"kind": "C", "ts": 9663583026229, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedMhSQwf", "nbytes": 1723, "size": 1723, "ent_head": 4.364, "sampled": 1723}
+{"kind": "R", "ts": 9663583081690, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedMhSQwf", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/delivery_0045.txt"}
+{"kind": "O", "ts": 9663583178180, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedG6VBot", "flags": 194}
+{"kind": "C", "ts": 9663583420491, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedG6VBot", "nbytes": 13575, "size": 13575, "ent_head": 4.36, "ent_mid": 4.376, "sampled": 4096}
+{"kind": "R", "ts": 9663583516392, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedG6VBot", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/shipment_0251.txt"}
+{"kind": "O", "ts": 9663583637988, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedaVwaEP", "flags": 194}
+{"kind": "C", "ts": 9663583967938, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedaVwaEP", "nbytes": 16139, "size": 16139, "ent_head": 4.39, "ent_mid": 4.372, "sampled": 4096}
+{"kind": "R", "ts": 9663584029698, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedaVwaEP", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/treasury_0308.txt"}
+{"kind": "O", "ts": 9663584539556, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sediuiX6S", "flags": 194}
+{"kind": "C", "ts": 9663585122405, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sediuiX6S", "nbytes": 31233, "size": 31233, "ent_head": 4.352, "ent_mid": 4.373, "sampled": 4096}
+{"kind": "R", "ts": 9663585179737, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sediuiX6S", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/quarter_0469.txt"}
+{"kind": "O", "ts": 9663585294864, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed9gNlqW", "flags": 194}
+{"kind": "C", "ts": 9663585613107, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed9gNlqW", "nbytes": 17387, "size": 17387, "ent_head": 4.371, "ent_mid": 4.364, "sampled": 4096}
+{"kind": "R", "ts": 9663585668408, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed9gNlqW", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/vendor_0259.txt"}
+{"kind": "O", "ts": 9663585841391, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed9PMIwe", "flags": 194}
+{"kind": "C", "ts": 9663586078126, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed9PMIwe", "nbytes": 6727, "size": 6727, "ent_head": 4.384, "sampled": 4096}
+{"kind": "R", "ts": 9663586143491, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed9PMIwe", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/note_0067.txt"}
+{"kind": "O", "ts": 9663586258628, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedAG1F7s", "flags": 194}
+{"kind": "C", "ts": 9663587200033, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedAG1F7s", "nbytes": 52053, "size": 52053, "ent_head": 4.38, "ent_mid": 4.396, "sampled": 4096}
+{"kind": "R", "ts": 9663587261960, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedAG1F7s", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/data_0018.txt"}
+{"kind": "O", "ts": 9663587514267, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedPIWkKW", "flags": 194}
+{"kind": "C", "ts": 9663588038790, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedPIWkKW", "nbytes": 6076, "size": 6076, "ent_head": 4.35, "sampled": 4096}
+{"kind": "R", "ts": 9663588090393, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedPIWkKW", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/note_0167.txt"}
+{"kind": "O", "ts": 9663588336448, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/seds12KKO", "flags": 194}
+{"kind": "C", "ts": 9663588974634, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/seds12KKO", "nbytes": 32927, "size": 32927, "ent_head": 4.382, "ent_mid": 4.404, "sampled": 4096}
+{"kind": "R", "ts": 9663589026049, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/seds12KKO", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/quarter_0257.txt"}
+{"kind": "O", "ts": 9663589133785, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedGNHKCO", "flags": 194}
+{"kind": "C", "ts": 9663589368254, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedGNHKCO", "nbytes": 11279, "size": 11279, "ent_head": 4.339, "ent_mid": 4.417, "sampled": 4096}
+{"kind": "R", "ts": 9663589421586, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedGNHKCO", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/total_0229.txt"}
+{"kind": "O", "ts": 9663589512703, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/seduUMvQ2", "flags": 194}
+{"kind": "C", "ts": 9663589738971, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/seduUMvQ2", "nbytes": 8005, "size": 8005, "ent_head": 4.332, "sampled": 4096}
+{"kind": "R", "ts": 9663589797301, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/seduUMvQ2", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/update_0217.txt"}
+{"kind": "O", "ts": 9663589895181, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed7eC0Cw", "flags": 194}
+{"kind": "C", "ts": 9663590456990, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed7eC0Cw", "nbytes": 32412, "size": 32412, "ent_head": 4.342, "ent_mid": 4.389, "sampled": 4096}
+{"kind": "R", "ts": 9663590508529, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed7eC0Cw", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/budget_0320.txt"}
+{"kind": "O", "ts": 9663590606280, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedyVJlif", "flags": 194}
+{"kind": "C", "ts": 9663590922019, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedyVJlif", "nbytes": 25316, "size": 25316, "ent_head": 4.38, "ent_mid": 4.365, "sampled": 4096}
+{"kind": "R", "ts": 9663590973279, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedyVJlif", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/vendor_0279.txt"}
+{"kind": "O", "ts": 9663591096282, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedWj9GaF", "flags": 194}
+{"kind": "C", "ts": 9663591657364, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedWj9GaF", "nbytes": 13406, "size": 13406, "ent_head": 4.367, "ent_mid": 4.345, "sampled": 4096}
+{"kind": "R", "ts": 9663591702051, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedWj9GaF", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/delivery_0405.txt"}
+{"kind": "O", "ts": 9663591793282, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedXybPXM", "flags": 194}
+{"kind": "C", "ts": 9663592017045, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedXybPXM", "nbytes": 6714, "size": 6714, "ent_head": 4.398, "sampled": 4096}
+{"kind": "R", "ts": 9663592066773, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedXybPXM", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/record_0133.txt"}
+{"kind": "O", "ts": 9663592380086, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedA4S427", "flags": 194}
+{"kind": "C", "ts": 9663592580386, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedA4S427", "nbytes": 11771, "size": 11771, "ent_head": 4.341, "ent_mid": 4.382, "sampled": 4096}
+{"kind": "R", "ts": 9663592621380, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedA4S427", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/review_0277.txt"}
+{"kind": "O", "ts": 9663593074228, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedA27CVt", "flags": 194}
+{"kind": "C", "ts": 9663593792514, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedA27CVt", "nbytes": 46511, "size": 46511, "ent_head": 4.364, "ent_mid": 4.379, "sampled": 4096}
+{"kind": "R", "ts": 9663593850466, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedA27CVt", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/review_0396.txt"}
+{"kind": "O", "ts": 9663593945952, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedXB9bAh", "flags": 194}
+{"kind": "C", "ts": 9663594071067, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedXB9bAh", "nbytes": 2588, "size": 2588, "ent_head": 4.389, "sampled": 2588}
+{"kind": "R", "ts": 9663594074283, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedXB9bAh", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/figure_0307.txt"}
+{"kind": "O", "ts": 9663594138817, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedjONCqj", "flags": 194}
+{"kind": "C", "ts": 9663594483840, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedjONCqj", "nbytes": 17048, "size": 17048, "ent_head": 4.365, "ent_mid": 4.374, "sampled": 4096}
+{"kind": "R", "ts": 9663594521788, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedjONCqj", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/contract_0438.txt"}
+{"kind": "O", "ts": 9663594601761, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sediYpUgu", "flags": 194}
+{"kind": "C", "ts": 9663594740594, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sediYpUgu", "nbytes": 4485, "size": 4485, "ent_head": 4.375, "sampled": 4096}
+{"kind": "R", "ts": 9663594743878, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sediYpUgu", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/budget_0219.txt"}
+{"kind": "O", "ts": 9663594808804, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedKGwczF", "flags": 194}
+{"kind": "C", "ts": 9663595047105, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedKGwczF", "nbytes": 9769, "size": 9769, "ent_head": 4.395, "ent_mid": 4.377, "sampled": 4096}
+{"kind": "R", "ts": 9663595098134, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedKGwczF", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/invoice_0162.txt"}
+{"kind": "O", "ts": 9663595172881, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed7LTRzL", "flags": 194}
+{"kind": "C", "ts": 9663595561246, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed7LTRzL", "nbytes": 29303, "size": 29303, "ent_head": 4.354, "ent_mid": 4.393, "sampled": 4096}
+{"kind": "R", "ts": 9663595597950, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed7LTRzL", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/order_0188.txt"}
+{"kind": "O", "ts": 9663595675628, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedCkGz2v", "flags": 194}
+{"kind": "C", "ts": 9663596262843, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedCkGz2v", "nbytes": 45408, "size": 45408, "ent_head": 4.382, "ent_mid": 4.345, "sampled": 4096}
+{"kind": "R", "ts": 9663596301115, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedCkGz2v", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/update_0341.txt"}
+{"kind": "O", "ts": 9663596533558, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedw6Avuh", "flags": 194}
+{"kind": "C", "ts": 9663596866723, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedw6Avuh", "nbytes": 24050, "size": 24050, "ent_head": 4.363, "ent_mid": 4.353, "sampled": 4096}
+{"kind": "R", "ts": 9663596908703, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedw6Avuh", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/tax_0179.txt"}
+{"kind": "O", "ts": 9663596987079, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed65HtF8", "flags": 194}
+{"kind": "C", "ts": 9663597289248, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed65HtF8", "nbytes": 26884, "size": 26884, "ent_head": 4.386, "ent_mid": 4.366, "sampled": 4096}
+{"kind": "R", "ts": 9663597336245, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed65HtF8", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/receipt_0224.txt"}
+{"kind": "O", "ts": 9663597462466, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedo6WZMB", "flags": 194}
+{"kind": "C", "ts": 9663597702901, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedo6WZMB", "nbytes": 24423, "size": 24423, "ent_head": 4.392, "ent_mid": 4.378, "sampled": 4096}
+{"kind": "R", "ts": 9663597748273, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedo6WZMB", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/review_0400.txt"}
+{"kind": "O", "ts": 9663597874652, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedDfTL33", "flags": 194}
+{"kind": "C", "ts": 9663598123845, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedDfTL33", "nbytes": 17175, "size": 17175, "ent_head": 4.362, "ent_mid": 4.359, "sampled": 4096}
+{"kind": "R", "ts": 9663598163433, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedDfTL33", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/quarter_0165.txt"}
+{"kind": "O", "ts": 9663598317666, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedp6nEhH", "flags": 194}
+{"kind": "C", "ts": 9663598556880, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedp6nEhH", "nbytes": 9202, "size": 9202, "ent_head": 4.405, "ent_mid": 4.373, "sampled": 4096}
+{"kind": "R", "ts": 9663598594554, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedp6nEhH", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/statement_0063.txt"}
+{"kind": "O", "ts": 9663598664347, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed1r6oyf", "flags": 194}
+{"kind": "C", "ts": 9663598898224, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed1r6oyf", "nbytes": 10478, "size": 10478, "ent_head": 4.393, "ent_mid": 4.401, "sampled": 4096}
+{"kind": "R", "ts": 9663598936776, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed1r6oyf", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/minutes_0318.txt"}
+{"kind": "O", "ts": 9663599004738, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedHUfc0V", "flags": 194}
+{"kind": "C", "ts": 9663599154460, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedHUfc0V", "nbytes": 13231, "size": 13231, "ent_head": 4.401, "ent_mid": 4.375, "sampled": 4096}
+{"kind": "R", "ts": 9663599242309, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sedHUfc0V", "path2": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/shipment_0072.txt"}
+{"kind": "O", "ts": 9663599313593, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed3bd4gS", "flags": 194}
+{"kind": "C", "ts": 9663599395302, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed3bd4gS", "nbytes": 3758}
+{"kind": "R", "ts": 9663599434474, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "/home/jodya/rguard-lab/runs/sed-in-place-1/data/notes/sed3bd4gS", "path2": "./notes/salary_0310.txt"}
+{"kind": "O", "ts": 9663599495094, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedeh7Jo3", "flags": 194}
+{"kind": "C", "ts": 9663599557582, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedeh7Jo3", "nbytes": 1500}
+{"kind": "R", "ts": 9663599560317, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedeh7Jo3", "path2": "./notes/statement_0470.txt"}
+{"kind": "O", "ts": 9663599610318, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedT0KY6x", "flags": 194}
+{"kind": "C", "ts": 9663599763587, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedT0KY6x", "nbytes": 7846}
+{"kind": "R", "ts": 9663599802398, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedT0KY6x", "path2": "./notes/tax_0090.txt"}
+{"kind": "O", "ts": 9663599952801, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedVwh9jg", "flags": 194}
+{"kind": "C", "ts": 9663600232887, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedVwh9jg", "nbytes": 11275}
+{"kind": "R", "ts": 9663600267734, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedVwh9jg", "path2": "./notes/figure_0152.txt"}
+{"kind": "O", "ts": 9663600336770, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedtwjJmL", "flags": 194}
+{"kind": "C", "ts": 9663600657083, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedtwjJmL", "nbytes": 21199}
+{"kind": "R", "ts": 9663600695394, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedtwjJmL", "path2": "./notes/total_0001.txt"}
+{"kind": "O", "ts": 9663600768873, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sed0MKUdE", "flags": 194}
+{"kind": "C", "ts": 9663600968630, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sed0MKUdE", "nbytes": 12623}
+{"kind": "R", "ts": 9663601008362, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sed0MKUdE", "path2": "./notes/meeting_0003.txt"}
+{"kind": "O", "ts": 9663601076981, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedcfcIQD", "flags": 194}
+{"kind": "C", "ts": 9663601397038, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedcfcIQD", "nbytes": 23488}
+{"kind": "R", "ts": 9663601434512, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedcfcIQD", "path2": "./notes/supplier_0383.txt"}
+{"kind": "O", "ts": 9663601592673, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sed94SGnT", "flags": 194}
+{"kind": "C", "ts": 9663601943324, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sed94SGnT", "nbytes": 4428}
+{"kind": "R", "ts": 9663601985117, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sed94SGnT", "path2": "./notes/salary_0314.txt"}
+{"kind": "O", "ts": 9663602066994, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/seddeMF2P", "flags": 194}
+{"kind": "C", "ts": 9663602295343, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/seddeMF2P", "nbytes": 17043}
+{"kind": "R", "ts": 9663602340611, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/seddeMF2P", "path2": "./notes/balance_0291.txt"}
+{"kind": "O", "ts": 9663602417370, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedzsz1lR", "flags": 194}
+{"kind": "C", "ts": 9663602492549, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedzsz1lR", "nbytes": 2406}
+{"kind": "R", "ts": 9663602495920, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedzsz1lR", "path2": "./notes/supplier_0014.txt"}
+{"kind": "O", "ts": 9663602544003, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedIjCJ8B", "flags": 194}
+{"kind": "C", "ts": 9663602670964, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedIjCJ8B", "nbytes": 3641}
+{"kind": "R", "ts": 9663602674381, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedIjCJ8B", "path2": "./notes/summary_0124.txt"}
+{"kind": "O", "ts": 9663602736276, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedpG7nSb", "flags": 194}
+{"kind": "C", "ts": 9663603046437, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedpG7nSb", "nbytes": 36279}
+{"kind": "R", "ts": 9663603090310, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedpG7nSb", "path2": "./notes/plan_0305.txt"}
+{"kind": "O", "ts": 9663603321752, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sed7rXWMl", "flags": 194}
+{"kind": "C", "ts": 9663603470615, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sed7rXWMl", "nbytes": 5167}
+{"kind": "R", "ts": 9663603474436, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sed7rXWMl", "path2": "./notes/total_0185.txt"}
+{"kind": "O", "ts": 9663603595041, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sed6lMeob", "flags": 194}
+{"kind": "C", "ts": 9663603934178, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sed6lMeob", "nbytes": 33950}
+{"kind": "R", "ts": 9663604018286, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sed6lMeob", "path2": "./notes/meeting_0095.txt"}
+{"kind": "O", "ts": 9663604295049, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedsiwC25", "flags": 194}
+{"kind": "C", "ts": 9663604564531, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedsiwC25", "nbytes": 11380}
+{"kind": "R", "ts": 9663604609410, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedsiwC25", "path2": "./notes/account_0317.txt"}
+{"kind": "O", "ts": 9663604695078, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedUwp5Lu", "flags": 194}
+{"kind": "C", "ts": 9663605334495, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedUwp5Lu", "nbytes": 34766}
+{"kind": "R", "ts": 9663605379944, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedUwp5Lu", "path2": "./notes/balance_0071.txt"}
+{"kind": "O", "ts": 9663605485936, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedDWMrnE", "flags": 194}
+{"kind": "C", "ts": 9663605620184, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedDWMrnE", "nbytes": 4757}
+{"kind": "R", "ts": 9663605660477, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedDWMrnE", "path2": "./notes/client_0269.txt"}
+{"kind": "O", "ts": 9663605733086, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedf0kqxU", "flags": 194}
+{"kind": "C", "ts": 9663606010291, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedf0kqxU", "nbytes": 6465}
+{"kind": "R", "ts": 9663606053146, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedf0kqxU", "path2": "./notes/project_0176.txt"}
+{"kind": "O", "ts": 9663606262962, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedazWG9w", "flags": 194}
+{"kind": "C", "ts": 9663606447270, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedazWG9w", "nbytes": 11513}
+{"kind": "R", "ts": 9663606487538, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedazWG9w", "path2": "./notes/year_0066.txt"}
+{"kind": "O", "ts": 9663606562234, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sed4WhtvT", "flags": 194}
+{"kind": "C", "ts": 9663607001470, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sed4WhtvT", "nbytes": 28078}
+{"kind": "R", "ts": 9663607046476, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sed4WhtvT", "path2": "./notes/payment_0340.txt"}
+{"kind": "O", "ts": 9663607131677, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sed7ehpCq", "flags": 194}
+{"kind": "C", "ts": 9663607243509, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sed7ehpCq", "nbytes": 1800}
+{"kind": "R", "ts": 9663607259871, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sed7ehpCq", "path2": "./notes/order_0436.txt"}
+{"kind": "O", "ts": 9663607322210, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedHqhquG", "flags": 194}
+{"kind": "C", "ts": 9663607462888, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedHqhquG", "nbytes": 2477}
+{"kind": "R", "ts": 9663607468106, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedHqhquG", "path2": "./notes/balance_0417.txt"}
+{"kind": "O", "ts": 9663607642397, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedYPlV3n", "flags": 194}
+{"kind": "C", "ts": 9663608086605, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedYPlV3n", "nbytes": 13369}
+{"kind": "R", "ts": 9663608290080, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedYPlV3n", "path2": "./notes/order_0069.txt"}
+{"kind": "O", "ts": 9663608377619, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedhrDZdH", "flags": 194}
+{"kind": "C", "ts": 9663608836191, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedhrDZdH", "nbytes": 22102}
+{"kind": "R", "ts": 9663608880969, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedhrDZdH", "path2": "./notes/review_0379.txt"}
+{"kind": "O", "ts": 9663608967401, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedtyZ06M", "flags": 194}
+{"kind": "C", "ts": 9663609409850, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedtyZ06M", "nbytes": 17642}
+{"kind": "R", "ts": 9663609452882, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedtyZ06M", "path2": "./notes/estimate_0145.txt"}
+{"kind": "O", "ts": 9663609540383, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedTOZ0de", "flags": 194}
+{"kind": "C", "ts": 9663609905194, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedTOZ0de", "nbytes": 13889}
+{"kind": "R", "ts": 9663610013601, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedTOZ0de", "path2": "./notes/data_0354.txt"}
+{"kind": "O", "ts": 9663610098657, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sednCje0x", "flags": 194}
+{"kind": "C", "ts": 9663610233710, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sednCje0x", "nbytes": 4019}
+{"kind": "R", "ts": 9663610278291, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sednCje0x", "path2": "./notes/treasury_0494.txt"}
+{"kind": "O", "ts": 9663610351193, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedb5jykE", "flags": 194}
+{"kind": "C", "ts": 9663610642104, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedb5jykE", "nbytes": 14878}
+{"kind": "R", "ts": 9663610684184, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedb5jykE", "path2": "./notes/total_0476.txt"}
+{"kind": "O", "ts": 9663610763490, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedbkPwVJ", "flags": 194}
+{"kind": "C", "ts": 9663611032184, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedbkPwVJ", "nbytes": 11619}
+{"kind": "R", "ts": 9663611072201, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedbkPwVJ", "path2": "./notes/estimate_0373.txt"}
+{"kind": "O", "ts": 9663611194875, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedKs1PiL", "flags": 194}
+{"kind": "C", "ts": 9663611325176, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedKs1PiL", "nbytes": 2595}
+{"kind": "R", "ts": 9663611367563, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedKs1PiL", "path2": "./notes/tax_0105.txt"}
+{"kind": "O", "ts": 9663611437577, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedu6WN87", "flags": 194}
+{"kind": "C", "ts": 9663611722025, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedu6WN87", "nbytes": 11144}
+{"kind": "R", "ts": 9663611772818, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedu6WN87", "path2": "./notes/review_0290.txt"}
+{"kind": "O", "ts": 9663611904469, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedjrRyTx", "flags": 194}
+{"kind": "C", "ts": 9663612652352, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedjrRyTx", "nbytes": 17909}
+{"kind": "R", "ts": 9663612707528, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedjrRyTx", "path2": "./notes/report_0423.txt"}
+{"kind": "O", "ts": 9663612842376, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedJQ5p0P", "flags": 194}
+{"kind": "C", "ts": 9663613172537, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedJQ5p0P", "nbytes": 12222}
+{"kind": "R", "ts": 9663613216658, "pid": 11866, "ppid": 11865, "comm": "sed", "path": "./notes/sedJQ5p0P", "path2": "./notes/team_0078.txt"}
+{"kind": "U", "ts": 9663795922588, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9663796985957, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9663797315053, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}
+{"kind": "U", "ts": 9663797525189, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/ptp_hyperv/.lock"}
+{"kind": "U", "ts": 9663797533826, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/ptp_hyperv"}
+{"kind": "U", "ts": 9663797541677, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/rtc/.lock"}
+{"kind": "U", "ts": 9663797545642, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/rtc"}
+{"kind": "U", "ts": 9663797548873, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc2/.lock"}
+{"kind": "U", "ts": 9663797552727, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc2"}
+{"kind": "U", "ts": 9663797555894, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc1/.lock"}
+{"kind": "U", "ts": 9663797559411, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc1"}
+{"kind": "U", "ts": 9663797562458, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc0/.lock"}
+{"kind": "U", "ts": 9663797565999, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/virtio-ports\\x2fhvc0"}
+{"kind": "U", "ts": 9663797569596, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248087f47301923f0b78583e7709/.lock"}
+{"kind": "U", "ts": 9663797573425, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248087f47301923f0b78583e7709"}
+{"kind": "U", "ts": 9663797576623, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f27/.lock"}
+{"kind": "U", "ts": 9663797580089, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f27"}
+{"kind": "U", "ts": 9663797583131, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248087f47301923f0b78583e7709/.lock"}
+{"kind": "U", "ts": 9663797586383, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248087f47301923f0b78583e7709"}
+{"kind": "U", "ts": 9663797589456, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f95bf1fda-0718-412d-8e02-62d72323878e/.lock"}
+{"kind": "U", "ts": 9663797593670, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f95bf1fda-0718-412d-8e02-62d72323878e"}
+{"kind": "U", "ts": 9663797596703, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:2/.lock"}
+{"kind": "U", "ts": 9663797600231, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:2"}
+{"kind": "U", "ts": 9663797603130, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480868249a0407bd58c47bd59e3/.lock"}
+{"kind": "U", "ts": 9663797607178, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480868249a0407bd58c47bd59e3"}
+{"kind": "U", "ts": 9663797610156, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:0/.lock"}
+{"kind": "U", "ts": 9663797613576, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:0"}
+{"kind": "U", "ts": 9663797616546, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480868249a0407bd58c47bd59e3/.lock"}
+{"kind": "U", "ts": 9663797620035, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480868249a0407bd58c47bd59e3"}
+{"kind": "U", "ts": 9663797623030, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f25/.lock"}
+{"kind": "U", "ts": 9663797626369, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f25"}
+{"kind": "U", "ts": 9663797629409, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248079c3267ebefc2a591f5510fa/.lock"}
+{"kind": "U", "ts": 9663797632923, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-36002248079c3267ebefc2a591f5510fa"}
+{"kind": "U", "ts": 9663797635885, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248079c3267ebefc2a591f5510fa/.lock"}
+{"kind": "U", "ts": 9663797639133, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x6002248079c3267ebefc2a591f5510fa"}
+{"kind": "U", "ts": 9663797641990, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:1/.lock"}
+{"kind": "U", "ts": 9663797645306, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:1"}
+{"kind": "U", "ts": 9663797648118, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f26/.lock"}
+{"kind": "U", "ts": 9663797652545, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f26"}
+{"kind": "U", "ts": 9663797655547, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f28/.lock"}
+{"kind": "U", "ts": 9663797658684, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f28"}
+{"kind": "U", "ts": 9663797661616, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f615e5e78-0257-499b-9fa0-1515acbbedce/.lock"}
+{"kind": "U", "ts": 9663797665118, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-uuid\\x2f615e5e78-0257-499b-9fa0-1515acbbedce"}
+{"kind": "U", "ts": 9663797668135, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480a245da0986ea36c81feb87fc/.lock"}
+{"kind": "U", "ts": 9663797671238, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fscsi-360022480a245da0986ea36c81feb87fc"}
+{"kind": "U", "ts": 9663797674117, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480a245da0986ea36c81feb87fc/.lock"}
+{"kind": "U", "ts": 9663797677316, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-id\\x2fwwn-0x60022480a245da0986ea36c81feb87fc"}
+{"kind": "U", "ts": 9663797680251, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:3/.lock"}
+{"kind": "U", "ts": 9663797683447, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-path\\x2facpi-MSFT1000:00-scsi-0:0:0:3"}
+{"kind": "U", "ts": 9663797686387, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f24/.lock"}
+{"kind": "U", "ts": 9663797689767, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f24"}
+{"kind": "U", "ts": 9663797692744, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f23/.lock"}
+{"kind": "U", "ts": 9663797696073, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f23"}
+{"kind": "U", "ts": 9663797698942, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f19/.lock"}
+{"kind": "U", "ts": 9663797702208, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f19"}
+{"kind": "U", "ts": 9663797705110, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f21/.lock"}
+{"kind": "U", "ts": 9663797708427, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f21"}
+{"kind": "U", "ts": 9663797711390, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f22/.lock"}
+{"kind": "U", "ts": 9663797714673, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f22"}
+{"kind": "U", "ts": 9663797717532, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f17/.lock"}
+{"kind": "U", "ts": 9663797720719, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f17"}
+{"kind": "U", "ts": 9663797723515, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f20/.lock"}
+{"kind": "U", "ts": 9663797726843, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f20"}
+{"kind": "U", "ts": 9663797729662, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f18/.lock"}
+{"kind": "U", "ts": 9663797734964, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/disk\\x2fby-diskseq\\x2f18"}

@@ -1,0 +1,609 @@
+{"meta": {"scenario": "sqlite-inserts", "label": "benign", "rep": 2, "root_pid": 12522, "start": 9723796399154, "end": 9725233599465, "returncode": 0, "lost_events_total": 0, "data_dir": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/data", "files": null}}
+{"kind": "F", "ts": 9723803269774, "pid": 12522, "ppid": 10204, "comm": "bash", "path": ""}
+{"kind": "O", "ts": 9723804918493, "pid": 12522, "ppid": 10204, "comm": "bash", "path": "", "flags": 2050}
+{"kind": "F", "ts": 9723807004347, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": ""}
+{"kind": "O", "ts": 9723843865097, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db", "flags": 655426}
+{"kind": "O", "ts": 9723844819326, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9723875938224, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 524}
+{"kind": "U", "ts": 9723876023369, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9723876675446, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9723890218196, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 8732}
+{"kind": "U", "ts": 9723890302928, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9723890785753, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9723904656941, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9723904740245, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9723905180762, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9723917973796, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 8732}
+{"kind": "U", "ts": 9723918054257, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9723918453489, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9723931160063, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9723931230058, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9723931561371, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9723942493794, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9723942553874, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9723942859195, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9723951829605, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836, "size": 12824, "ent_head": 0.303, "ent_mid": 0.205, "sampled": 4096}
+{"kind": "U", "ts": 9723951881117, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9723952140511, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9723961090217, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9723961136724, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9723961374140, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9723969764460, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9723969808092, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9723970062866, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9723978014389, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9723978059913, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9723978268722, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9723985224187, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9723985267235, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9723985485707, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9723992011012, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836, "size": 12824, "ent_head": 3.22, "ent_mid": 0.27, "sampled": 4096}
+{"kind": "U", "ts": 9723992115919, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9723992332195, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9723998533725, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9723998575055, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9723998787164, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724004725187, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724004766045, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724004965052, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724010841211, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724010883960, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724011086118, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724017321388, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724017362282, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724017580757, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724023545803, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 8732}
+{"kind": "U", "ts": 9724023586870, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724023960984, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724029861477, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724029903052, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724030104829, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724035857738, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724035899425, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724036160430, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724042564610, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724042609496, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724042869771, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724049078090, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724049118866, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724049335229, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724056544222, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724056591513, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724056846350, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724062525666, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724062566718, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724062765699, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724068774377, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724068815650, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724069017979, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724076247890, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836, "size": 12824, "ent_head": 3.219, "ent_mid": 0.453, "sampled": 4096}
+{"kind": "U", "ts": 9724076291861, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724076560068, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724084769629, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724084813131, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724085110313, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724091523507, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724091566538, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724091801914, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724097800294, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724097840771, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724098057946, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724104348032, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724104389548, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724104616728, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724110371183, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 8732}
+{"kind": "U", "ts": 9724110413348, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724110609429, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724116340038, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724116380455, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724116580097, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724122636954, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724122679467, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724122889000, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724128957523, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724128998641, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724129197600, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724135028574, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724135073478, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724135300938, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724141211452, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724141253652, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724141451301, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724147159319, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724147199532, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724147392928, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724153535975, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724153577302, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724153780244, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724159790363, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836, "size": 4616, "ent_head": 3.235, "sampled": 4096}
+{"kind": "U", "ts": 9724159832032, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724160039751, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724166362578, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724166403855, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724166615420, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724172619181, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724172660457, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724172858824, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724178795068, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724178836078, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724179029242, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724185193773, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724185235242, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724185440223, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724191619955, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 8732}
+{"kind": "U", "ts": 9724191660761, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724191860028, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724197886987, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724197929107, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724198133116, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724204152640, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724204190973, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724204402048, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724210333377, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724210374708, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724210570741, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724216608533, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724216650917, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724216855682, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724222929434, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724222970334, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724223166744, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724229144277, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724229187659, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724229415919, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724235407331, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724235448936, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724235650617, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724241502041, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724241543569, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724241740503, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724247887958, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724247928840, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724248208606, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724254215360, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724254256817, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724254456510, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724260605924, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724260647210, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724260940841, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724266905117, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724266946417, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724267153471, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724273122096, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 8732}
+{"kind": "U", "ts": 9724273163197, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724273360348, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724279216022, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724279257769, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724279466950, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724285468772, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724285509675, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724285701308, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724291581260, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724291623308, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724291818880, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724299276807, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724299319395, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724299539710, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724305647998, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724305689288, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724305894363, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724311692057, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724311733963, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724311937477, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724317910779, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724317951864, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724318145569, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724323924979, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724323966380, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724324223790, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724330099366, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724330140289, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724330338612, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724336146626, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724336182688, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724336391429, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724342158891, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724342200125, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724342410116, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724348153943, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724348192325, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724348389457, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724354131614, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 8732}
+{"kind": "U", "ts": 9724354172686, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724354367831, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724364745799, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724364787153, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724365022789, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724370975442, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724371016307, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724371215133, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724377207366, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724377248575, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724377449561, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724383302440, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724383343567, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724383536013, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724389473987, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724389515734, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724389724276, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724395548097, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724395590547, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724395789914, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724401706953, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724401747235, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724401939360, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724407797517, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836, "size": 4616, "ent_head": 3.214, "sampled": 4096}
+{"kind": "U", "ts": 9724407839017, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724408040793, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724414181772, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724414223923, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724414443499, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724420018715, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724420060572, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724420424172, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724428195061, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724428241746, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724428510446, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724434655688, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724434697397, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724434901219, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724440903609, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 8732}
+{"kind": "U", "ts": 9724440946148, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724441173344, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724448875384, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724448924912, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724449177181, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724455147539, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724455188626, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724455394984, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724461471329, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724461513822, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724461745886, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724469234728, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724469276849, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724469491182, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724475779870, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724475821877, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724476113038, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724482048804, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724482090174, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724482292120, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724488782586, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724488832330, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724489075846, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724495787647, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724495830082, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724496142703, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724502080485, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724502122337, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724502327414, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724508374642, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724508415140, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724508614750, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724514666941, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724514707262, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724514916773, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724520972058, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836, "size": 8720, "ent_head": 1.256, "ent_mid": 0.513, "sampled": 4096}
+{"kind": "U", "ts": 9724521014904, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724521226327, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724527290243, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 8732}
+{"kind": "U", "ts": 9724527329849, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724527534073, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724533597143, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724533641297, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724533847109, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724540399111, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724540440902, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724540665819, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724546438943, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724546479692, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724546673284, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724552610846, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724552652689, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724552862480, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724558568287, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724558608964, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724558802958, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724564748706, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724564789411, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724564985641, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724571705436, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724571751327, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724572004765, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724579045903, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724579096283, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724579367414, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724585701577, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724585743380, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724585951114, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724591763446, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724591804705, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724592004802, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724598803580, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724598848074, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724599105856, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724605047005, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724605088949, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724605295378, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724611168345, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 8732}
+{"kind": "U", "ts": 9724611209782, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724611411284, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724617308364, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724617353633, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724617570340, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724623525451, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724623566483, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724623767705, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724629834035, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724629876715, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724630089774, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724635853181, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724635894378, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724636145619, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724642859993, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724642901290, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724643102811, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724649142674, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724649186399, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724649415016, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724654653985, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724654696151, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724654895928, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724659988076, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836, "size": 8720, "ent_head": 3.24, "ent_mid": 2.444, "sampled": 4096}
+{"kind": "U", "ts": 9724660029114, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724660282343, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724665738270, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724665779038, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724665990011, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724672777873, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724672818947, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724673032010, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724678464591, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724678504917, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724678710125, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724684334652, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724684375955, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724684570871, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724690395781, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 8732}
+{"kind": "U", "ts": 9724690436410, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724690628908, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724696575270, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724696616269, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724696836242, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724702558935, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724702598857, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724702790751, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724708728198, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724708768325, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724708961708, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724714817211, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724714858238, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724715055955, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724720851679, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724720892928, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724721087186, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724727175932, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724727219301, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724727432453, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724733473419, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724733513894, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724733710941, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724739400965, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724739441498, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724739634642, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724745268500, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724745312855, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724745543407, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724751269617, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724751309351, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724751507309, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724757204328, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724757243854, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724757452140, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724763269897, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724763310295, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724763503450, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724769496149, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 8732}
+{"kind": "U", "ts": 9724769535997, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724769728750, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724775564225, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724775623623, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724775837245, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724781783994, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724781824596, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724782021715, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724787863691, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724787903778, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724788187325, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724794207065, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724794248261, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724794452809, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724800365706, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724800406278, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724800601668, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724806434462, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724806475442, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724806674172, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724812380986, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724812420840, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724812613205, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724818425876, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724818466261, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724818662086, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724824599649, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724824640844, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724824843990, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724830643741, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724830684718, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724830880962, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724836566037, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724836606350, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724836800660, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724842581733, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724842624965, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724842841044, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724848596582, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724848636592, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724848832379, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724854931358, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724855001987, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724855258976, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724861608246, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724861649968, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724861881388, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724867811913, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724867852552, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724868052069, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724874025156, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724874065636, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724874265522, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724879994755, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836, "size": 4616, "ent_head": 0.744, "sampled": 4096}
+{"kind": "U", "ts": 9724880102604, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724880293795, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724886209859, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724886251948, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724886461730, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724892397135, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724892438408, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724892636642, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724898410664, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724898451192, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724898646513, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724905295681, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724905345207, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724905618069, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724911369429, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724911410243, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724911612399, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724917207707, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724917248865, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724917523731, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724923147475, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724923187723, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724923376594, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724929163262, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724929204763, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724929515280, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724935559403, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724935607309, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724935877905, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724941641494, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724941681922, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724941880923, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724947554363, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724947594241, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724947786434, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724954037110, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724954077834, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724954283747, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724959910239, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724959950162, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724960224008, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724966241240, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724966284258, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724966507941, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724972357359, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724972397364, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724972594483, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724978214013, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724978254231, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724978443632, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724984408997, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724984449736, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724984654688, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724990380224, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724990421606, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724990613248, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9724996373201, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9724996412863, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9724996603036, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725002492909, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725002532784, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725002731980, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725008376070, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725008416683, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725008606786, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725014380471, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725014421125, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725014616693, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725020371336, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725020411884, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725020603938, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725026377125, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725026417578, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725026628729, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725033651771, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725033694062, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725033925395, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725039572355, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725039612603, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725039806566, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725045498449, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725045539875, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725045734478, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725051359343, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725051399421, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725051605882, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725057239108, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725057279192, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725057473206, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725065214443, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725065256774, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725065485901, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725071194198, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725071234487, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725071427092, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725077205777, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725077245990, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725077458700, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725083215387, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725083255202, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725083450208, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725089259049, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725089300210, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725089494415, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725095834390, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836, "size": 12824, "ent_head": 2.563, "ent_mid": 2.598, "sampled": 4096}
+{"kind": "U", "ts": 9725095880185, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725096250914, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725104439980, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725104484351, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725104753778, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725112565451, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836, "size": 12824, "ent_head": 2.945, "ent_mid": 2.628, "sampled": 4096}
+{"kind": "U", "ts": 9725112611811, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725112894126, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725119587887, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725119637544, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725119910020, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725126781708, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725126823988, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725127047155, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725133088047, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725133129816, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725133334785, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725139206075, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725139247501, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725139461232, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725145730388, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725145770896, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725145993332, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725152132972, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725152176693, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725152374996, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725158419930, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725158462846, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725158678060, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725164596372, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725164637153, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725164839290, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725170719029, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725170760267, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725170965011, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725177470700, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725177511166, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725177717832, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725183533451, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725183574146, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "O", "ts": 9725183783931, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "flags": 655426}
+{"kind": "C", "ts": 9725189842793, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal", "nbytes": 12836}
+{"kind": "U", "ts": 9725189885696, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db-journal"}
+{"kind": "C", "ts": 9725190077395, "pid": 12522, "ppid": 10204, "comm": "python3.12", "path": "/home/jodya/rguard-lab/runs/sqlite-inserts-2/ledger.db", "nbytes": 3682304, "size": 1273856, "ent_head": 0.25, "ent_mid": 3.367, "magic": "sqlite", "sampled": 4096}

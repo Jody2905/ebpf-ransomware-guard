@@ -1,0 +1,1010 @@
+{"meta": {"scenario": "gzip-in-place", "label": "benign", "rep": 0, "root_pid": 11838, "start": 9617983410056, "end": 9618517379621, "returncode": 0, "lost_events_total": 0, "data_dir": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data", "files": null}}
+{"kind": "F", "ts": 9617991564973, "pid": 11838, "ppid": 10204, "comm": "bash", "path": ""}
+{"kind": "O", "ts": 9617993174797, "pid": 11838, "ppid": 10204, "comm": "bash", "path": "", "flags": 2050}
+{"kind": "F", "ts": 9617995213300, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": ""}
+{"kind": "O", "ts": 9617996534967, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0315.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9617997898290, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0315.txt"}
+{"kind": "O", "ts": 9617998004125, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/schedule_0053.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618001689622, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/schedule_0053.txt"}
+{"kind": "O", "ts": 9618001791247, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0128.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618003084362, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0128.txt"}
+{"kind": "O", "ts": 9618003169496, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0391.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618005727335, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0391.txt"}
+{"kind": "O", "ts": 9618005815657, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0014.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618006551008, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0014.txt"}
+{"kind": "O", "ts": 9618006628312, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0330.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618007269689, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0330.txt"}
+{"kind": "O", "ts": 9618007343873, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0463.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618007929622, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0463.txt"}
+{"kind": "O", "ts": 9618008005011, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0114.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618008910033, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0114.txt"}
+{"kind": "O", "ts": 9618008978838, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0367.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618010400170, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0367.md"}
+{"kind": "O", "ts": 9618010477177, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0102.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618012101270, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0102.txt"}
+{"kind": "O", "ts": 9618012172502, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0196.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618014701192, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0196.log"}
+{"kind": "O", "ts": 9618014773249, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0221.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618015140046, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0221.md"}
+{"kind": "O", "ts": 9618015203275, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0051.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618016805571, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0051.log"}
+{"kind": "O", "ts": 9618016871989, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0076.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618018127611, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0076.txt"}
+{"kind": "O", "ts": 9618018198160, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0157.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618019061720, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0157.md"}
+{"kind": "O", "ts": 9618019128827, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0189.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618019570018, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0189.txt"}
+{"kind": "O", "ts": 9618019678880, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0487.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618020313234, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0487.log"}
+{"kind": "O", "ts": 9618020387115, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0323.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618025596156, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0323.md"}
+{"kind": "O", "ts": 9618025674745, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0070.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618030768447, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0070.log"}
+{"kind": "O", "ts": 9618030839505, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0054.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618031188102, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0054.md"}
+{"kind": "O", "ts": 9618031244367, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/schedule_0021.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618031452003, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/schedule_0021.log"}
+{"kind": "O", "ts": 9618031491795, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/supplier_0163.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618032130553, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/supplier_0163.log"}
+{"kind": "O", "ts": 9618032186963, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0047.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618037258070, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0047.log"}
+{"kind": "O", "ts": 9618037414547, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0351.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618039817956, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0351.txt"}
+{"kind": "O", "ts": 9618039885788, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0071.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618040737824, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0071.txt"}
+{"kind": "O", "ts": 9618040801168, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0191.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618044672296, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0191.txt"}
+{"kind": "O", "ts": 9618044736824, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0259.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618045244085, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0259.txt"}
+{"kind": "O", "ts": 9618045305364, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0173.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618055204037, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0173.log"}
+{"kind": "O", "ts": 9618055283098, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/schedule_0494.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618055752273, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/schedule_0494.txt"}
+{"kind": "O", "ts": 9618055808351, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/vendor_0109.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618056932947, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/vendor_0109.txt"}
+{"kind": "O", "ts": 9618056994669, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0472.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618057768402, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0472.log"}
+{"kind": "O", "ts": 9618057828709, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0232.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618059458389, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0232.txt"}
+{"kind": "O", "ts": 9618059523905, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0162.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618060778598, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0162.txt"}
+{"kind": "O", "ts": 9618060841939, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0033.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618061545167, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0033.txt"}
+{"kind": "O", "ts": 9618061603326, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0132.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618061993625, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0132.txt"}
+{"kind": "O", "ts": 9618062047620, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0095.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618062471962, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0095.txt"}
+{"kind": "O", "ts": 9618062529035, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0049.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618063242974, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0049.txt"}
+{"kind": "O", "ts": 9618063303867, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0302.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618063806178, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0302.txt"}
+{"kind": "O", "ts": 9618063868866, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0027.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618064871712, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0027.md"}
+{"kind": "O", "ts": 9618064934718, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/client_0185.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618065959622, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/client_0185.md"}
+{"kind": "O", "ts": 9618066028983, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0150.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618066958127, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0150.txt"}
+{"kind": "O", "ts": 9618067015371, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0169.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618067258009, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0169.log"}
+{"kind": "O", "ts": 9618067306644, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0184.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618070603421, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0184.md"}
+{"kind": "O", "ts": 9618070662019, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0120.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618071527225, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0120.txt"}
+{"kind": "O", "ts": 9618071582779, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0260.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618072213063, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0260.txt"}
+{"kind": "O", "ts": 9618072270004, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0358.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618072929981, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0358.log"}
+{"kind": "O", "ts": 9618072981874, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/client_0252.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618076972691, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/client_0252.txt"}
+{"kind": "O", "ts": 9618077032978, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0321.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618085935386, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0321.log"}
+{"kind": "O", "ts": 9618086008751, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0064.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618086252210, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0064.txt"}
+{"kind": "O", "ts": 9618086300217, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0108.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618088219053, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0108.txt"}
+{"kind": "O", "ts": 9618088270361, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0331.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618091661829, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0331.txt"}
+{"kind": "O", "ts": 9618091715377, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0425.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618092968957, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0425.md"}
+{"kind": "O", "ts": 9618093024572, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0042.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618096294540, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0042.md"}
+{"kind": "O", "ts": 9618096358013, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0369.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618097445777, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0369.md"}
+{"kind": "O", "ts": 9618097503623, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0319.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618099145037, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0319.md"}
+{"kind": "O", "ts": 9618099206570, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0075.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618100994610, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0075.log"}
+{"kind": "O", "ts": 9618101054409, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0224.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618101450739, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0224.log"}
+{"kind": "O", "ts": 9618101500947, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0030.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618101935913, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0030.txt"}
+{"kind": "O", "ts": 9618101983061, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0257.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618102827521, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0257.md"}
+{"kind": "O", "ts": 9618102877311, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0429.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618103098367, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0429.txt"}
+{"kind": "O", "ts": 9618103142845, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0250.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618105948104, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0250.md"}
+{"kind": "O", "ts": 9618106000829, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0449.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618111957851, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0449.md"}
+{"kind": "O", "ts": 9618112305795, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0338.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618112879035, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0338.md"}
+{"kind": "O", "ts": 9618112929769, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0304.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618113461340, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0304.md"}
+{"kind": "O", "ts": 9618113509710, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0155.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618113726796, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0155.txt"}
+{"kind": "O", "ts": 9618114187940, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0262.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618114493122, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0262.txt"}
+{"kind": "O", "ts": 9618114544629, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0353.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618114953269, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0353.txt"}
+{"kind": "O", "ts": 9618115001009, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0335.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618115208637, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0335.txt"}
+{"kind": "O", "ts": 9618115252213, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0111.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618116400981, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0111.txt"}
+{"kind": "O", "ts": 9618116458489, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/report_0213.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618118981501, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/report_0213.txt"}
+{"kind": "O", "ts": 9618119035896, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0183.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618119368206, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0183.log"}
+{"kind": "O", "ts": 9618119415558, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0342.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618120446670, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0342.md"}
+{"kind": "O", "ts": 9618120494423, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0272.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618121430004, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0272.txt"}
+{"kind": "O", "ts": 9618121475492, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/supplier_0239.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618122265257, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/supplier_0239.log"}
+{"kind": "O", "ts": 9618122309377, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0401.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618122515889, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0401.txt"}
+{"kind": "O", "ts": 9618122554099, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0249.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618124056247, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0249.txt"}
+{"kind": "O", "ts": 9618124259683, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0243.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618125213520, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0243.txt"}
+{"kind": "O", "ts": 9618125251008, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0192.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618133844890, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0192.txt"}
+{"kind": "O", "ts": 9618133977708, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/schedule_0175.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618134491270, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/schedule_0175.log"}
+{"kind": "O", "ts": 9618134530493, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/supplier_0000.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618134964922, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/supplier_0000.txt"}
+{"kind": "O", "ts": 9618135003040, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0329.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618135181681, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0329.md"}
+{"kind": "O", "ts": 9618135216214, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0137.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618135646711, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0137.log"}
+{"kind": "O", "ts": 9618135683034, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0457.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618135997660, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0457.txt"}
+{"kind": "O", "ts": 9618136033769, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/figure_0096.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618136328552, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/figure_0096.md"}
+{"kind": "O", "ts": 9618136364663, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0130.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618136684895, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0130.txt"}
+{"kind": "O", "ts": 9618136719658, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0491.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618137113990, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0491.txt"}
+{"kind": "O", "ts": 9618137150291, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0311.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618138481866, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0311.log"}
+{"kind": "O", "ts": 9618138520829, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0207.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618138673005, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0207.txt"}
+{"kind": "O", "ts": 9618138704949, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/vendor_0010.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618139213802, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/vendor_0010.md"}
+{"kind": "O", "ts": 9618139248475, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/report_0177.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618140599537, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/report_0177.txt"}
+{"kind": "O", "ts": 9618140641211, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0246.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618140824873, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0246.log"}
+{"kind": "O", "ts": 9618140887338, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0214.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618141072789, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0214.txt"}
+{"kind": "O", "ts": 9618141107022, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0199.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618141311236, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0199.txt"}
+{"kind": "O", "ts": 9618141343937, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0253.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618143084466, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0253.txt"}
+{"kind": "O", "ts": 9618143127582, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0437.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618143599745, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0437.txt"}
+{"kind": "O", "ts": 9618143640920, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0194.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618143938258, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0194.txt"}
+{"kind": "O", "ts": 9618143978402, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0419.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618144156817, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0419.md"}
+{"kind": "O", "ts": 9618144190575, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0316.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618144775725, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0316.log"}
+{"kind": "O", "ts": 9618144816446, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0354.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618151091114, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0354.txt"}
+{"kind": "O", "ts": 9618151179697, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0090.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618151514949, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0090.txt"}
+{"kind": "O", "ts": 9618151560817, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0307.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618151771976, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0307.log"}
+{"kind": "O", "ts": 9618151802252, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0078.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618152745321, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0078.txt"}
+{"kind": "O", "ts": 9618152795187, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0282.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618153966799, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0282.log"}
+{"kind": "O", "ts": 9618154010816, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0034.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618154338034, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0034.txt"}
+{"kind": "O", "ts": 9618154375588, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0036.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618154655311, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0036.md"}
+{"kind": "O", "ts": 9618154689966, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0107.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618155276423, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0107.txt"}
+{"kind": "O", "ts": 9618155315630, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0176.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618155775541, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0176.log"}
+{"kind": "O", "ts": 9618155812283, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0205.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618155998066, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0205.md"}
+{"kind": "O", "ts": 9618156031140, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0453.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618156360579, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0453.md"}
+{"kind": "O", "ts": 9618156397265, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0084.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618156576716, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0084.txt"}
+{"kind": "O", "ts": 9618156608345, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0081.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618157716382, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0081.md"}
+{"kind": "O", "ts": 9618157753724, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0480.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618157899718, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0480.txt"}
+{"kind": "O", "ts": 9618157932647, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0325.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618158249125, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0325.md"}
+{"kind": "O", "ts": 9618158297578, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0293.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618158572951, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0293.txt"}
+{"kind": "O", "ts": 9618158607959, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/client_0300.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618159183818, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/client_0300.txt"}
+{"kind": "O", "ts": 9618159223824, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0406.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618159627085, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0406.txt"}
+{"kind": "O", "ts": 9618159664373, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0314.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618160061671, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0314.txt"}
+{"kind": "O", "ts": 9618160126081, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0456.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618170119707, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0456.txt"}
+{"kind": "O", "ts": 9618170172238, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0057.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618170360198, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0057.txt"}
+{"kind": "O", "ts": 9618170397112, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0410.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618170733321, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0410.txt"}
+{"kind": "O", "ts": 9618170769074, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0458.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618171173161, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0458.md"}
+{"kind": "O", "ts": 9618171208100, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0240.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618171595823, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0240.md"}
+{"kind": "O", "ts": 9618171631071, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0258.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618175729209, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0258.txt"}
+{"kind": "O", "ts": 9618175777742, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0295.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618176191563, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0295.md"}
+{"kind": "O", "ts": 9618176230038, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/schedule_0297.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618178564900, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/schedule_0297.txt"}
+{"kind": "O", "ts": 9618178626085, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0188.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618178969666, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0188.txt"}
+{"kind": "O", "ts": 9618179019964, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0153.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618179253361, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0153.txt"}
+{"kind": "O", "ts": 9618179288870, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0381.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618179577665, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0381.txt"}
+{"kind": "O", "ts": 9618179612792, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0386.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618179878574, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0386.md"}
+{"kind": "O", "ts": 9618179913744, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0371.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618180098138, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0371.txt"}
+{"kind": "O", "ts": 9618180132510, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/schedule_0376.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618180440828, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/schedule_0376.txt"}
+{"kind": "O", "ts": 9618180477803, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0462.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618180998242, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0462.txt"}
+{"kind": "O", "ts": 9618181034922, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0490.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618182602052, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0490.txt"}
+{"kind": "O", "ts": 9618182644173, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0037.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618183391388, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0037.txt"}
+{"kind": "O", "ts": 9618183431305, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0470.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618183633443, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0470.txt"}
+{"kind": "O", "ts": 9618183675377, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0387.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618185306785, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0387.txt"}
+{"kind": "O", "ts": 9618185354970, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0309.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618186259148, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0309.log"}
+{"kind": "O", "ts": 9618186297935, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0117.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618186685795, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0117.txt"}
+{"kind": "O", "ts": 9618186724124, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0016.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618187057861, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0016.txt"}
+{"kind": "O", "ts": 9618187095048, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0211.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618196118175, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0211.txt"}
+{"kind": "O", "ts": 9618196187031, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0334.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618196440613, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0334.log"}
+{"kind": "O", "ts": 9618196489894, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0219.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618196907990, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0219.md"}
+{"kind": "O", "ts": 9618196957404, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0119.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618197255741, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0119.txt"}
+{"kind": "O", "ts": 9618197306010, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0474.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618199084909, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0474.log"}
+{"kind": "O", "ts": 9618199138175, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0459.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618199419100, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0459.txt"}
+{"kind": "O", "ts": 9618199469606, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0364.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618200450767, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0364.txt"}
+{"kind": "O", "ts": 9618200505677, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0495.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618200703706, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0495.txt"}
+{"kind": "O", "ts": 9618200753220, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0083.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618200999228, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0083.txt"}
+{"kind": "O", "ts": 9618201048203, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0164.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618201362100, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0164.md"}
+{"kind": "O", "ts": 9618201415090, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0339.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618201887326, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0339.md"}
+{"kind": "O", "ts": 9618201938182, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/supplier_0152.log.gz", "flags": 193}
+{"kind": "U", "ts": 9618202402723, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/supplier_0152.log"}
+{"kind": "O", "ts": 9618202454481, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/supplier_0374.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618202946772, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/supplier_0374.txt"}
+{"kind": "O", "ts": 9618202997466, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0471.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618205080490, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0471.txt"}
+{"kind": "O", "ts": 9618205131894, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0123.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618208447292, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0123.txt"}
+{"kind": "O", "ts": 9618208494762, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0388.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618213423781, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0388.txt"}
+{"kind": "O", "ts": 9618213505341, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/report_0212.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618213884293, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/report_0212.txt"}
+{"kind": "O", "ts": 9618213942802, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0005.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618216111288, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0005.txt"}
+{"kind": "O", "ts": 9618216171136, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0026.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618216607510, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0026.md"}
+{"kind": "O", "ts": 9618216659570, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0100.md.gz", "flags": 193}
+{"kind": "U", "ts": 9618216914560, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0100.md"}
+{"kind": "O", "ts": 9618216964799, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0110.txt.gz", "flags": 193}
+{"kind": "U", "ts": 9618217344904, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0110.txt"}
+{"kind": "O", "ts": 9618217482862, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0079.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618217733597, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0079.c"}
+{"kind": "O", "ts": 9618217782328, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0489.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618217946548, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0489.c"}
+{"kind": "O", "ts": 9618217993981, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0390.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618218250836, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0390.c"}
+{"kind": "O", "ts": 9618218296287, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0322.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618218572334, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0322.c"}
+{"kind": "O", "ts": 9618218617753, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/supplier_0264.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618218755320, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/supplier_0264.c"}
+{"kind": "O", "ts": 9618218793667, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0377.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618218983139, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0377.c"}
+{"kind": "O", "ts": 9618219031939, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0432.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618219225479, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0432.c"}
+{"kind": "O", "ts": 9618219272039, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0416.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618219482803, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0416.c"}
+{"kind": "O", "ts": 9618219530827, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/vendor_0032.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618219742514, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/vendor_0032.c"}
+{"kind": "O", "ts": 9618219787131, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0438.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618220051848, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0438.c"}
+{"kind": "O", "ts": 9618220118451, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0206.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618220283991, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0206.c"}
+{"kind": "O", "ts": 9618220328629, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0080.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618220655072, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0080.c"}
+{"kind": "O", "ts": 9618220701339, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0383.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618220891157, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0383.c"}
+{"kind": "O", "ts": 9618220937179, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0106.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618221230468, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0106.c"}
+{"kind": "O", "ts": 9618221273209, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0146.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618221427387, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0146.c"}
+{"kind": "O", "ts": 9618221469972, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0313.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618221624536, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0313.c"}
+{"kind": "O", "ts": 9618221667037, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0028.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618221876327, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0028.c"}
+{"kind": "O", "ts": 9618221918704, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0469.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618222115609, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0469.c"}
+{"kind": "O", "ts": 9618222159977, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0451.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618222363113, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0451.c"}
+{"kind": "O", "ts": 9618222404232, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0398.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618222601018, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0398.c"}
+{"kind": "O", "ts": 9618222643365, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0159.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618222796981, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0159.c"}
+{"kind": "O", "ts": 9618222836725, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0256.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618223012148, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0256.c"}
+{"kind": "O", "ts": 9618223053342, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0011.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618223232101, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0011.c"}
+{"kind": "O", "ts": 9618223304171, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0097.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618223487882, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0097.c"}
+{"kind": "O", "ts": 9618223529888, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/review_0140.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618223685819, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/review_0140.c"}
+{"kind": "O", "ts": 9618223725615, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0104.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618223899874, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0104.c"}
+{"kind": "O", "ts": 9618223938591, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/vendor_0359.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618224232186, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/vendor_0359.c"}
+{"kind": "O", "ts": 9618224322100, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0063.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618224517450, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0063.c"}
+{"kind": "O", "ts": 9618224557997, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0263.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618224727318, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0263.c"}
+{"kind": "O", "ts": 9618224768230, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0226.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618224914095, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0226.c"}
+{"kind": "O", "ts": 9618224951290, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0093.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618225120000, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0093.c"}
+{"kind": "O", "ts": 9618225156696, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0303.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618225475551, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0303.c"}
+{"kind": "O", "ts": 9618225559548, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0238.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618225810237, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0238.c"}
+{"kind": "O", "ts": 9618225851185, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0195.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618226038498, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0195.c"}
+{"kind": "O", "ts": 9618226073521, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0431.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618226246855, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0431.c"}
+{"kind": "O", "ts": 9618226290110, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0223.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618226451801, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0223.c"}
+{"kind": "O", "ts": 9618226490363, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0060.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618226631171, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0060.c"}
+{"kind": "O", "ts": 9618226668349, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/figure_0122.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618226843525, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/figure_0122.c"}
+{"kind": "O", "ts": 9618226878781, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0497.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618227043801, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0497.c"}
+{"kind": "O", "ts": 9618227082155, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0008.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618227264999, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0008.c"}
+{"kind": "O", "ts": 9618227299894, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0484.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618227474790, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0484.c"}
+{"kind": "O", "ts": 9618227511567, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0422.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618227682792, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0422.c"}
+{"kind": "O", "ts": 9618227719406, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0380.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618227807799, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0380.c"}
+{"kind": "O", "ts": 9618227831865, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0208.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618228045633, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0208.c"}
+{"kind": "O", "ts": 9618228096218, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0179.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618228242319, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0179.c"}
+{"kind": "O", "ts": 9618228276806, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0306.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618228429563, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0306.c"}
+{"kind": "O", "ts": 9618228463496, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0018.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618228585322, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0018.c"}
+{"kind": "O", "ts": 9618228618714, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0158.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618228740026, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0158.c"}
+{"kind": "O", "ts": 9618228773106, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0182.c.gz", "flags": 193}
+{"kind": "U", "ts": 9618228938346, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0182.c"}
+{"kind": "O", "ts": 9618228975844, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/.rguard-sandbox.gz", "flags": 193}
+{"kind": "C", "ts": 9618229030993, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/.rguard-sandbox.gz", "nbytes": 85, "size": 85, "ent_head": 5.666, "magic": "gzip", "magic_ok": true, "sampled": 85}
+{"kind": "U", "ts": 9618229033410, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/.rguard-sandbox"}
+{"kind": "O", "ts": 9618229054708, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/.rguard-manifest.json.gz", "flags": 193}
+{"kind": "C", "ts": 9618231826462, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/.rguard-manifest.json.gz", "nbytes": 25097, "size": 25097, "ent_head": 7.912, "ent_mid": 7.938, "magic": "gzip", "magic_ok": true, "sampled": 4096}
+{"kind": "U", "ts": 9618231868991, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/.rguard-manifest.json"}
+{"kind": "O", "ts": 9618231984985, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0317.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618233509485, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0317.pdf"}
+{"kind": "O", "ts": 9618233549790, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0277.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618233756751, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0277.docx"}
+{"kind": "O", "ts": 9618233791233, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0327.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618233986868, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0327.docx"}
+{"kind": "O", "ts": 9618234019342, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/client_0048.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618234502865, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/client_0048.pdf"}
+{"kind": "O", "ts": 9618234542702, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0287.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618234774956, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0287.docx"}
+{"kind": "O", "ts": 9618234810700, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0397.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618235015822, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0397.docx"}
+{"kind": "O", "ts": 9618235050275, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0265.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618235313686, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0265.pdf"}
+{"kind": "O", "ts": 9618235347325, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0385.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618235544230, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0385.docx"}
+{"kind": "O", "ts": 9618235577859, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0346.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618235762705, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0346.docx"}
+{"kind": "O", "ts": 9618235797024, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0201.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618236448286, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0201.pdf"}
+{"kind": "O", "ts": 9618236484067, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0170.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618236661341, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0170.docx"}
+{"kind": "O", "ts": 9618236694821, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0013.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618237198436, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0013.pdf"}
+{"kind": "O", "ts": 9618237233547, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0427.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618237439286, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0427.docx"}
+{"kind": "O", "ts": 9618237473133, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0278.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618238416377, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0278.pdf"}
+{"kind": "O", "ts": 9618238453533, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/client_0324.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618240258493, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/client_0324.pdf"}
+{"kind": "O", "ts": 9618240300928, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0025.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618241087715, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0025.pdf"}
+{"kind": "O", "ts": 9618241123974, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0348.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618241565692, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0348.docx"}
+{"kind": "O", "ts": 9618241604770, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0043.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618241786942, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0043.docx"}
+{"kind": "O", "ts": 9618241821078, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0200.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618242015566, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0200.docx"}
+{"kind": "O", "ts": 9618242048001, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0142.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618242229261, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0142.pdf"}
+{"kind": "O", "ts": 9618242262264, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0267.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618242534482, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0267.docx"}
+{"kind": "O", "ts": 9618242569325, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0069.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618243242257, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0069.pdf"}
+{"kind": "O", "ts": 9618243278238, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0089.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618245301033, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0089.pdf"}
+{"kind": "O", "ts": 9618245338890, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0015.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618245563543, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0015.docx"}
+{"kind": "O", "ts": 9618245597230, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0482.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618245845350, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0482.docx"}
+{"kind": "O", "ts": 9618245883066, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0121.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618246275957, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0121.docx"}
+{"kind": "O", "ts": 9618246311974, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0023.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618246695312, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0023.docx"}
+{"kind": "O", "ts": 9618246730998, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/vendor_0045.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618246939200, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/vendor_0045.docx"}
+{"kind": "O", "ts": 9618246971953, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/figure_0493.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618247161568, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/figure_0493.docx"}
+{"kind": "O", "ts": 9618247195227, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0347.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618247423471, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0347.docx"}
+{"kind": "O", "ts": 9618247464399, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0144.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618249937619, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0144.pdf"}
+{"kind": "O", "ts": 9618249975604, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/client_0318.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618250163080, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/client_0318.docx"}
+{"kind": "O", "ts": 9618250198975, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0333.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618250366640, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0333.docx"}
+{"kind": "O", "ts": 9618250399255, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0461.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618250876584, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0461.pdf"}
+{"kind": "O", "ts": 9618250912650, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0298.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618251171327, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0298.docx"}
+{"kind": "O", "ts": 9618251207972, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0210.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618252254141, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0210.pdf"}
+{"kind": "O", "ts": 9618252291270, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0217.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618252502111, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0217.docx"}
+{"kind": "O", "ts": 9618252562448, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0082.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618252774354, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0082.docx"}
+{"kind": "O", "ts": 9618252807073, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0068.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618253008564, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0068.docx"}
+{"kind": "O", "ts": 9618253040723, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0433.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618253375191, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0433.pdf"}
+{"kind": "O", "ts": 9618253410881, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0186.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618253691994, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0186.docx"}
+{"kind": "O", "ts": 9618253726878, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0400.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618253928399, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0400.docx"}
+{"kind": "O", "ts": 9618253961627, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0138.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618254183590, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0138.pdf"}
+{"kind": "O", "ts": 9618254217486, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0392.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618254939266, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0392.docx"}
+{"kind": "O", "ts": 9618254980620, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0448.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618255134517, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0448.docx"}
+{"kind": "O", "ts": 9618255168534, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0281.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618255772287, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0281.pdf"}
+{"kind": "O", "ts": 9618255807930, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0296.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618256266241, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0296.pdf"}
+{"kind": "O", "ts": 9618256305401, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0052.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618256500772, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0052.docx"}
+{"kind": "O", "ts": 9618256535100, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0365.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618257012807, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0365.pdf"}
+{"kind": "O", "ts": 9618257048233, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0181.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618257397306, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0181.docx"}
+{"kind": "O", "ts": 9618257438193, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0478.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618257636136, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0478.docx"}
+{"kind": "O", "ts": 9618257672085, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/report_0031.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618258017842, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/report_0031.docx"}
+{"kind": "O", "ts": 9618258056845, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0473.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618258642967, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0473.pdf"}
+{"kind": "O", "ts": 9618258686820, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0136.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618258869294, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0136.docx"}
+{"kind": "O", "ts": 9618258903055, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0233.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618259092976, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0233.docx"}
+{"kind": "O", "ts": 9618259126326, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0266.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618260252460, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0266.pdf"}
+{"kind": "O", "ts": 9618260293279, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0399.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618260476956, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0399.docx"}
+{"kind": "O", "ts": 9618260512136, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0481.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618260842155, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0481.pdf"}
+{"kind": "O", "ts": 9618260878021, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0288.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618261233714, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0288.pdf"}
+{"kind": "O", "ts": 9618261269177, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0072.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618261427118, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0072.docx"}
+{"kind": "O", "ts": 9618261460263, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0499.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618261808300, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0499.docx"}
+{"kind": "O", "ts": 9618261847493, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0161.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618265359073, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0161.pdf"}
+{"kind": "O", "ts": 9618265399536, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0166.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618265602401, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0166.docx"}
+{"kind": "O", "ts": 9618265636858, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0007.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618266190426, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0007.pdf"}
+{"kind": "O", "ts": 9618266225616, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0255.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618266406774, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0255.docx"}
+{"kind": "O", "ts": 9618266440317, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0436.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618267170774, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0436.pdf"}
+{"kind": "O", "ts": 9618267206443, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0421.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618267370255, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0421.docx"}
+{"kind": "O", "ts": 9618267404003, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0244.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618267630731, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0244.docx"}
+{"kind": "O", "ts": 9618267666759, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0172.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618268029275, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0172.pdf"}
+{"kind": "O", "ts": 9618268119305, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0041.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618268342034, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0041.docx"}
+{"kind": "O", "ts": 9618268377556, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0247.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618268555472, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0247.docx"}
+{"kind": "O", "ts": 9618268588481, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0198.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618268809177, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0198.docx"}
+{"kind": "O", "ts": 9618268844405, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0483.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618273017767, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0483.pdf"}
+{"kind": "O", "ts": 9618273065460, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0424.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618273495380, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0424.pdf"}
+{"kind": "O", "ts": 9618273532241, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0393.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618273833304, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0393.docx"}
+{"kind": "O", "ts": 9618273875627, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0428.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618274104393, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0428.docx"}
+{"kind": "O", "ts": 9618274138973, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0279.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618274402422, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0279.docx"}
+{"kind": "O", "ts": 9618274437925, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0308.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618274633409, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0308.docx"}
+{"kind": "O", "ts": 9618274667364, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0229.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618274985151, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0229.pdf"}
+{"kind": "O", "ts": 9618275018723, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0305.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618275984407, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0305.pdf"}
+{"kind": "O", "ts": 9618276020994, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/review_0180.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618277527478, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/review_0180.pdf"}
+{"kind": "O", "ts": 9618277568817, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0088.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618277723948, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0088.pdf"}
+{"kind": "O", "ts": 9618277784792, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/supplier_0055.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618277940775, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/supplier_0055.pdf"}
+{"kind": "O", "ts": 9618277973338, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0384.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618278528388, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0384.pdf"}
+{"kind": "O", "ts": 9618278564621, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0310.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618278730060, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0310.docx"}
+{"kind": "O", "ts": 9618278763373, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0340.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618278981440, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0340.pdf"}
+{"kind": "O", "ts": 9618279016457, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0154.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618279849426, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0154.pdf"}
+{"kind": "O", "ts": 9618279884989, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0187.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618281414212, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0187.pdf"}
+{"kind": "O", "ts": 9618281463867, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0101.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618281680304, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0101.docx"}
+{"kind": "O", "ts": 9618281714965, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0496.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618281886991, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0496.docx"}
+{"kind": "O", "ts": 9618281920657, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/figure_0452.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618282095570, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/figure_0452.docx"}
+{"kind": "O", "ts": 9618282129779, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/supplier_0086.pdf.gz", "flags": 193}
+{"kind": "U", "ts": 9618282592812, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/supplier_0086.pdf"}
+{"kind": "O", "ts": 9618282626875, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/schedule_0441.docx.gz", "flags": 193}
+{"kind": "U", "ts": 9618283498916, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/schedule_0441.docx"}
+{"kind": "O", "ts": 9618283590617, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0077.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618283844535, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0077.png"}
+{"kind": "O", "ts": 9618283878748, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0209.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618284428530, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0209.png"}
+{"kind": "O", "ts": 9618284465485, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/figure_0204.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618284630881, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/figure_0204.png"}
+{"kind": "O", "ts": 9618284663842, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0126.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618285195450, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0126.png"}
+{"kind": "O", "ts": 9618285230751, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0135.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618285447415, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0135.png"}
+{"kind": "O", "ts": 9618285484339, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0405.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618285666662, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0405.png"}
+{"kind": "O", "ts": 9618285699204, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0129.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618285939870, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0129.png"}
+{"kind": "O", "ts": 9618285974648, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0312.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618286190315, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0312.png"}
+{"kind": "O", "ts": 9618286226494, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0435.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618286438302, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0435.png"}
+{"kind": "O", "ts": 9618286473889, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0141.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618286834343, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0141.png"}
+{"kind": "O", "ts": 9618286871517, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0225.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618287366954, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0225.png"}
+{"kind": "O", "ts": 9618287402957, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0230.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618289159659, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0230.png"}
+{"kind": "O", "ts": 9618289201914, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0466.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618289525402, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0466.png"}
+{"kind": "O", "ts": 9618289564039, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0235.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618290761178, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0235.png"}
+{"kind": "O", "ts": 9618290799000, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0105.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618291504439, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0105.png"}
+{"kind": "O", "ts": 9618291542197, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0133.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618291985254, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0133.png"}
+{"kind": "O", "ts": 9618292020776, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/review_0251.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618292480657, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/review_0251.png"}
+{"kind": "O", "ts": 9618292523509, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/review_0099.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618292767114, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/review_0099.png"}
+{"kind": "O", "ts": 9618292803536, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0332.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618293156203, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0332.png"}
+{"kind": "O", "ts": 9618293192149, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/schedule_0269.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618293412035, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/schedule_0269.png"}
+{"kind": "O", "ts": 9618293447563, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0485.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618293676707, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0485.png"}
+{"kind": "O", "ts": 9618293714832, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0280.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618294314149, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0280.png"}
+{"kind": "O", "ts": 9618294349929, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0190.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618295105767, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0190.png"}
+{"kind": "O", "ts": 9618295141906, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0143.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618295410108, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0143.png"}
+{"kind": "O", "ts": 9618295444215, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/vendor_0134.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618296749369, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/vendor_0134.png"}
+{"kind": "O", "ts": 9618296786670, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0286.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618296969634, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0286.png"}
+{"kind": "O", "ts": 9618297002986, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0418.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618297623014, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0418.png"}
+{"kind": "O", "ts": 9618297659245, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0442.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618297907712, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0442.png"}
+{"kind": "O", "ts": 9618297942680, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0019.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618298197440, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0019.png"}
+{"kind": "O", "ts": 9618298231493, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0326.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618298485488, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0326.png"}
+{"kind": "O", "ts": 9618298518895, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/supplier_0285.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618298671285, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/supplier_0285.png"}
+{"kind": "O", "ts": 9618298702989, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0445.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618299058641, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0445.png"}
+{"kind": "O", "ts": 9618299090904, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0242.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618299339133, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0242.png"}
+{"kind": "O", "ts": 9618299372810, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0290.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618299602316, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0290.png"}
+{"kind": "O", "ts": 9618299635972, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0024.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618299815418, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0024.png"}
+{"kind": "O", "ts": 9618299846268, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0103.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618300237860, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0103.png"}
+{"kind": "O", "ts": 9618300271896, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/review_0370.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618300467536, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/review_0370.png"}
+{"kind": "O", "ts": 9618300502227, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0283.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618300962656, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0283.png"}
+{"kind": "O", "ts": 9618300994556, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0074.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618301407537, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0074.png"}
+{"kind": "O", "ts": 9618301443645, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0131.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618302129884, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0131.png"}
+{"kind": "O", "ts": 9618302168768, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0450.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618302339900, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0450.png"}
+{"kind": "O", "ts": 9618302378133, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0356.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618302848561, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0356.png"}
+{"kind": "O", "ts": 9618302883957, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0020.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618303067885, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0020.png"}
+{"kind": "O", "ts": 9618303105218, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0091.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618303415743, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0091.png"}
+{"kind": "O", "ts": 9618303453140, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0345.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618303943080, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0345.png"}
+{"kind": "O", "ts": 9618303981715, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0413.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618304516392, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0413.png"}
+{"kind": "O", "ts": 9618304557008, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0360.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618304805856, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0360.png"}
+{"kind": "O", "ts": 9618304846123, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0056.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618305913792, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0056.png"}
+{"kind": "O", "ts": 9618305957242, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0440.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618306759129, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0440.png"}
+{"kind": "O", "ts": 9618306805440, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0139.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618307204262, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0139.png"}
+{"kind": "O", "ts": 9618307247153, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0061.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618308505704, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0061.png"}
+{"kind": "O", "ts": 9618308558494, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0468.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618309013306, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0468.png"}
+{"kind": "O", "ts": 9618309061526, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0361.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618309459700, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0361.png"}
+{"kind": "O", "ts": 9618309507115, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0228.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618311355277, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0228.png"}
+{"kind": "O", "ts": 9618311411612, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0498.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618311882188, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0498.png"}
+{"kind": "O", "ts": 9618311932262, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0094.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618312288615, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0094.png"}
+{"kind": "O", "ts": 9618312339337, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0003.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618313159662, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0003.png"}
+{"kind": "O", "ts": 9618313212097, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/schedule_0396.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618313504502, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/schedule_0396.png"}
+{"kind": "O", "ts": 9618313552068, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0065.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618313848154, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0065.png"}
+{"kind": "O", "ts": 9618313889580, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/client_0476.png.gz", "flags": 193}
+{"kind": "U", "ts": 9618314227610, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/client_0476.png"}
+{"kind": "O", "ts": 9618314427418, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0147.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618315072318, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0147.json"}
+{"kind": "O", "ts": 9618315117154, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0415.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618315344338, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0415.csv"}
+{"kind": "O", "ts": 9618315390110, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0124.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618316063374, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0124.json"}
+{"kind": "O", "ts": 9618316211773, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0087.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618316755431, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0087.csv"}
+{"kind": "O", "ts": 9618316798346, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0486.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618318289514, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0486.csv"}
+{"kind": "O", "ts": 9618318334858, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0167.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618318805671, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0167.csv"}
+{"kind": "O", "ts": 9618318846379, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0320.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618319030941, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0320.csv"}
+{"kind": "O", "ts": 9618319069826, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0488.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618319459335, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0488.csv"}
+{"kind": "O", "ts": 9618319499949, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0022.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618319719907, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0022.csv"}
+{"kind": "O", "ts": 9618319755607, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0408.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618320005344, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0408.csv"}
+{"kind": "O", "ts": 9618320040783, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0197.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618320710664, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0197.csv"}
+{"kind": "O", "ts": 9618320747456, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0160.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618321217222, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0160.csv"}
+{"kind": "O", "ts": 9618321255550, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/figure_0344.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618321481548, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/figure_0344.json"}
+{"kind": "O", "ts": 9618321521135, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0477.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618321675935, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0477.json"}
+{"kind": "O", "ts": 9618321711811, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0062.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618322403579, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0062.json"}
+{"kind": "O", "ts": 9618322476524, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0149.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618323042282, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0149.json"}
+{"kind": "O", "ts": 9618323080758, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0125.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618327415823, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0125.csv"}
+{"kind": "O", "ts": 9618327456231, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0368.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618328042730, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0368.csv"}
+{"kind": "O", "ts": 9618328093658, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0378.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618328884914, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0378.csv"}
+{"kind": "O", "ts": 9618328927856, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0202.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618329156147, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0202.json"}
+{"kind": "O", "ts": 9618329192656, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0426.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618330262826, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0426.csv"}
+{"kind": "O", "ts": 9618330301601, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0058.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618331750190, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0058.json"}
+{"kind": "O", "ts": 9618331788926, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0423.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618332320057, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0423.csv"}
+{"kind": "O", "ts": 9618332362684, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0284.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618332541429, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0284.csv"}
+{"kind": "O", "ts": 9618332578038, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0012.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618332958958, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/contract_0012.json"}
+{"kind": "O", "ts": 9618332993307, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0148.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618333304575, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0148.csv"}
+{"kind": "O", "ts": 9618333339293, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0116.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618333638224, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0116.csv"}
+{"kind": "O", "ts": 9618333673413, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0291.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618333813169, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0291.json"}
+{"kind": "O", "ts": 9618333846554, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0417.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618334070834, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0417.json"}
+{"kind": "O", "ts": 9618334103299, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0412.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618335390921, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0412.json"}
+{"kind": "O", "ts": 9618335432007, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0098.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618336663396, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0098.csv"}
+{"kind": "O", "ts": 9618336701456, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0350.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618337026062, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0350.csv"}
+{"kind": "O", "ts": 9618337074005, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0261.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618337254129, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0261.csv"}
+{"kind": "O", "ts": 9618337288174, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0292.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618337670536, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0292.json"}
+{"kind": "O", "ts": 9618337708695, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0227.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618338391569, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/payment_0227.csv"}
+{"kind": "O", "ts": 9618338430137, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0039.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618339217108, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0039.csv"}
+{"kind": "O", "ts": 9618339253634, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0407.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618339385006, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0407.json"}
+{"kind": "O", "ts": 9618339417370, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0029.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618339676928, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0029.csv"}
+{"kind": "O", "ts": 9618339699794, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0403.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618339890455, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0403.json"}
+{"kind": "O", "ts": 9618339912842, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0460.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618340954286, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0460.csv"}
+{"kind": "O", "ts": 9618340993397, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0044.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618341526171, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0044.csv"}
+{"kind": "O", "ts": 9618341558659, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0349.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618342505573, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0349.csv"}
+{"kind": "O", "ts": 9618342544413, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0113.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618344660359, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0113.csv"}
+{"kind": "O", "ts": 9618344702928, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0151.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618345306173, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0151.csv"}
+{"kind": "O", "ts": 9618345345780, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0237.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618345714954, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0237.csv"}
+{"kind": "O", "ts": 9618345753974, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0337.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618346278755, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0337.csv"}
+{"kind": "O", "ts": 9618346316049, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0165.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618346979532, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0165.json"}
+{"kind": "O", "ts": 9618347017266, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0218.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618347243842, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0218.csv"}
+{"kind": "O", "ts": 9618347279747, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0215.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618347545539, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0215.csv"}
+{"kind": "O", "ts": 9618347579949, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0352.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618349127241, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0352.csv"}
+{"kind": "O", "ts": 9618349170040, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0085.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618349516929, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0085.csv"}
+{"kind": "O", "ts": 9618349554885, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0127.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618349974307, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0127.csv"}
+{"kind": "O", "ts": 9618350010952, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0017.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618354044738, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0017.csv"}
+{"kind": "O", "ts": 9618354102409, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0059.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618354354391, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0059.csv"}
+{"kind": "O", "ts": 9618354399790, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0273.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618355021770, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0273.csv"}
+{"kind": "O", "ts": 9618355066939, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0443.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618357294978, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0443.csv"}
+{"kind": "O", "ts": 9618357353455, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0220.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618357638183, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0220.csv"}
+{"kind": "O", "ts": 9618357688895, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0040.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618357969034, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0040.json"}
+{"kind": "O", "ts": 9618358017424, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0409.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618359403863, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0409.csv"}
+{"kind": "O", "ts": 9618359460364, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0464.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618359867109, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0464.json"}
+{"kind": "O", "ts": 9618359921875, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0193.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618361107241, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0193.csv"}
+{"kind": "O", "ts": 9618361158944, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0112.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618361434923, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/data_0112.json"}
+{"kind": "O", "ts": 9618361484778, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0366.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618362329161, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0366.json"}
+{"kind": "O", "ts": 9618362389533, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0420.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618376468368, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0420.csv"}
+{"kind": "O", "ts": 9618376536811, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0336.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618377218987, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0336.csv"}
+{"kind": "O", "ts": 9618377268052, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0231.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618378147876, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0231.csv"}
+{"kind": "O", "ts": 9618378197305, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0046.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618378455291, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0046.csv"}
+{"kind": "O", "ts": 9618378534599, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0446.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618380716390, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0446.csv"}
+{"kind": "O", "ts": 9618380768054, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0328.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618382523656, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0328.csv"}
+{"kind": "O", "ts": 9618382613326, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0275.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618383253810, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0275.csv"}
+{"kind": "O", "ts": 9618383306033, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0001.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618383593943, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0001.json"}
+{"kind": "O", "ts": 9618383643636, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0372.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618384152531, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0372.csv"}
+{"kind": "O", "ts": 9618384201258, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0276.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618384487539, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0276.json"}
+{"kind": "O", "ts": 9618384539723, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0402.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618384894731, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0402.json"}
+{"kind": "O", "ts": 9618384943419, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0254.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618386475112, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0254.csv"}
+{"kind": "O", "ts": 9618386527653, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0363.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618386749074, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/treasury_0363.json"}
+{"kind": "O", "ts": 9618386794059, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0475.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618387858150, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/quarter_0475.csv"}
+{"kind": "O", "ts": 9618387906855, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0168.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618389089564, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0168.csv"}
+{"kind": "O", "ts": 9618389145281, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0092.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618389577680, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0092.csv"}
+{"kind": "O", "ts": 9618389626206, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0492.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618393068828, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0492.csv"}
+{"kind": "O", "ts": 9618393125910, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0294.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618393589305, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/record_0294.json"}
+{"kind": "O", "ts": 9618393642952, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0006.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618394071409, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0006.csv"}
+{"kind": "O", "ts": 9618394122559, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0341.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618394425040, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0341.csv"}
+{"kind": "O", "ts": 9618394473536, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0245.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618395306840, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/summary_0245.csv"}
+{"kind": "O", "ts": 9618395357498, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0467.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618395970259, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0467.csv"}
+{"kind": "O", "ts": 9618396024317, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0434.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618396815165, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0434.csv"}
+{"kind": "O", "ts": 9618396874395, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/figure_0115.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618397406080, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/figure_0115.json"}
+{"kind": "O", "ts": 9618397464605, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0178.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618398354052, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0178.csv"}
+{"kind": "O", "ts": 9618398410503, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/report_0234.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618405180513, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/report_0234.csv"}
+{"kind": "O", "ts": 9618405247809, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0454.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618405544709, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/meeting_0454.json"}
+{"kind": "O", "ts": 9618405598988, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0439.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618406247846, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0439.csv"}
+{"kind": "O", "ts": 9618406299979, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0379.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618409318070, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/statement_0379.json"}
+{"kind": "O", "ts": 9618409381539, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0156.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618410676379, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0156.csv"}
+{"kind": "O", "ts": 9618410731203, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/review_0271.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618411745606, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/review_0271.csv"}
+{"kind": "O", "ts": 9618411797562, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/report_0301.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618412288034, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/report_0301.csv"}
+{"kind": "O", "ts": 9618412346193, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0118.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618414389288, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/tax_0118.csv"}
+{"kind": "O", "ts": 9618414445766, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0414.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618414948015, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/account_0414.csv"}
+{"kind": "O", "ts": 9618415001344, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0373.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618415853230, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0373.csv"}
+{"kind": "O", "ts": 9618415907867, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0050.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618417315122, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0050.json"}
+{"kind": "O", "ts": 9618417370040, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0479.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618425247716, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0479.csv"}
+{"kind": "O", "ts": 9618425311987, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0066.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618427180645, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0066.csv"}
+{"kind": "O", "ts": 9618427236226, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0362.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618428197859, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0362.csv"}
+{"kind": "O", "ts": 9618428264661, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0394.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618428873496, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/plan_0394.csv"}
+{"kind": "O", "ts": 9618428923946, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/vendor_0375.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618430493070, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/vendor_0375.csv"}
+{"kind": "O", "ts": 9618430548526, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0274.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618430872245, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0274.csv"}
+{"kind": "O", "ts": 9618430922493, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/figure_0216.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618431805025, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/figure_0216.json"}
+{"kind": "O", "ts": 9618431860466, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0073.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618432635131, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0073.csv"}
+{"kind": "O", "ts": 9618432687920, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0009.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618433789540, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0009.json"}
+{"kind": "O", "ts": 9618433846522, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0444.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618434893613, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0444.csv"}
+{"kind": "O", "ts": 9618434954762, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0355.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618435220797, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/invoice_0355.json"}
+{"kind": "O", "ts": 9618435272528, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0038.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618435845171, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0038.csv"}
+{"kind": "O", "ts": 9618435900221, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0002.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618436128750, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/approve_0002.json"}
+{"kind": "O", "ts": 9618436170044, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0270.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618436873257, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/policy_0270.json"}
+{"kind": "O", "ts": 9618436925860, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0035.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618442582090, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/total_0035.csv"}
+{"kind": "O", "ts": 9618442648852, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0203.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618443040109, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0203.csv"}
+{"kind": "O", "ts": 9618443093399, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0236.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618444431699, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0236.csv"}
+{"kind": "O", "ts": 9618444486499, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0465.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618445208728, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/ledger_0465.json"}
+{"kind": "O", "ts": 9618445264789, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0145.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618445967514, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/note_0145.json"}
+{"kind": "O", "ts": 9618446022649, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0171.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618446673320, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/receipt_0171.json"}
+{"kind": "O", "ts": 9618446727276, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0067.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618447438742, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0067.csv"}
+{"kind": "O", "ts": 9618447490119, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0174.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618448062457, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0174.csv"}
+{"kind": "O", "ts": 9618448220894, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0343.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618448693718, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/shipment_0343.json"}
+{"kind": "O", "ts": 9618448752640, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0357.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618449109361, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/delivery_0357.json"}
+{"kind": "O", "ts": 9618449165144, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0004.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618451473299, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0004.csv"}
+{"kind": "O", "ts": 9618451544176, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0382.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618451854781, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/budget_0382.csv"}
+{"kind": "O", "ts": 9618451912656, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0248.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618454599132, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/update_0248.csv"}
+{"kind": "O", "ts": 9618454660186, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/client_0299.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618455274817, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/client_0299.csv"}
+{"kind": "O", "ts": 9618455342964, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0430.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618459126125, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/salary_0430.csv"}
+{"kind": "O", "ts": 9618459195089, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/figure_0241.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618459763348, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/figure_0241.csv"}
+{"kind": "O", "ts": 9618459820360, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0268.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618461313040, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/balance_0268.csv"}
+{"kind": "O", "ts": 9618461368836, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0389.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618461914631, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/order_0389.csv"}
+{"kind": "O", "ts": 9618462007365, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0222.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618462686095, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/minutes_0222.json"}
+{"kind": "O", "ts": 9618462744394, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0395.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618462999472, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0395.json"}
+{"kind": "O", "ts": 9618463051386, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0411.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618463819347, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/project_0411.json"}
+{"kind": "O", "ts": 9618463874643, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0455.json.gz", "flags": 193}
+{"kind": "U", "ts": 9618464398312, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/year_0455.json"}
+{"kind": "O", "ts": 9618464457501, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0404.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618464875993, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/week_0404.csv"}
+{"kind": "O", "ts": 9618464932363, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0289.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618466104539, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/estimate_0289.csv"}
+{"kind": "O", "ts": 9618466168037, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "/home/jodya/rguard-lab/runs/gzip-in-place-0/data/team_0447.csv.gz", "flags": 193}
+{"kind": "U", "ts": 9618466890761, "pid": 11838, "ppid": 10204, "comm": "gzip", "path": "team_0447.csv"}

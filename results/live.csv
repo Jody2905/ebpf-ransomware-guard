@@ -1,0 +1,70 @@
+scenario,label,rep,stopped,alert_too_late,reason,comm,time_to_stop_ms,files,files_lost
+ransim-inplace-rename,ransomware,0,True,False,renamed to .locked,python3.12,127.253993,500.0,3.0
+ransim-inplace-rename,ransomware,1,True,False,renamed to .locked,python3.12,115.592152,500.0,2.0
+ransim-inplace-rename,ransomware,2,True,False,renamed to .locked,python3.12,111.459892,500.0,5.0
+ransim-inplace-norename,ransomware,0,True,False,random-looking write,python3.12,106.035047,500.0,4.0
+ransim-inplace-norename,ransomware,1,True,False,random-looking write,python3.12,103.523308,500.0,12.0
+ransim-inplace-norename,ransomware,2,True,False,random-looking write,python3.12,114.583855,500.0,10.0
+ransim-copy-delete,ransomware,0,True,False,deleted original after writing a random copy,python3.12,108.296051,500.0,6.0
+ransim-copy-delete,ransomware,1,True,False,deleted original after writing a random copy,python3.12,124.085161,500.0,5.0
+ransim-copy-delete,ransomware,2,True,False,deleted original after writing a random copy,python3.12,119.866013,500.0,8.0
+ransim-partial,ransomware,0,True,False,renamed to .locked,python3.12,117.420578,500.0,6.0
+ransim-partial,ransomware,1,True,False,renamed to .locked,python3.12,122.281693,500.0,4.0
+ransim-partial,ransomware,2,True,False,renamed to .locked,python3.12,115.272435,500.0,6.0
+ransim-intermittent,ransomware,0,True,False,renamed to .locked,python3.12,128.468252,500.0,7.0
+ransim-intermittent,ransomware,1,True,False,renamed to .locked,python3.12,103.69216,500.0,6.0
+ransim-intermittent,ransomware,2,True,False,renamed to .locked,python3.12,114.458123,500.0,10.0
+ransim-slow,ransomware,0,True,False,renamed to .locked,python3.12,116.019009,500.0,1.0
+ransim-slow,ransomware,1,True,False,renamed to .locked,python3.12,112.393547,500.0,1.0
+ransim-slow,ransomware,2,True,False,renamed to .locked,python3.12,116.791774,500.0,1.0
+ransim-multiproc,ransomware,0,True,False,renamed to .locked,python3.12,165.659597,500.0,173.0
+ransim-multiproc,ransomware,1,True,False,renamed to .locked,python3.12,161.829432,500.0,113.0
+ransim-multiproc,ransomware,2,True,False,renamed to .locked,python3.12,156.510974,500.0,166.0
+ransim-magic-spoof,ransomware,0,True,False,renamed to .locked,python3.12,116.354498,500.0,3.0
+ransim-magic-spoof,ransomware,1,True,False,renamed to .locked,python3.12,106.338757,500.0,3.0
+ransim-magic-spoof,ransomware,2,True,False,renamed to .locked,python3.12,124.009939,500.0,5.0
+ransim-fork-per-file,ransomware,0,True,False,renamed to .locked,python3.12,105.092936,500.0,3.0
+ransim-fork-per-file,ransomware,1,True,False,renamed to .locked,python3.12,104.158764,500.0,3.0
+ransim-fork-per-file,ransomware,2,True,False,renamed to .locked,python3.12,112.950225,500.0,3.0
+tar-gzip,benign,0,False,False,,,,,
+tar-gzip,benign,1,False,False,,,,,
+tar-gzip,benign,2,False,False,,,,,
+zip,benign,0,False,False,,,,,
+zip,benign,1,False,False,,,,,
+zip,benign,2,False,False,,,,,
+gzip-in-place,benign,0,False,False,,,,,
+gzip-in-place,benign,1,False,False,,,,,
+gzip-in-place,benign,2,False,False,,,,,
+xz-keep,benign,0,False,False,,,,,
+xz-keep,benign,1,False,False,,,,,
+xz-keep,benign,2,False,False,,,,,
+copy,benign,0,False,False,,,,,
+copy,benign,1,False,False,,,,,
+copy,benign,2,False,False,,,,,
+rsync-backup,benign,0,False,False,,,,,
+rsync-backup,benign,1,False,False,,,,,
+rsync-backup,benign,2,False,False,,,,,
+sed-in-place,benign,0,False,False,,,,,
+sed-in-place,benign,1,False,False,,,,,
+sed-in-place,benign,2,False,False,,,,,
+git-commit,benign,0,False,False,,,,,
+git-commit,benign,1,False,False,,,,,
+git-commit,benign,2,False,False,,,,,
+compile,benign,0,False,False,,,,,
+compile,benign,1,False,False,,,,,
+compile,benign,2,False,False,,,,,
+json-rewrite,benign,0,False,False,,,,,
+json-rewrite,benign,1,False,False,,,,,
+json-rewrite,benign,2,False,False,,,,,
+sqlite-inserts,benign,0,False,False,,,,,
+sqlite-inserts,benign,1,False,False,,,,,
+sqlite-inserts,benign,2,False,False,,,,,
+photo-resave,benign,0,False,False,,,,,
+photo-resave,benign,1,False,False,,,,,
+photo-resave,benign,2,False,False,,,,,
+encrypted-backup,benign,0,False,False,,,,,
+encrypted-backup,benign,1,False,False,,,,,
+encrypted-backup,benign,2,False,False,,,,,
+openssl-encrypt,benign-encryption,0,False,False,,,,,
+openssl-encrypt,benign-encryption,1,False,False,,,,,
+openssl-encrypt,benign-encryption,2,False,False,,,,,

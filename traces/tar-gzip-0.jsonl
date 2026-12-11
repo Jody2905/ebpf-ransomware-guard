@@ -1,0 +1,15 @@
+{"meta": {"scenario": "tar-gzip", "label": "benign", "rep": 0, "root_pid": 11824, "start": 9596413394452, "end": 9597000167427, "returncode": 0, "lost_events_total": 0, "data_dir": "/home/jodya/rguard-lab/runs/tar-gzip-0/data", "files": null}}
+{"kind": "F", "ts": 9596422103973, "pid": 11824, "ppid": 10204, "comm": "bash", "path": ""}
+{"kind": "O", "ts": 9596423653610, "pid": 11824, "ppid": 10204, "comm": "bash", "path": "", "flags": 2050}
+{"kind": "F", "ts": 9596447893188, "pid": 11824, "ppid": 10204, "comm": "tar", "path": ""}
+{"kind": "F", "ts": 9596459230903, "pid": 11825, "ppid": 11824, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9596464495880, "pid": 11826, "ppid": 11825, "comm": "gzip", "path": ""}
+{"kind": "O", "ts": 9596992943420, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue", "flags": 524481}
+{"kind": "C", "ts": 9596993036076, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue", "nbytes": 0}
+{"kind": "O", "ts": 9596994655002, "pid": 11827, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "flags": 524545}
+{"kind": "C", "ts": 9596994776028, "pid": 11827, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "U", "ts": 9596995301247, "pid": 11827, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+power_supply:BAT1"}
+{"kind": "O", "ts": 9596995882407, "pid": 11828, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "flags": 524545}
+{"kind": "C", "ts": 9596996018799, "pid": 11828, "ppid": 99, "comm": "(udev-worker)", "path": "/proc/self/oom_score_adj", "nbytes": 2, "size": 0, "ent_head": 1.0, "sampled": 2}
+{"kind": "U", "ts": 9596996630259, "pid": 11828, "ppid": 99, "comm": "(udev-worker)", "path": "/run/udev/data/+power_supply:AC1"}
+{"kind": "U", "ts": 9596996859068, "pid": 99, "ppid": 1, "comm": "systemd-udevd", "path": "/run/udev/queue"}

@@ -1,0 +1,187 @@
+/*
+ * rguard sensor: file activity per process, straight from the kernel.
+ *
+ * Prints one tab-separated line per event:
+ *   O  ts pid ppid comm flags tid path    a file is being opened for writing
+ *   o  ts pid ppid comm fd tid            ...and the file descriptor it got
+ *   C  ts pid ppid comm bytes fd          a file opened for writing was closed (bytes written)
+ *   r  ts pid ppid comm tid old           a file is being renamed: its old name...
+ *   R  ts pid ppid comm tid new           ...and its new name (joined with r by tid)
+ *   U  ts pid ppid comm path              a file was deleted
+ *   F  ts pid ppid comm                   a program started (to rebuild the process tree)
+ *
+ * Process ids are printed as seen from the sensor's own PID namespace (the kernel's numbering differs
+ * inside WSL distros and containers), so they match what user space sees in /proc and can signal.
+ * That number is pid->numbers[pid->level].nr. bpftrace 0.20 can't see the flexible array `numbers`
+ * through BTF, so it is read by hand: it starts right after struct pid, and each entry
+ * (struct upid: int nr, then a pointer) takes 16 bytes.
+ * rguard's own activity is dropped in user space (it knows its own pid in this numbering).
+ * Writes are summed inside the kernel and reported once, at close. Paths are printed once and
+ * never stored in maps: user space joins open -> fd -> close. This keeps every probe far below
+ * the 512-byte BPF stack limit.
+ */
+
+BEGIN
+{
+    printf("READY\n");
+}
+
+/* ---- open for writing ---- */
+tracepoint:syscalls:sys_enter_openat
+/comm != "bpftrace" && ((args->flags & 3) != 0 || (args->flags & 576) != 0)/
+{
+    $g = curtask->group_leader;
+    $p = *(int32 *)((uint64)$g->thread_pid + sizeof(struct pid) + (uint64)$g->thread_pid->level * 16);
+    $r = curtask->real_parent->group_leader;
+    $pp = *(int32 *)((uint64)$r->thread_pid + sizeof(struct pid) + (uint64)$r->thread_pid->level * 16);
+    /* 3 = O_WRONLY|O_RDWR, 576 = O_CREAT|O_TRUNC */
+    @owant[tid] = 1;
+    printf("O\t%llu\t%d\t%d\t%s\t%d\t%d\t%s\n", nsecs, $p, $pp, comm,
+           args->flags, tid, str(args->filename));
+}
+
+tracepoint:syscalls:sys_exit_openat
+/@owant[tid]/
+{
+    $g = curtask->group_leader;
+    $p = *(int32 *)((uint64)$g->thread_pid + sizeof(struct pid) + (uint64)$g->thread_pid->level * 16);
+    $r = curtask->real_parent->group_leader;
+    $pp = *(int32 *)((uint64)$r->thread_pid + sizeof(struct pid) + (uint64)$r->thread_pid->level * 16);
+    if (args->ret >= 0) {
+        @fdw[pid, (uint64)args->ret] = 1;
+        printf("o\t%llu\t%d\t%d\t%s\t%lld\t%d\n", nsecs, $p, $pp, comm,
+               args->ret, tid);
+    }
+    delete(@owant[tid]);
+}
+
+/* ---- writes: add up bytes per open file ---- */
+tracepoint:syscalls:sys_enter_write
+/@fdw[pid, (uint64)args->fd]/
+{
+    @fdbytes[pid, (uint64)args->fd] += args->count;
+}
+
+tracepoint:syscalls:sys_enter_pwrite64
+/@fdw[pid, (uint64)args->fd]/
+{
+    @fdbytes[pid, (uint64)args->fd] += args->count;
+}
+
+/* ---- close: report the file descriptor and how much was written to it ---- */
+tracepoint:syscalls:sys_enter_close
+/@fdw[pid, (uint64)args->fd]/
+{
+    $g = curtask->group_leader;
+    $p = *(int32 *)((uint64)$g->thread_pid + sizeof(struct pid) + (uint64)$g->thread_pid->level * 16);
+    $r = curtask->real_parent->group_leader;
+    $pp = *(int32 *)((uint64)$r->thread_pid + sizeof(struct pid) + (uint64)$r->thread_pid->level * 16);
+    $fd = (uint64)args->fd;
+    printf("C\t%llu\t%d\t%d\t%s\t%llu\t%llu\n", nsecs, $p, $pp, comm,
+           @fdbytes[pid, $fd], $fd);
+    delete(@fdw[pid, $fd]);
+    delete(@fdbytes[pid, $fd]);
+}
+
+/* ---- renames: old and new name in separate probes (one string each), joined by tid in user space ---- */
+tracepoint:syscalls:sys_enter_rename
+/comm != "bpftrace"/
+{
+    $g = curtask->group_leader;
+    $p = *(int32 *)((uint64)$g->thread_pid + sizeof(struct pid) + (uint64)$g->thread_pid->level * 16);
+    $r = curtask->real_parent->group_leader;
+    $pp = *(int32 *)((uint64)$r->thread_pid + sizeof(struct pid) + (uint64)$r->thread_pid->level * 16);
+    printf("r\t%llu\t%d\t%d\t%s\t%d\t%s\n", nsecs, $p, $pp, comm, tid,
+           str(args->oldname));
+}
+
+tracepoint:syscalls:sys_enter_rename
+/comm != "bpftrace"/
+{
+    $g = curtask->group_leader;
+    $p = *(int32 *)((uint64)$g->thread_pid + sizeof(struct pid) + (uint64)$g->thread_pid->level * 16);
+    $r = curtask->real_parent->group_leader;
+    $pp = *(int32 *)((uint64)$r->thread_pid + sizeof(struct pid) + (uint64)$r->thread_pid->level * 16);
+    printf("R\t%llu\t%d\t%d\t%s\t%d\t%s\n", nsecs, $p, $pp, comm, tid,
+           str(args->newname));
+}
+
+tracepoint:syscalls:sys_enter_renameat
+/comm != "bpftrace"/
+{
+    $g = curtask->group_leader;
+    $p = *(int32 *)((uint64)$g->thread_pid + sizeof(struct pid) + (uint64)$g->thread_pid->level * 16);
+    $r = curtask->real_parent->group_leader;
+    $pp = *(int32 *)((uint64)$r->thread_pid + sizeof(struct pid) + (uint64)$r->thread_pid->level * 16);
+    printf("r\t%llu\t%d\t%d\t%s\t%d\t%s\n", nsecs, $p, $pp, comm, tid,
+           str(args->oldname));
+}
+
+tracepoint:syscalls:sys_enter_renameat
+/comm != "bpftrace"/
+{
+    $g = curtask->group_leader;
+    $p = *(int32 *)((uint64)$g->thread_pid + sizeof(struct pid) + (uint64)$g->thread_pid->level * 16);
+    $r = curtask->real_parent->group_leader;
+    $pp = *(int32 *)((uint64)$r->thread_pid + sizeof(struct pid) + (uint64)$r->thread_pid->level * 16);
+    printf("R\t%llu\t%d\t%d\t%s\t%d\t%s\n", nsecs, $p, $pp, comm, tid,
+           str(args->newname));
+}
+
+tracepoint:syscalls:sys_enter_renameat2
+/comm != "bpftrace"/
+{
+    $g = curtask->group_leader;
+    $p = *(int32 *)((uint64)$g->thread_pid + sizeof(struct pid) + (uint64)$g->thread_pid->level * 16);
+    $r = curtask->real_parent->group_leader;
+    $pp = *(int32 *)((uint64)$r->thread_pid + sizeof(struct pid) + (uint64)$r->thread_pid->level * 16);
+    printf("r\t%llu\t%d\t%d\t%s\t%d\t%s\n", nsecs, $p, $pp, comm, tid,
+           str(args->oldname));
+}
+
+tracepoint:syscalls:sys_enter_renameat2
+/comm != "bpftrace"/
+{
+    $g = curtask->group_leader;
+    $p = *(int32 *)((uint64)$g->thread_pid + sizeof(struct pid) + (uint64)$g->thread_pid->level * 16);
+    $r = curtask->real_parent->group_leader;
+    $pp = *(int32 *)((uint64)$r->thread_pid + sizeof(struct pid) + (uint64)$r->thread_pid->level * 16);
+    printf("R\t%llu\t%d\t%d\t%s\t%d\t%s\n", nsecs, $p, $pp, comm, tid,
+           str(args->newname));
+}
+
+/* ---- deletes ---- */
+tracepoint:syscalls:sys_enter_unlink
+/comm != "bpftrace"/
+{
+    $g = curtask->group_leader;
+    $p = *(int32 *)((uint64)$g->thread_pid + sizeof(struct pid) + (uint64)$g->thread_pid->level * 16);
+    $r = curtask->real_parent->group_leader;
+    $pp = *(int32 *)((uint64)$r->thread_pid + sizeof(struct pid) + (uint64)$r->thread_pid->level * 16);
+    printf("U\t%llu\t%d\t%d\t%s\t%s\n", nsecs, $p, $pp, comm, str(args->pathname));
+}
+
+tracepoint:syscalls:sys_enter_unlinkat
+/comm != "bpftrace"/
+{
+    $g = curtask->group_leader;
+    $p = *(int32 *)((uint64)$g->thread_pid + sizeof(struct pid) + (uint64)$g->thread_pid->level * 16);
+    $r = curtask->real_parent->group_leader;
+    $pp = *(int32 *)((uint64)$r->thread_pid + sizeof(struct pid) + (uint64)$r->thread_pid->level * 16);
+    printf("U\t%llu\t%d\t%d\t%s\t%s\n", nsecs, $p, $pp, comm, str(args->pathname));
+}
+
+/* ---- process tree: every program start (runs in the new program, so both pids are at hand) ---- */
+tracepoint:sched:sched_process_exec
+{
+    $g = curtask->group_leader;
+    $p = *(int32 *)((uint64)$g->thread_pid + sizeof(struct pid) + (uint64)$g->thread_pid->level * 16);
+    $r = curtask->real_parent->group_leader;
+    $pp = *(int32 *)((uint64)$r->thread_pid + sizeof(struct pid) + (uint64)$r->thread_pid->level * 16);
+    printf("F\t%llu\t%d\t%d\t%s\n", nsecs, $p, $pp, comm);
+}
+
+END
+{
+    clear(@owant); clear(@fdw); clear(@fdbytes);
+}

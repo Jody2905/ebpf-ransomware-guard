@@ -1,0 +1,6 @@
+{"meta": {"scenario": "tar-gzip", "label": "benign", "rep": 2, "root_pid": 11832, "start": 9603744661550, "end": 9604276858650, "returncode": 0, "lost_events_total": 0, "data_dir": "/home/jodya/rguard-lab/runs/tar-gzip-2/data", "files": null}}
+{"kind": "F", "ts": 9603753283279, "pid": 11832, "ppid": 10204, "comm": "bash", "path": ""}
+{"kind": "O", "ts": 9603754792783, "pid": 11832, "ppid": 10204, "comm": "bash", "path": "", "flags": 2050}
+{"kind": "F", "ts": 9603756979052, "pid": 11832, "ppid": 10204, "comm": "tar", "path": ""}
+{"kind": "F", "ts": 9603761234187, "pid": 11833, "ppid": 11832, "comm": "sh", "path": ""}
+{"kind": "F", "ts": 9603763001253, "pid": 11834, "ppid": 11833, "comm": "gzip", "path": ""}
